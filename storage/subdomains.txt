@@ -1779,6 +1779,7 @@ accebms.cbs.nl
 acceptatie.cbs.nl
 accounts.cbs.nl
 acctestenquete1.cbs.nl
+acctestenquete2.cbs.nl
 acctestenquete3.cbs.nl
 acctestlogin.cbs.nl
 adc-aer-p.cbs.nl
@@ -1796,6 +1797,7 @@ antwoord.cbs.nl
 api.fsc.cbs.nl
 apisimplex.cbs.nl
 argon2.cbs.nl
+assistent.cbs.nl
 auth.acceptatie.cbs.nl
 auth.test.cbs.nl
 autodiscover.cbs.nl
@@ -1896,9 +1898,11 @@ licensemanagerblaise.cbs.nl
 listserv.cbs.nl
 livecharts.cbs.nl
 login-databestanden.acceptatie.cbs.nl
+login-redactie-test.beta.cbs.nl
 login.cbs.nl
 login.databestanden.cbs.nl
 longreads.cbs.nl
+lyncdiscover.cbs.nl
 mail.dev.cbs.nl
 mailrelayh3.cbs.nl
 mailrelayh4.cbs.nl
@@ -1941,6 +1945,8 @@ outlook.cbs.nl
 overzicht.cbs.nl
 politieopendata.cbs.nl
 portal.cbs.nl
+preplogin.cbs.nl
+preview.cbs.nl
 projecten.cbs.nl
 proxy.cbs.nl
 qbes.cbs.nl
@@ -1956,6 +1962,7 @@ rivmopendata2.cbs.nl
 sbi-api.cbs.nl
 sbi.cbs.nl
 sbi2008.cbs.nl
+scheduler.cbs.nl
 sdmx.cbs.nl
 seg.cbs.nl
 sftp.cbs.nl
@@ -1963,6 +1970,7 @@ sftp.test.cbs.nl
 sftp4dummies.cbs.nl
 smartsurveys.cbs.nl
 smartsurveys.heartbeat.cbs.nl
+solr-test.beta.cbs.nl
 ssh.cbs.nl
 statline.cbs.nl
 status.cbs.nl
@@ -1980,6 +1988,7 @@ test.ebms.cbs.nl
 test.gecko.cbs.nl
 test.status.cbs.nl
 testchat.cbs.nl
+testlogin.cbs.nl
 tip-heartbeat.cbs.nl
 topdeskit-t4.cbs.nl
 tunnel.cbs.nl
