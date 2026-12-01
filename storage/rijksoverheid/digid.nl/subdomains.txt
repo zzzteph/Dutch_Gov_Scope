@@ -50,6 +50,10 @@ app-preprod2.digid.nl
 app-t1.digid.nl
 app-t2.digid.nl
 app.digid.nl
+awxa1.ost.digid.nl
+awxa2.ost.digid.nl
+awxp1.ost.digid.nl
+awxp2.ost.digid.nl
 balie-a1.digid.nl
 balie-a2.digid.nl
 balie-a3.digid.nl
@@ -168,6 +172,7 @@ ob.otcp.machtigen.digid.nl
 ontwikkel.machtigen.digid.nl
 ost.digid.nl
 otcp.machtigen.digid.nl
+pages.ost.digid.nl
 pp.api.machtigen.digid.nl
 pp.balieportaal.digid.nl
 pp.helpdesk.machtigen.digid.nl
