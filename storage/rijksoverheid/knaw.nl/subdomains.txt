@@ -15,6 +15,7 @@ access.huc.knaw.nl
 account.dans.knaw.nl
 account.knaw.nl
 achterdeschermen.huygens.knaw.nl
+act.easy.dans.knaw.nl
 act.gharvester-oai.dans.knaw.nl
 act.gharvester-wcp.dans.knaw.nl
 act.resolver.dans.knaw.nl
@@ -70,6 +71,7 @@ artistletters.dev.huygens.knaw.nl
 artistletters.huygens.knaw.nl
 artursdoet.huygens.knaw.nl
 athena.huygens.knaw.nl
+atlas.huc.knaw.nl
 ats-intern.knaw.nl
 ats-test.knaw.nl
 ats.knaw.nl
@@ -124,6 +126,7 @@ biland.huygens.knaw.nl
 bioinf-open-day.nioo.knaw.nl
 bioinf.nioo.knaw.nl
 bitwarden.knaw.nl
+blogs.dans.knaw.nl
 bnm-i.huygens.knaw.nl
 boedelbank.meertens.knaw.nl
 books.meertens.knaw.nl
@@ -184,11 +187,15 @@ darkarchive.dans.knaw.nl
 dashboard.dans.knaw.nl
 data.globalise.huygens.knaw.nl
 data.huygens.knaw.nl
+data.nioo.knaw.nl
 data.suriano.huygens.knaw.nl
+data.test.nioo.knaw.nl
 database.dutch-caribbean.huygens.knaw.nl
 dataciteminter.labs.dans.knaw.nl
 datalek.huc.knaw.nl
 dataminter.labs.dans.knaw.nl
+dataportal.nioo.knaw.nl
+dataportal.test.nioo.knaw.nl
 dataset-search.resources.huygens.knaw.nl
 datavault.dans.knaw.nl
 dataverse-date-updater.labs.dans.knaw.nl
@@ -249,6 +256,7 @@ dwc.huygens.knaw.nl
 dwc.knaw.nl
 e.knaw.nl
 e.nin.knaw.nl
+easy-prod01.dans.knaw.nl
 easy.dans.knaw.nl
 easy11.dans.knaw.nl
 easytools.huygens.knaw.nl
@@ -272,6 +280,7 @@ elasticsearch.sd-infra.di.huc.knaw.nl
 emailsanitizer.labs.dans.knaw.nl
 epistolarium.huygens.knaw.nl
 eprints02.knaw.nl
+esta.sd.di.huc.knaw.nl
 exchange.spinozacentre.knaw.nl
 exchangehcw.knaw.nl
 fa-router.fa.knaw.nl
@@ -990,6 +999,7 @@ rdswa61.knaw.nl
 rdswa7.knaw.nl
 rdswa71.knaw.nl
 reception.nioo.knaw.nl
+reception.test.nioo.knaw.nl
 redmineaf.huygens.knaw.nl
 registrar.labs.dans.knaw.nl
 registry.huc.knaw.nl
@@ -1147,6 +1157,7 @@ text-annotation.huc.knaw.nl
 textrepo.suriano.huygens.knaw.nl
 textrepo.translatin.huygens.knaw.nl
 tfm63.dans.knaw.nl
+tfm71.dans.knaw.nl
 thesaurus.globalise.huygens.knaw.nl
 tiler01.huygensinstituut.knaw.nl
 tileserver.huc.knaw.nl
@@ -1155,6 +1166,7 @@ timbuctoo-repo-prod.red.huygens.knaw.nl
 timeline.zandbak.dans.knaw.nl
 timetell-test.knaw.nl
 timetell.knaw.nl
+timporter.sd.di.huc.knaw.nl
 tjalie-robinson.huygens.knaw.nl
 tkemp01.knaw.nl
 tmfiles.knaw.nl
@@ -1239,11 +1251,13 @@ web8.fa.knaw.nl
 webaccess.knaw.nl
 webaccesstest.knaw.nl
 webmail.test.knaw.nl
+website.dans.knaw.nl
 webstats.meertens.knaw.nl
 wespennest.meertens.knaw.nl
 wfhvw.huygens.knaw.nl
 wfm.dev.huc.knaw.nl
 wfm.huc.knaw.nl
+whoami.labs.dans.knaw.nl
 whoami.zandbak.dans.knaw.nl
 wi.knaw.nl
 wiki.benjamin.nin.knaw.nl
@@ -1264,6 +1278,7 @@ wordpress.dans.knaw.nl
 workforce.acceptance.knaw.nl
 workforce.knaw.nl
 workforce.nioo.knaw.nl
+workspaces.dans.knaw.nl
 workspaces.huc.knaw.nl
 worldengine.labs.dans.knaw.nl
 wp-01.dev.huc.knaw.nl
