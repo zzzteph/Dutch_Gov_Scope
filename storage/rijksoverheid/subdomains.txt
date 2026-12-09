@@ -7358,6 +7358,7 @@ Lyncdiscover.lbio.nl
 av.lbio.nl
 dev.formulieren.lbio.nl
 dialin.lbio.nl
+ems.lbio.nl
 formulieren.lbio.nl
 ftps.lbio.nl
 lbio.nl
@@ -7402,12 +7403,20 @@ www.leerenontwikkelplein.nl
 leerhuisinformatiehuishouding.nl
 mijn.leerhuisinformatiehuishouding.nl
 www.leerhuisinformatiehuishouding.nl
+acc.leeroverdeholocaust.nl
 cms.acc.leeroverdeholocaust.nl
 cms.leeroverdeholocaust.nl
 cms.tst.leeroverdeholocaust.nl
+forum.acc.leeroverdeholocaust.nl
 forum.tst.leeroverdeholocaust.nl
 leeroverdeholocaust.nl
+prd.leeroverdeholocaust.nl
+tst.leeroverdeholocaust.nl
+uploads.files.forum.acc.leeroverdeholocaust.nl
+uploads.files.forum.tst.leeroverdeholocaust.nl
+www.acc.leeroverdeholocaust.nl
 www.leeroverdeholocaust.nl
+www.tst.leeroverdeholocaust.nl
 acc.leeroverzicht.nl
 leeroverzicht.nl
 mijn.leeroverzicht.nl
@@ -7438,6 +7447,8 @@ life-ip-deltanatuur.nl
 www.life-ip-deltanatuur.nl
 atlas.limburg.nl
 connect-with.limburg.nl
+eloket-acc.limburg.nl
+eloket.limburg.nl
 formulieren.limburg.nl
 geoserver.limburg.nl
 id.limburg.nl
@@ -7468,6 +7479,7 @@ locov.nl
 www.locov.nl
 _dmarc.logius.nl
 aansluitsuite.acceptatie.digipoort.logius.nl
+aansluitsuite.preproductie.digipoort.logius.nl
 acc-dictu.comcms.logius.nl
 acc-dictu.kennisbank.logius.nl
 acc-dictu.logius.nl
@@ -7489,6 +7501,7 @@ belastingdienst.data.logius.nl
 bvd-pre.mev.logius.nl
 bvd.logius.nl
 bvd.mev.logius.nl
+bwbredactie-acc.logius.nl
 bwbredactie-tst.logius.nl
 ca-devportal-pre.logius.nl
 ca-devportal-tst.logius.nl
@@ -7563,6 +7576,7 @@ iam-containerplatform.logius.nl
 iam-containerplatform.lpc.logius.nl
 idp-dgp.digipoort.logius.nl
 idp-dgp.preproductie.digipoort.logius.nl
+idp.digipoort.logius.nl
 idp.preproductie.digipoort.logius.nl
 intrekkingsportaal.acceptatie.digipoort.logius.nl
 intrekkingsportaal.digipoort.logius.nl
