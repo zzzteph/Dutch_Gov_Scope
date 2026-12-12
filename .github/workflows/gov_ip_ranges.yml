@@ -1,0 +1,53 @@
+name: Government IP ranges
+
+# Resolve every scope host (A + AAAA), map each address to its RIPE registration
+# and bgp.he.net origin, and list all RIPE ranges / ASNs registered to Dutch
+# government bodies. Writes reports/ip/ on the branch; ip.txt is not touched.
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/gov_ip_ranges.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: gov-ip-ranges-${{ github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  ranges:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - run: pip install requests urllib3
+
+      - name: Resolve, RIPE, bgp.he.net
+        run: |
+          python engine/gov_ip_ranges.py --download --ripe-dir /tmp/ripe 2>&1 | tee gov_ip.log
+          cat reports/ip/summary.md >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gov-ip-log
+          path: gov_ip.log
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/ip
+          git commit -m "Government IP ranges: resolution, RIPE registry and bgp.he.net" || echo "No changes"
+          git pull --rebase --autostash origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
