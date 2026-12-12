@@ -1,61 +1,61 @@
 {
- "total": 18123,
- "live": 8435,
+ "total": 18261,
+ "live": 8537,
  "roots": 929,
  "counts": {
   "env_all": {
-   "prod/unknown": 14483,
-   "non-prod": 3640
+   "prod/unknown": 14605,
+   "non-prod": 3656
   },
   "by_root_all": {
-   "tno.nl": 1938,
-   "knaw.nl": 1357,
-   "rijkscloud.nl": 866,
-   "belastingdienst.nl": 843,
-   "rws.nl": 812,
-   "overheid.nl": 604,
-   "rdw.nl": 568,
+   "tno.nl": 1993,
+   "knaw.nl": 1360,
+   "rijkscloud.nl": 878,
+   "belastingdienst.nl": 846,
+   "rws.nl": 813,
+   "overheid.nl": 605,
+   "rdw.nl": 584,
    "rivm.nl": 408,
    "rvo.nl": 299,
+   "cbs.nl": 258,
    "dictu.nl": 258,
-   "cbs.nl": 251,
    "digid.nl": 243,
    "irealisatie.nl": 233,
    "brabant.nl": 187,
    "kvk.nl": 187,
    "politieacademie.nl": 180,
    "odc-noord.nl": 176,
-   "svb.nl": 173,
+   "svb.nl": 175,
    "tweedekamer.nl": 167,
    "kansspelautoriteit.nl": 165,
    "rijkswaterstaat.nl": 158,
    "logius.nl": 155,
-   "uwv.nl": 153,
-   "knmi.nl": 152,
-   "politie.nl": 138,
+   "uwv.nl": 154,
+   "knmi.nl": 153,
+   "politie.nl": 139,
    "sitearchief.nl": 132,
    "flevoland.nl": 125,
    "acm.nl": 115,
    "ndw.nu": 113,
-   "slo.nl": 102,
+   "slo.nl": 104,
    "rijksoverheid.nl": 99,
    "minienm.nl": 99,
    "rvr.org": 98,
    "cibg.nl": 96,
    "minszw.nl": 95,
-   "duo.nl": 93,
+   "duo.nl": 94,
    "toeslagen.nl": 88,
    "nationaalarchief.nl": 82,
    "cultureelerfgoed.nl": 82,
    "ncsc.nl": 76,
    "hetcak.nl": 74,
    "minbzk.nl": 67,
+   "pbl.nl": 66,
    "hhdelfland.nl": 65,
-   "pbl.nl": 63,
    "rvig.nl": 62,
    "gratisvog.nl": 61,
+   "waterschaplimburg.nl": 61,
    "ep-online.nl": 60,
-   "waterschaplimburg.nl": 60,
    "aerius.nl": 59,
    "coa.nl": 57,
    "igj.nl": 54,
@@ -66,12 +66,12 @@
    "ssc-ict.nl": 47,
    "minienw.nl": 46,
    "raadvanstate.nl": 46,
+   "ctgb.nl": 45,
    "vechtstromen.nl": 45,
-   "ctgb.nl": 44,
    "ilent.nl": 44,
    "minvws.nl": 43,
    "cjib.nl": 43,
-   "eherkenning.nl": 38,
+   "eherkenning.nl": 39,
    "justid.nl": 38,
    "douane.nl": 38,
    "nipv.nl": 38,
@@ -87,6 +87,7 @@
    "dezi.nl": 32,
    "istandaarden.nl": 32,
    "ind.nl": 31,
+   "sso-noord.nl": 30,
    "farmacotherapeutischkompas.nl": 30,
    "parlement.nl": 30,
    "emissieautoriteit.nl": 29,
@@ -98,7 +99,6 @@
    "feedfoodtransfer.nl": 28,
    "stopheling.nl": 28,
    "officielebekendmakingen.nl": 27,
-   "sso-noord.nl": 26,
    "cpb.nl": 25,
    "kamerindeklas.nl": 24,
    "inspectieview.nl": 24,
@@ -112,19 +112,21 @@
    "platformrijksoverheidonline.nl": 22,
    "bigregister.nl": 22,
    "limburg.nl": 22,
+   "dus-i.nl": 21,
    "aaenmaas.nl": 21,
    "nederlandsesoorten.nl": 21,
    "tenderned.nl": 21,
+   "rekenkamer.nl": 21,
    "waarborg.nl": 21,
    "ofgv.nl": 21,
    "lbio.nl": 21,
    "tropomi.eu": 21,
+   "defensie.nl": 20,
    "horizonscangeneesmiddelen.nl": 20,
    "medicijnkosten.nl": 20,
    "zorgcijfersdatabank.nl": 20,
    "waarderingskamer.nl": 20,
    "zorgaanbiedersportaal.nl": 20,
-   "dus-i.nl": 19,
    "ruimtelijkeplannen.nl": 19,
    "dopingautoriteit.nl": 19,
    "domeinenrz.nl": 19,
@@ -134,7 +136,6 @@
    "werkenvoornederland.nl": 18,
    "justis.nl": 17,
    "werkplaatsvoorlandbouwennatuur.nl": 17,
-   "rekenkamer.nl": 17,
    "vrachtwagenheffing.nl": 17,
    "donorregister.nl": 16,
    "burgernet.nl": 16,
@@ -142,7 +143,6 @@
    "kiesraad.nl": 16,
    "gipdatabank.nl": 16,
    "government.nl": 15,
-   "defensie.nl": 15,
    "globio.info": 15,
    "werkenbijdeoverheid.nl": 15,
    "onderwijsraad.nl": 15,
@@ -192,6 +192,8 @@
    "nlarbeidsinspectie.nl": 10,
    "crimediggers.nl": 10,
    "mobiliteitsbank.nl": 10,
+   "awti.nl": 10,
+   "cvte.nl": 10,
    "risicotoolboxbodem.nl": 9,
    "tlokb.nl": 9,
    "koninklijkhuis.nl": 9,
@@ -199,9 +201,9 @@
    "donorgegevens.nl": 9,
    "cip-overheid.nl": 9,
    "mijnslachtofferzaak.nl": 9,
+   "venster.nl": 9,
    "sawa-vth.nl": 9,
    "zelfinspectie.nl": 9,
-   "awti.nl": 9,
    "formulierdus-i.nl": 9,
    "examenblad.nl": 9,
    "meldknop.nl": 8,
@@ -209,14 +211,13 @@
    "mijncn.nl": 8,
    "postcovidonderzoek.nl": 8,
    "wodc.nl": 8,
+   "forumstandaardisatie.nl": 8,
    "bronhouderportaal-bro.nl": 8,
-   "venster.nl": 8,
    "ncpeh.nl": 8,
    "vaarweginformatie.nl": 8,
    "doemeemetmdt.nl": 8,
    "atkm.nl": 8,
    "ctivd.nl": 8,
-   "cvte.nl": 8,
    "inspectie-oe.nl": 8,
    "nationaleombudsman.nl": 8,
    "opwegnaarzes.nl": 8,
@@ -225,7 +226,6 @@
    "rijksvastgoedbedrijf.nl": 7,
    "ocwincijfers.nl": 7,
    "royal-house.nl": 7,
-   "forumstandaardisatie.nl": 7,
    "oidji.nl": 7,
    "clo.nl": 7,
    "mycoa.nl": 7,
@@ -276,6 +276,7 @@
    "bureauwsnp.nl": 6,
    "functiegebouwrijksoverheid.nl": 6,
    "ctpveldzicht.nl": 6,
+   "denkvooruit.nl": 6,
    "raadopenbaarbestuur.nl": 6,
    "leefbaarometer.nl": 6,
    "marechaussee.nl": 6,
@@ -316,12 +317,12 @@
    "hwbp.nl": 5,
    "klimaatadaptatienederland.nl": 5,
    "kolonialecollecties.nl": 5,
+   "centralecommissiedierproeven.nl": 5,
    "whofic.nl": 5,
    "bodemrichtlijn.nl": 5,
    "bureauwbtv.nl": 5,
    "internetconsultatie.nl": 5,
    "ikwerkvoornederland.nl": 5,
-   "denkvooruit.nl": 5,
    "mijncyberrijbewijs.nl": 5,
    "naarnederland.nl": 5,
    "vnacs.nl": 5,
@@ -374,6 +375,7 @@
    "belastingles.nl": 4,
    "gezondeleefomgeving.nl": 4,
    "bodemvizier.nl": 4,
+   "nationaalinnovatieloketveehouderij.nl": 4,
    "c2000.nl": 4,
    "collectienederland.nl": 4,
    "collegesanering.nl": 4,
@@ -458,10 +460,10 @@
    "uwbeslagvrijevoet.nl": 3,
    "bron.nl": 3,
    "bureaubiosecurity.nl": 3,
+   "regiobeeld.nl": 3,
    "vzinfo.nl": 3,
    "caorijk.nl": 3,
    "cbgjaarverslag.nl": 3,
-   "centralecommissiedierproeven.nl": 3,
    "waterkwaliteitscheck.nl": 3,
    "npkd.nl": 3,
    "daszogefietst.nl": 3,
@@ -473,6 +475,7 @@
    "dggf.nl": 3,
    "dihoo.nl": 3,
    "toegangspuntmobiliteit.nl": 3,
+   "dopingwaaier.nl": 3,
    "mvotools.nl": 3,
    "dynamo-hia.eu": 3,
    "e-cert.nl": 3,
@@ -489,7 +492,6 @@
    "nrgd.nl": 3,
    "realisatieibds.nl": 3,
    "examenbladmbo.nl": 3,
-   "nationaalinnovatieloketveehouderij.nl": 3,
    "spaceoffice.nl": 3,
    "grensinfo.nl": 3,
    "pns.nl": 3,
@@ -634,7 +636,6 @@
    "digitaltrustcommunity.nl": 2,
    "dihoo.eu": 2,
    "doortrappen.nl": 2,
-   "dopingwaaier.nl": 2,
    "draaiboekpsie.nl": 2,
    "dualusequickscan.nl": 2,
    "ducaphen.com": 2,
@@ -813,7 +814,6 @@
    "rdosecurity.nl": 2,
    "regeldrukmonitor.nl": 2,
    "regelhulp.nl": 2,
-   "regiobeeld.nl": 2,
    "regioburgemeesters.nl": 2,
    "regiosaandegrens.nl": 2,
    "regulatoryscience.nl": 2,
@@ -939,66 +939,64 @@
    "shiraka.nl": 1
   },
   "status": {
-   "200": 3577,
-   "301": 1372,
-   "302": 1015,
-   "403": 924,
-   "404": 760,
-   "401": 257,
-   "503": 124,
+   "200": 3666,
+   "301": 1397,
+   "302": 1042,
+   "403": 926,
+   "404": 773,
+   "401": 248,
+   "503": 128,
    "308": 114,
-   "400": 69,
-   "500": 60,
-   "502": 40,
+   "400": 60,
+   "500": 49,
    "418": 38,
-   "307": 23,
-   "429": 19,
-   "303": 13,
+   "502": 28,
+   "307": 25,
    "204": 12,
+   "303": 11,
    "409": 5,
    "202": 3,
+   "504": 3,
+   "429": 3,
    "423": 3,
-   "504": 2,
-   "406": 1,
    "422": 1,
-   "426": 1,
    "410": 1,
    "421": 1
   },
   "status_class": {
-   "2xx": 3592,
-   "3xx": 2537,
-   "4xx": 2080,
-   "5xx": 226
+   "2xx": 3681,
+   "3xx": 2589,
+   "4xx": 2059,
+   "5xx": 208
   },
   "env_live": {
-   "prod/unknown": 6936,
-   "non-prod": 1499
+   "prod/unknown": 7015,
+   "non-prod": 1522
   },
   "by_root_live": {
-   "knaw.nl": 628,
-   "overheid.nl": 352,
-   "tno.nl": 293,
-   "rdw.nl": 269,
-   "rivm.nl": 269,
-   "rws.nl": 202,
-   "cbs.nl": 180,
-   "politieacademie.nl": 136,
+   "knaw.nl": 659,
+   "overheid.nl": 355,
+   "tno.nl": 295,
+   "rdw.nl": 274,
+   "rivm.nl": 268,
+   "rws.nl": 204,
+   "cbs.nl": 194,
+   "politieacademie.nl": 138,
    "irealisatie.nl": 131,
+   "rvo.nl": 130,
    "sitearchief.nl": 129,
-   "rvo.nl": 128,
-   "belastingdienst.nl": 127,
-   "rijkscloud.nl": 123,
+   "belastingdienst.nl": 129,
+   "rijkscloud.nl": 127,
    "tweedekamer.nl": 120,
    "ndw.nu": 99,
+   "slo.nl": 96,
    "logius.nl": 95,
-   "slo.nl": 94,
    "flevoland.nl": 93,
-   "rijkswaterstaat.nl": 79,
+   "rijkswaterstaat.nl": 82,
    "odc-noord.nl": 77,
+   "uwv.nl": 77,
    "brabant.nl": 76,
    "svb.nl": 76,
-   "uwv.nl": 74,
    "kvk.nl": 68,
    "cultureelerfgoed.nl": 64,
    "dictu.nl": 62,
@@ -1008,14 +1006,14 @@
    "waterschaplimburg.nl": 53,
    "gratisvog.nl": 50,
    "gebruikercentraal.nl": 48,
-   "ncsc.nl": 45,
+   "ncsc.nl": 46,
    "rvr.org": 45,
    "nza.nl": 39,
    "nvwa.nl": 36,
    "ictu.nl": 36,
-   "nipv.nl": 34,
-   "politie.nl": 33,
-   "pbl.nl": 32,
+   "politie.nl": 34,
+   "pbl.nl": 33,
+   "nipv.nl": 32,
    "hansken.org": 31,
    "digid.nl": 31,
    "rvig.nl": 29,
@@ -1024,12 +1022,12 @@
    "hetcak.nl": 27,
    "cjib.nl": 27,
    "sso3w.nl": 26,
-   "duo.nl": 25,
+   "duo.nl": 26,
    "emissieautoriteit.nl": 25,
    "stopheling.nl": 24,
    "toeslagen.nl": 24,
+   "odmh.nl": 24,
    "werkenbijdefensie.nl": 23,
-   "odmh.nl": 23,
    "nctv.nl": 22,
    "limburg.nl": 22,
    "raadvanstate.nl": 21,
@@ -1037,12 +1035,13 @@
    "rijksoverheid.nl": 21,
    "nederlandwereldwijd.nl": 20,
    "ind.nl": 20,
+   "eherkenning.nl": 20,
    "dji.nl": 20,
    "ibki.nl": 20,
    "vechtstromen.nl": 20,
    "bigregister.nl": 20,
+   "nationaalarchief.nl": 20,
    "officielebekendmakingen.nl": 20,
-   "eherkenning.nl": 19,
    "zorgaanbiedersportaal.nl": 19,
    "hdsr.nl": 19,
    "hhdelfland.nl": 19,
@@ -1050,7 +1049,6 @@
    "aaenmaas.nl": 18,
    "verbeterjehuis.nl": 18,
    "ctgb.nl": 18,
-   "nationaalarchief.nl": 18,
    "ep-online.nl": 18,
    "stelselcatalogus.nl": 18,
    "tropomi.eu": 18,
@@ -1058,28 +1056,30 @@
    "justid.nl": 17,
    "werkplaatsvoorlandbouwennatuur.nl": 17,
    "douane.nl": 17,
+   "hogeraad.nl": 17,
    "werkenvoornederland.nl": 17,
    "dezi.nl": 16,
    "minienm.nl": 16,
+   "defensie.nl": 15,
    "istandaarden.nl": 15,
-   "coa.nl": 15,
+   "huurcommissie.nl": 15,
    "waarborg.nl": 15,
-   "hogeraad.nl": 15,
    "federatieveservice.nl": 14,
    "leeroverdeholocaust.nl": 14,
-   "huurcommissie.nl": 14,
+   "coa.nl": 14,
    "dopingautoriteit.nl": 14,
    "scp.nl": 14,
    "werkenbijdeoverheid.nl": 14,
+   "dus-i.nl": 13,
    "globio.info": 13,
    "odijmond.nl": 12,
    "p-direkt.nl": 12,
    "onderzoekmetmensen.nl": 12,
    "minienw.nl": 12,
+   "waarderingskamer.nl": 12,
    "waddenzee.nl": 12,
    "pkioverheid.nl": 12,
    "datawonen.nl": 11,
-   "dus-i.nl": 11,
    "bcld-config.nl": 11,
    "justis.nl": 11,
    "topinkomens.nl": 11,
@@ -1087,11 +1087,11 @@
    "farmatec.nl": 11,
    "sbv-z.nl": 11,
    "burgernet.nl": 11,
+   "rekenkamer.nl": 11,
    "deltaprogramma.nl": 11,
    "igj.nl": 11,
-   "defensie.nl": 10,
+   "registersocialehygiene.nl": 10,
    "schadedoormijnbouw.nl": 10,
-   "waarderingskamer.nl": 10,
    "ilent.nl": 10,
    "nationaalcoordinatorgroningen.nl": 10,
    "cpb.nl": 10,
@@ -1099,15 +1099,14 @@
    "mensenrechten.nl": 10,
    "e-tol.nl": 10,
    "pianoo.nl": 10,
-   "rekenkamer.nl": 10,
    "minszw.nl": 10,
    "emissieregistratie.nl": 10,
    "uziregister.nl": 9,
    "inspectieview.nl": 9,
-   "registersocialehygiene.nl": 9,
    "donorregister.nl": 9,
    "sawa-vth.nl": 9,
    "zelfinspectie.nl": 9,
+   "awti.nl": 9,
    "ofgv.nl": 9,
    "brba.nl": 9,
    "cbg-meb.nl": 9,
@@ -1121,7 +1120,6 @@
    "nlarbeidsinspectie.nl": 8,
    "nl-alert.nl": 8,
    "aivd.nl": 8,
-   "awti.nl": 8,
    "opwegnaarzes.nl": 8,
    "vrachtwagenheffing.nl": 8,
    "rwsgolfdag.nl": 8,
@@ -1129,10 +1127,12 @@
    "digitoegankelijk.nl": 7,
    "cbi.eu": 7,
    "mycoa.nl": 7,
+   "kansspelautoriteit.nl": 7,
    "mijnslachtofferzaak.nl": 7,
    "nlplatform.com": 7,
    "productenmeldwijzer.nl": 7,
    "venster.nl": 7,
+   "vaarweginformatie.nl": 7,
    "doemeemetmdt.nl": 7,
    "belastingdienst-cn.nl": 7,
    "atkm.nl": 7,
@@ -1145,19 +1145,19 @@
    "risicotoolboxbodem.nl": 7,
    "staatvandeuitvoering.nl": 7,
    "forensischinstituut.nl": 6,
+   "forumstandaardisatie.nl": 6,
    "postcovidonderzoek.nl": 6,
    "cruksregister.nl": 6,
    "dcat-ap-donl.nl": 6,
-   "kansspelautoriteit.nl": 6,
    "leeroverzicht.nl": 6,
    "lees-rijk.nl": 6,
    "rijksictdashboard.nl": 6,
    "zorginzicht.nl": 6,
-   "vaarweginformatie.nl": 6,
    "volksgezondheidenzorg.info": 6,
    "fiod.nl": 6,
    "rijksacademie.nl": 6,
    "domeinenrz.nl": 6,
+   "lma.nl": 6,
    "crimediggers.nl": 6,
    "nationaleombudsman.nl": 6,
    "nldesignsystem.nl": 6,
@@ -1165,6 +1165,7 @@
    "tlokb.nl": 6,
    "opwegnaarseb.nl": 6,
    "functiegebouwrijksoverheid.nl": 6,
+   "denkvooruit.nl": 6,
    "lbio.nl": 6,
    "mijncn.nl": 6,
    "two-acs.com": 6,
@@ -1177,7 +1178,6 @@
    "cggp.nl": 5,
    "nieuwsbriefrechtspraak.nl": 5,
    "rijkswaterstaatdata.nl": 5,
-   "forumstandaardisatie.nl": 5,
    "oidji.nl": 5,
    "bestandenpostbus.nl": 5,
    "centruminternationaalrecht.nl": 5,
@@ -1191,7 +1191,6 @@
    "atlasleefomgeving.nl": 5,
    "ssc-ict.nl": 5,
    "oprijk.nl": 5,
-   "lma.nl": 5,
    "politiekeambtsdragers.nl": 5,
    "bedrijfscommissieoverheid.nl": 5,
    "huisvoorklokkenluiders.nl": 5,
@@ -1203,7 +1202,6 @@
    "internetconsultatie.nl": 5,
    "wodc.nl": 5,
    "ikwerkvoornederland.nl": 5,
-   "denkvooruit.nl": 5,
    "tenderned.nl": 5,
    "mijncyberrijbewijs.nl": 5,
    "naarnederland.nl": 5,
@@ -1247,6 +1245,7 @@
    "kabinetvandekoning.nl": 4,
    "belastingles.nl": 4,
    "bureauwbtv.nl": 4,
+   "nationaalinnovatieloketveehouderij.nl": 4,
    "ccmo.nl": 4,
    "collectienederland.nl": 4,
    "kolonialecollecties.nl": 4,
@@ -1254,6 +1253,7 @@
    "kinderbescherming.nl": 4,
    "government.nl": 4,
    "prosecutionservice.nl": 4,
+   "cvte.nl": 4,
    "dejuistezorgopdejuisteplek.nl": 4,
    "doeonbeperktmee.nl": 4,
    "nederlandsesoorten.nl": 4,
@@ -1333,6 +1333,7 @@
    "beheerautoriteitwaddenzee.nl": 3,
    "uwbeslagvrijevoet.nl": 3,
    "bureaubiosecurity.nl": 3,
+   "regiobeeld.nl": 3,
    "vzinfo.nl": 3,
    "cannabisbureau.nl": 3,
    "cbgjaarverslag.nl": 3,
@@ -1343,7 +1344,6 @@
    "commissiemijnbouwschade.nl": 3,
    "npkd.nl": 3,
    "ctivd.nl": 3,
-   "cvte.nl": 3,
    "daszogefietst.nl": 3,
    "functiemix.nl": 3,
    "eiti.nl": 3,
@@ -1355,6 +1355,7 @@
    "digitalenoordzee.nl": 3,
    "dihoo.nl": 3,
    "toegangspuntmobiliteit.nl": 3,
+   "dopingwaaier.nl": 3,
    "dsta.nl": 3,
    "mvotools.nl": 3,
    "e-cert.nl": 3,
@@ -1376,13 +1377,11 @@
    "wrr.nl": 3,
    "realisatieibds.nl": 3,
    "examenbladmbo.nl": 3,
-   "nationaalinnovatieloketveehouderij.nl": 3,
    "spaceoffice.nl": 3,
    "gezondekinderopvang.nl": 3,
    "grensinfo.nl": 3,
    "informatiehuishouding.nl": 3,
    "handelingenbank.info": 3,
-   "ifv.nl": 3,
    "rijksorganisatiebeveiligingenlogistiek.nl": 3,
    "inspectiebtd.nl": 3,
    "ssc-ictspecials.nl": 3,
@@ -1547,7 +1546,6 @@
    "digitaltrustcommunity.nl": 2,
    "dihoo.eu": 2,
    "doortrappen.nl": 2,
-   "dopingwaaier.nl": 2,
    "draaiboekpsie.nl": 2,
    "dualusequickscan.nl": 2,
    "ducaphen.com": 2,
@@ -1654,6 +1652,7 @@
    "lekker-op-weg.nl": 2,
    "lerenvoorveiligheid.nl": 2,
    "life-ip-deltanatuur.nl": 2,
+   "ifv.nl": 2,
    "locov.nl": 2,
    "loketgentherapie.nl": 2,
    "loonaangifteketen.nl": 2,
@@ -1752,7 +1751,6 @@
    "rechtwijzer.nl": 2,
    "regeldrukmonitor.nl": 2,
    "regelhulp.nl": 2,
-   "regiobeeld.nl": 2,
    "regioburgemeesters.nl": 2,
    "regiosaandegrens.nl": 2,
    "regulatoryscience.nl": 2,
@@ -1895,58 +1893,59 @@
    "shiraka.nl": 1
   },
   "hosting": {
-   "self-hosted / other": 7568,
-   "Microsoft Azure": 363,
-   "Cloudflare": 244,
-   "Amazon Web Services": 215,
-   "Google Cloud": 54,
-   "Akamai": 13,
+   "self-hosted / other": 7648,
+   "Microsoft Azure": 368,
+   "Cloudflare": 246,
+   "Amazon Web Services": 218,
+   "Google Cloud": 61,
+   "Akamai": 14,
    "Fastly": 11,
    "GitHub Pages": 11,
-   "Netlify / Vercel": 9
+   "Netlify / Vercel": 10
   },
   "webserver": {
-   "(hidden)": 3601,
-   "nginx": 1952,
-   "apache": 819,
-   "-": 381,
-   "microsoft-iis": 271,
-   "microsoft-azure-application-gateway": 186,
+   "(hidden)": 3643,
+   "nginx": 1967,
+   "apache": 835,
+   "-": 382,
+   "microsoft-iis": 283,
+   "microsoft-azure-application-gateway": 189,
    "cloudflare": 178,
-   "microsoft-httpapi": 174,
-   "bigip": 129,
-   "awselb": 61,
-   "openresty": 50,
+   "microsoft-httpapi": 165,
+   "bigip": 130,
+   "awselb": 60,
+   "openresty": 56,
    "istio-envoy": 49,
-   "cloudfront": 41,
+   "cloudfront": 42,
+   "caddy": 40,
    "picard-lb": 40,
-   "caddy": 38,
-   "uvicorn": 33,
+   "uvicorn": 35,
    "amazons3": 31,
+   "unspecified": 30,
    "envoy": 29,
-   "unspecified": 29,
-   "kestrel": 23,
+   "kestrel": 21,
    "unknown": 20,
    "class": 16,
+   "rdw": 16,
    "n.a.": 15,
-   "rdw": 15,
    "openvpn-as": 14,
+   "akamaighost": 13,
    "7fd9fb4f-2049-429d-9f28-a078e411e07a": 13,
-   "akamaighost": 12,
-   "litespeed": 12,
    "spotler": 12,
+   "litespeed": 11,
    "tornadoserver": 11,
    "github.com": 11,
    "ponos": 10,
    "rstudio": 10,
    "sfdcedge": 8,
    "none": 8,
+   "sw-cp-server": 8,
    "server": 7,
    "jag": 6,
    "webserver": 6,
+   "vercel": 5,
    "empty": 5,
    "svbwk": 5,
-   "vercel": 4,
    "apisix": 4,
    "cpanel": 4,
    "ghs": 4,
@@ -1967,6 +1966,7 @@
    "outgrow": 2,
    "csw": 2,
    "nexus": 2,
+   "waitress": 2,
    "chartawebserver": 2,
    "seclore": 2,
    "google": 2,
@@ -1990,13 +1990,13 @@
    "crushftp": 1,
    "webseal": 1,
    "zgs": 1,
-   "bunnycdn-de1-1330": 1,
+   "bunnycdn-de1-1332": 1,
    "cak": 1,
    "icewarp": 1,
    "jetty(12.1.14)": 1,
+   "mypage": 1,
    "minio": 1,
    "xxxxxxxxxxxxxxxxxxx": 1,
-   "waitress": 1,
    "bunnycdn-wa1-1120": 1,
    "werkzeug": 1,
    "atlassianedge": 1,
@@ -2006,118 +2006,123 @@
    "super": 1
   },
   "port": {
-   "443": 7634,
-   "80": 801
+   "443": 7797,
+   "80": 7538,
+   "8443": 164,
+   "8080": 155
   },
   "tech": {
-   "HSTS": 5790,
-   "Nginx": 2005,
-   "Apache HTTP Server": 819,
-   "jQuery": 784,
-   "HTTP/3": 695,
-   "Microsoft ASP.NET": 607,
-   "Envoy": 493,
-   "PHP": 479,
-   "Bootstrap": 325,
-   "IIS": 276,
-   "Windows Server": 273,
-   "Cloudflare": 244,
-   "jQuery UI": 226,
-   "Amazon Web Services": 215,
-   "Basic": 197,
-   "MySQL": 179,
-   "WordPress": 179,
+   "HSTS": 5844,
+   "Nginx": 2038,
+   "Apache HTTP Server": 835,
+   "jQuery": 794,
+   "HTTP/3": 703,
+   "Microsoft ASP.NET": 627,
+   "Envoy": 494,
+   "PHP": 485,
+   "Bootstrap": 329,
+   "IIS": 289,
+   "Windows Server": 286,
+   "Cloudflare": 246,
+   "jQuery UI": 224,
+   "Amazon Web Services": 218,
+   "Basic": 201,
+   "MySQL": 181,
+   "WordPress": 181,
    "Microsoft HTTPAPI": 174,
-   "Azure": 170,
-   "F5 BigIP": 166,
+   "Azure": 172,
+   "F5 BigIP": 167,
    "Drupal": 162,
-   "jQuery Migrate": 159,
-   "Modernizr": 115,
-   "Java": 109,
-   "Azure Front Door": 104,
+   "jQuery Migrate": 158,
+   "Modernizr": 114,
+   "Java": 110,
+   "Azure Front Door": 108,
    "Select2": 103,
-   "Amazon CloudFront": 100,
-   "Amazon S3": 84,
-   "Node.js": 83,
-   "Yoast SEO": 80,
-   "Plesk": 75,
-   "Google Tag Manager": 74,
-   "cdnjs": 68,
-   "Python": 67,
-   "Vue.js": 63,
-   "Google Analytics": 62,
+   "Amazon CloudFront": 102,
+   "Node.js": 86,
+   "Amazon S3": 85,
+   "Yoast SEO": 79,
+   "Google Tag Manager": 77,
+   "Plesk": 76,
+   "Python": 71,
+   "cdnjs": 70,
+   "Vue.js": 65,
+   "Slick": 62,
    "Amazon ELB": 61,
-   "Slick": 61,
-   "Ruby": 59,
-   "Ruby on Rails": 58,
-   "Ubuntu": 55,
-   "Google Cloud": 54,
-   "Google Cloud CDN": 54,
-   "reCAPTCHA": 52,
-   "OpenResty": 50,
-   "WordPress Block Editor": 47,
+   "Google Analytics": 61,
+   "Google Cloud": 61,
+   "Google Cloud CDN": 61,
+   "Ruby": 60,
+   "Ruby on Rails": 59,
+   "Ubuntu": 56,
+   "OpenResty": 56,
+   "reCAPTCHA": 51,
+   "WordPress Block Editor": 50,
+   "Google Hosted Libraries": 47,
    "Hammer.js": 46,
+   "RequireJS": 46,
+   "jsDelivr": 46,
    "Citrix": 46,
-   "jsDelivr": 44,
    "Elliptic": 44,
-   "Google Hosted Libraries": 42,
    "React": 41,
+   "Red Hat": 41,
    "Cloudflare Bot Management": 39,
-   "Red Hat": 39,
+   "Nuxt.js": 38,
    "Stimulus": 37,
-   "Nuxt.js": 36,
-   "Yoast SEO Premium": 35,
-   "Underscore.js": 34,
-   "Caddy": 33,
+   "Underscore.js": 35,
+   "Caddy": 35,
+   "Uvicorn": 35,
    "Clipboard.js": 33,
-   "Uvicorn": 33,
+   "OpenSSL": 33,
+   "Yoast SEO Premium": 33,
    "Laravel": 32,
-   "OpenSSL": 32,
    "Koko Analytics": 32,
    "Varnish": 31,
-   "jQuery CDN": 30,
+   "Prototype": 29,
    "Lodash": 29,
    "Webpack": 29,
+   "Font Awesome": 29,
+   "jQuery CDN": 28,
    "Next.js": 28,
-   "Font Awesome": 28,
    "D3": 25,
-   "RequireJS": 24,
    "Kestrel": 23,
    "Popper": 22,
-   "DataTables": 21,
    "BootstrapCDN": 21,
    "Microsoft Power BI": 21,
+   "DataTables": 20,
    "MyFonts": 19,
    "Matomo Analytics": 19,
-   "Moment.js": 18,
-   "Django": 17,
-   "Lightbox": 17,
+   "Django": 19,
+   "Moment.js": 19,
+   "WPML": 16,
+   "Lightbox": 16,
    "AngularJS": 15,
-   "WPML": 15,
-   "Unpkg": 14,
-   "WP Rocket": 14,
-   "Google Maps": 14,
+   "Unpkg": 15,
    "Oracle Dynamic Monitoring Service": 14,
    "Oracle WebLogic Server": 14,
-   "SDL Tridion": 14,
    "OpenLayers": 13,
+   "WP Rocket": 13,
+   "Adobe Fonts": 13,
+   "Typekit": 13,
+   "Express": 13,
    "LiteSpeed": 12,
-   "Adobe Fonts": 12,
-   "Typekit": 12,
+   "Alpine.js": 12,
+   "Google Maps": 12,
    "Amazon ALB": 12,
-   "Express": 12,
+   "Outlook Web App": 12,
    "NVD3": 12,
    "C3.js": 11,
    "Microsoft Ajax Content Delivery Network": 11,
    "Highcharts": 11,
-   "Alpine.js": 11,
    "TornadoServer": 11,
    "Dynatrace": 11,
    "Dynatrace RUM": 11,
-   "Outlook Web App": 11,
+   "SDL Tridion": 11,
    "Momice": 11,
    "Fastly": 11,
    "GitHub Pages": 11,
+   "Chart.js": 10,
+   "Cloudflare Browser Insights": 10,
    "Bootbox.js": 10,
    "GitLab": 10,
    "Snowplow Analytics": 10,
@@ -2126,39 +2131,38 @@
    "Debian": 9,
    "Polylang": 9,
    "ReadSpeaker": 9,
-   "Chart.js": 8,
    "Azure Edge Network": 8,
    "Socket.io": 8,
-   "Cloudflare Browser Insights": 8,
-   "Nextcloud": 8,
    "MkDocs": 8,
-   "Blazor": 8,
    "Statamic": 8,
+   "Backbone.js": 7,
+   "Vercel": 7,
    "Gravity Forms": 7,
-   "OWL Carousel": 7,
-   "Backbone.js": 6,
-   "Vercel": 6,
-   "Cookiebot": 6,
-   "YouTube": 6,
+   "WordPress Site Editor": 7,
+   "Blazor": 7,
+   "Nextcloud": 7,
+   "CodeIgniter": 6,
    "Elementor": 6,
-   "WordPress Site Editor": 6,
    "MediaWiki": 6,
-   "Prototype": 5,
    "MathJax": 5,
    "Swagger UI": 5,
+   "FitVids.JS": 5,
+   "Magnific Popup": 5,
+   "OWL Carousel": 5,
    "Livewire": 5,
-   "CodeIgniter": 5,
    "Chosen": 5,
    "ZURB Foundation": 5,
    "gunicorn": 5,
    "Application Request Routing": 5,
+   "Contact Form 7": 5,
+   "Jitsi": 5,
+   "Twitter": 5,
    "LiteSpeed Cache": 5,
    "Litespeed Cache": 5,
    "Moodle": 4,
+   "Cookiebot": 4,
    "Apache APISIX": 4,
    "Microsoft Visual Studio": 4,
-   "FitVids.JS": 4,
-   "Magnific Popup": 4,
    "Themonic Iconic One": 4,
    "Astro": 4,
    "Twitter typeahead.js": 4,
@@ -2169,19 +2173,20 @@
    "Siteimprove": 4,
    "Hugo": 4,
    "Material Design Lite": 4,
+   "YouTube": 4,
    "Piwik PRO Core": 4,
    "UIKit": 4,
-   "Jitsi": 4,
-   "Essential JS 2": 4,
+   "imagesLoaded": 4,
    "CookieYes": 4,
    "JSZip": 4,
    "Complianz": 4,
    "Onsen UI": 4,
-   "Contact Form 7": 4,
    "Linkedin Ads": 4,
    "bowser": 3,
    "ownCloud": 3,
    "Gijgo": 3,
+   "Email Encoder for Wordpress": 3,
+   "jQuery Mobile": 3,
    "Sanity": 3,
    "Sanity.io": 3,
    "Cloudinary": 3,
@@ -2195,16 +2200,15 @@
    "UNIX": 3,
    "Appcues": 3,
    "Marked": 3,
+   "Essential JS 2": 3,
    "RxJS": 3,
    "Campaign Monitor": 3,
+   "Showdown": 3,
    "Osano": 3,
-   "imagesLoaded": 3,
-   "Twitter": 3,
+   "WOW": 3,
    "Netlify": 3,
    "html2canvas": 2,
    "Google Cloud Storage": 2,
-   "Email Encoder for Wordpress": 2,
-   "jQuery Mobile": 2,
    "Microsoft Word": 2,
    "Phusion Passenger": 2,
    "waitForImages": 2,
@@ -2222,6 +2226,7 @@
    "A-Frame": 2,
    "Three.js": 2,
    "Jenkins": 2,
+   "Jetty": 2,
    "Betty Blocks": 2,
    "Bootstrap Table": 2,
    "ECharts": 2,
@@ -2233,16 +2238,14 @@
    "FullCalendar": 2,
    "TypeScript": 2,
    "Mopinion": 2,
-   "Showdown": 2,
-   "Site Kit": 2,
    "Backstretch": 2,
    "GSAP": 2,
    "sidr": 2,
    "jPlayer": 2,
    "Algolia": 2,
-   "WOW": 2,
    "wpBakery": 2,
    "AB Tasty": 2,
+   "Issuu": 2,
    "SiteOrigin Widgets Bundle": 2,
    "ThemeGrill Spacious": 2,
    "SimpleSAMLphp": 2,
@@ -2251,8 +2254,8 @@
    "October CMS": 2,
    "Twenty Twelve": 2,
    "Bokeh": 2,
-   "The Events Calendar": 2,
    "Tailwind CSS": 2,
+   "HTTP/2": 2,
    "AddToAny": 2,
    "BugHerd": 2,
    "Zipkin": 2,
@@ -2262,6 +2265,8 @@
    "Warp": 1,
    "X-Clacks-Overhead": 1,
    "Lunr.js": 1,
+   "Semantic UI": 1,
+   "WP Featherlight": 1,
    "DreamWeaver": 1,
    "Dynamics.js": 1,
    "ExpressionEngine": 1,
@@ -2284,6 +2289,7 @@
    "XRegExp": 1,
    "Starlight": 1,
    "lighttpd": 1,
+   "Cryout Creations Fluida": 1,
    "TYPO3 CMS": 1,
    "Twenty Twenty-One": 1,
    "Akamai": 1,
@@ -2293,8 +2299,8 @@
    "WP-Optimize": 1,
    "JavaServer Pages": 1,
    "Bubble": 1,
-   "Jetty": 1,
    "Tippy.js": 1,
+   "Site Kit": 1,
    "Bricks": 1,
    "ArcGIS API for JavaScript": 1,
    "Jekyll": 1,
@@ -2302,13 +2308,14 @@
    "wpCache": 1,
    "Swiper": 1,
    "SockJS": 1,
-   "Issuu": 1,
    "Sails.js": 1,
    "Flask": 1,
    "Raphael": 1,
+   "jQuery Sparklines": 1,
    "Google Font API": 1,
    "SonarQube": 1,
    "SonarQubes": 1,
+   "Anubis": 1,
    "Choices": 1,
    "SignalR": 1,
    "Highlight.js": 1,
@@ -2320,6 +2327,7 @@
    "Easy Pie Chart": 1,
    "FancyBox": 1,
    "TalentBrew": 1,
+   "The Events Calendar": 1,
    "Concrete CMS": 1,
    "Glyphicons": 1,
    "Kontent.ai": 1,
@@ -2337,53 +2345,52 @@
    "Flowbite": 1
   },
   "flag": {
-   "Version in Server header": 714,
-   "Non-prod environment answering 200": 403,
-   "HTTP auth prompt": 257,
-   "Default server page": 63,
-   "Default cloud page": 19,
-   "Directory listing": 5,
+   "Version in Server header": 726,
+   "Non-prod environment answering 200": 420,
+   "HTTP auth prompt": 248,
+   "Default server page": 78,
+   "Default cloud page": 22,
+   "Directory listing": 6,
    "Framework error page": 2
   },
   "product": {
-   "WordPress": 179,
-   "F5 BIG-IP": 166,
+   "WordPress": 181,
+   "F5 BIG-IP": 167,
    "Drupal": 162,
+   "Plesk": 84,
    "Citrix NetScaler / Gateway": 79,
-   "Plesk": 75,
-   "Apache Tomcat": 48,
+   "Apache Tomcat": 50,
    "Mendix": 28,
    "Keycloak": 23,
    "Microsoft Power BI": 21,
    "Oracle WebLogic": 20,
    "TOPdesk": 15,
-   "SDL Tridion": 14,
    "OpenVPN Access Server": 14,
-   "Parallels RAS": 12,
-   "Microsoft Exchange / OWA": 11,
+   "Parallels RAS": 13,
+   "Microsoft Exchange / OWA": 12,
+   "SDL Tridion": 11,
    "Momice": 11,
    "Grafana": 10,
    "GitLab": 10,
    "RStudio Server": 10,
    "IBM DataPower": 9,
    "JupyterHub": 9,
-   "Nextcloud": 8,
    "Statamic": 8,
    "xxllnc Zaken": 8,
    "Swagger UI / ReDoc (API docs)": 7,
    "Matomo": 7,
-   "Textannoviz": 6,
+   "Nextcloud": 7,
+   "Omnissa / VMware Horizon": 7,
    "MediaWiki": 6,
-   "Omnissa / VMware Horizon": 6,
+   "Textannoviz": 5,
+   "Jitsi Meet": 5,
    "Moodle": 4,
    "Apache APISIX": 4,
    "Elsevier Pure": 4,
    "Atlassian Confluence": 4,
-   "Jitsi Meet": 4,
    "ownCloud": 3,
    "Sanity": 3,
    "DNN Platform": 3,
-   "Mattermost": 3,
    "cPanel": 3,
    "GeoServer": 3,
    "A-Select": 3,
@@ -2393,6 +2400,7 @@
    "Atlassian Jira": 3,
    "Streamlit": 2,
    "Joomla": 2,
+   "Mattermost": 2,
    "Forgejo": 2,
    "Procurios": 2,
    "Node-RED": 2,
@@ -2417,10 +2425,10 @@
    "Craft CMS": 1
   },
   "category": {
-   "CMS": 380,
-   "Gateway / remote access": 280,
-   "Hosting panel": 78,
-   "App server": 68,
+   "CMS": 379,
+   "Gateway / remote access": 283,
+   "Hosting panel": 87,
+   "App server": 70,
    "Low-code": 30,
    "Identity": 28,
    "Data science": 24,
@@ -2428,11 +2436,11 @@
    "DevOps": 19,
    "Service desk": 15,
    "API gateway": 13,
-   "Research": 12,
+   "Mail / collaboration": 12,
    "Wiki": 12,
-   "File sharing": 11,
-   "Mail / collaboration": 11,
+   "Research": 11,
    "Events": 11,
+   "File sharing": 10,
    "Monitoring": 10,
    "Chat / video": 10,
    "Analytics": 9,
@@ -2445,31 +2453,31 @@
    "Open data": 1
   },
   "licence_oss": {
-   "WordPress": 179,
+   "WordPress": 181,
    "Drupal": 162,
-   "Apache Tomcat": 48,
+   "Apache Tomcat": 50,
    "Keycloak": 23,
    "Grafana": 10,
    "GitLab": 10,
    "RStudio Server": 10,
    "JupyterHub": 9,
-   "Nextcloud": 8,
    "Swagger UI / ReDoc (API docs)": 7,
    "Matomo": 7,
-   "Textannoviz": 6,
+   "Nextcloud": 7,
    "MediaWiki": 6,
+   "Textannoviz": 5,
+   "Jitsi Meet": 5,
    "Moodle": 4,
    "Apache APISIX": 4,
-   "Jitsi Meet": 4,
    "ownCloud": 3,
    "DNN Platform": 3,
-   "Mattermost": 3,
    "GeoServer": 3,
    "A-Select": 3,
    "Sonatype Nexus Repository": 3,
    "Matrix Synapse": 3,
    "Streamlit": 2,
    "Joomla": 2,
+   "Mattermost": 2,
    "Forgejo": 2,
    "Node-RED": 2,
    "Jenkins": 2,
@@ -2488,32 +2496,33 @@
    "Concrete CMS": 1
   },
   "eol": {
-   "jQuery 1.4.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 24,
+   "jQuery 1.4.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 25,
    "Bootstrap 3.4.1 \u2014 EOL Jul 2019": 19,
+   "jQuery 3.3.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 17,
    "Apache HTTP Server 2.4.29 \u2014 2.4.2x (2017-18)": 17,
-   "jQuery 3.3.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 16,
    "Apache HTTP Server 2.4.37 \u2014 2.4.3x (2018-19)": 12,
    "Bootstrap 3.3.6 \u2014 EOL Jul 2019": 11,
    "Bootstrap 3.0.0 \u2014 EOL Jul 2019": 10,
    "jQuery 3.0.0 \u2014 <3.5: XSS CVE-2020-11022/11023": 10,
-   "OpenSSL 1.1.1k \u2014 EOL Sep 2023": 9,
-   "PHP 7.4.33 \u2014 EOL Nov 2022": 8,
+   "PHP 7.4.33 \u2014 EOL Nov 2022": 9,
+   "OpenSSL 1.1.1k \u2014 EOL Sep 2023": 8,
    "Bootstrap 4.1.3 \u2014 EOL Jan 2023": 5,
    "jQuery 1.9.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 5,
    "jQuery 1.10.2 \u2014 <3.5: XSS CVE-2020-11022/11023": 5,
+   "jQuery 1.7.2 \u2014 <3.5: XSS CVE-2020-11022/11023": 5,
    "jQuery 3.2.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 4,
+   "jQuery 3.1.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 4,
    "PHP 8.1.34 \u2014 EOL Dec 2025": 4,
    "jQuery 3.4.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 4,
    "Bootstrap 3.4.8 \u2014 EOL Jul 2019": 4,
    "Bootstrap 4.3.1 \u2014 EOL Jan 2023": 3,
    "Drupal 7 \u2014 EOL Jan 2025": 3,
    "jQuery 1.11.3 \u2014 <3.5: XSS CVE-2020-11022/11023": 3,
-   "jQuery 3.1.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 3,
    "Bootstrap 3.3.7 \u2014 EOL Jul 2019": 3,
-   "jQuery 1.7.2 \u2014 <3.5: XSS CVE-2020-11022/11023": 3,
    "Nginx 1.18.0 \u2014 <=1.19 (2021 or older)": 3,
    "jQuery 2.1.4 \u2014 <3.5: XSS CVE-2020-11022/11023": 3,
    "jQuery 1.12.4 \u2014 <3.5: XSS CVE-2020-11022/11023": 3,
+   "jQuery 1.4.2 \u2014 <3.5: XSS CVE-2020-11022/11023": 2,
    "jQuery 1.6.4 \u2014 <3.5: XSS CVE-2020-11022/11023": 2,
    "jQuery 1.11.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 2,
    "Bootstrap 4.1.1 \u2014 EOL Jan 2023": 2,
@@ -2521,13 +2530,11 @@
    "Bootstrap 4.4.1 \u2014 EOL Jan 2023": 2,
    "jQuery 3.1.0 \u2014 <3.5: XSS CVE-2020-11022/11023": 2,
    "Drupal 9 \u2014 EOL Nov 2023": 2,
-   "jQuery 1.2.1 \u2014 <3.5: XSS CVE-2020-11022/11023": 1,
    "PHP 8.0.30 \u2014 EOL Nov 2023": 1,
-   "PHP 7.3.33 \u2014 EOL Nov 2022": 1,
    "jQuery 1.8.3 \u2014 <3.5: XSS CVE-2020-11022/11023": 1,
    "jQuery 1.4.4 \u2014 <3.5: XSS CVE-2020-11022/11023": 1,
    "jQuery 2.2.4 \u2014 <3.5: XSS CVE-2020-11022/11023": 1,
-   "jQuery 1.4.2 \u2014 <3.5: XSS CVE-2020-11022/11023": 1,
+   "jQuery 1.11.0 \u2014 <3.5: XSS CVE-2020-11022/11023": 1,
    "OpenSSL 1.0.2k \u2014 EOL 2019": 1,
    "jQuery 1.8.2 \u2014 <3.5: XSS CVE-2020-11022/11023": 1,
    "jQuery 2.1.0 \u2014 <3.5: XSS CVE-2020-11022/11023": 1,
@@ -2536,30 +2543,30 @@
    "jQuery 3.4.0 \u2014 <3.5: XSS CVE-2020-11022/11023": 1
   },
   "eol_product": {
-   "jQuery": 98,
+   "jQuery": 104,
    "Bootstrap": 62,
    "Apache HTTP Server": 29,
    "PHP": 14,
-   "OpenSSL": 10,
+   "OpenSSL": 9,
    "Drupal": 5,
    "Nginx": 3
   },
   "licence_com": {
-   "F5 BIG-IP": 166,
+   "F5 BIG-IP": 167,
+   "Plesk": 84,
    "Citrix NetScaler / Gateway": 79,
-   "Plesk": 75,
    "Mendix": 28,
    "Microsoft Power BI": 21,
    "Oracle WebLogic": 20,
    "TOPdesk": 15,
-   "SDL Tridion": 14,
    "OpenVPN Access Server": 14,
-   "Parallels RAS": 12,
-   "Microsoft Exchange / OWA": 11,
+   "Parallels RAS": 13,
+   "Microsoft Exchange / OWA": 12,
+   "SDL Tridion": 11,
    "Momice": 11,
    "IBM DataPower": 9,
    "xxllnc Zaken": 8,
-   "Omnissa / VMware Horizon": 6,
+   "Omnissa / VMware Horizon": 7,
    "Elsevier Pure": 4,
    "Atlassian Confluence": 4,
    "Sanity": 3,
@@ -2571,10 +2578,10 @@
    "Kontent.ai": 1
   },
   "product_nonprod": {
-   "F5 BIG-IP": 42,
+   "F5 BIG-IP": 43,
    "Drupal": 12,
    "WordPress": 11,
-   "Plesk": 8,
+   "Plesk": 9,
    "Keycloak": 8,
    "Citrix NetScaler / Gateway": 6,
    "Oracle WebLogic": 6,
@@ -2588,17 +2595,16 @@
    "IBM DataPower": 2,
    "SDL Tridion": 2,
    "ownCloud": 1,
-   "Mattermost": 1,
    "A-Select": 1,
    "Betty Blocks": 1,
    "Grafana": 1,
-   "MediaWiki": 1,
    "Textannoviz": 1,
    "Nextcloud": 1,
    "GitLab": 1,
    "RStudio Server": 1,
    "October CMS": 1,
    "Matrix Synapse": 1,
+   "MediaWiki": 1,
    "Atlassian Jira": 1
   },
   "licence_src": {
@@ -3725,9 +3731,9 @@
    "defensie.nl": [
     "acc.defensie.nl",
     "acc.magazines.defensie.nl",
-    "bericht.defensie.nl",
-    "defensie.nl",
-    "dev.defensie.nl"
+    "api.baz.diensten.dev.defensie.nl",
+    "beheer.baz.diensten.dev.defensie.nl",
+    "bericht.defensie.nl"
    ],
    "digitaltrustcenter.nl": [
     "acc.digitaltrustcenter.nl",
@@ -4073,7 +4079,7 @@
     "autodiscover.venster.nl",
     "dienstverlening.venster.nl",
     "dienstverleningskompas.venster.nl",
-    "test.dienstverleningskompas.venster.nl"
+    "jeugdzorgmonitor.venster.nl"
    ],
    "digitaleoverheid.nl": [
     "accept.digitaleoverheid.nl",
@@ -4323,6 +4329,13 @@
     "test.vtv2018.nl",
     "vtv2018.nl",
     "www.vtv2018.nl"
+   ],
+   "rekenkamer.nl": [
+    "access1.rekenkamer.nl",
+    "access2.rekenkamer.nl",
+    "autodiscover.rekenkamer.nl",
+    "blikopnederland.rekenkamer.nl",
+    "connect.rekenkamer.nl"
    ],
    "stopheling.nl": [
     "accp-api.stopheling.nl",
@@ -4852,8 +4865,8 @@
     "autodiscover.awti.nl",
     "awti.nl",
     "kennisbank.awti.nl",
-    "pushmail.awti.nl",
-    "rdgateway.awti.nl"
+    "mail.awti.nl",
+    "pushmail.awti.nl"
    ],
    "beschermdecultuurgoederen.nl": [
     "autodiscover.beschermdecultuurgoederen.nl",
@@ -4899,7 +4912,7 @@
     "collabra.cvte.nl",
     "cvte.nl",
     "examenplein.cvte.nl",
-    "mx2.cvte.nl"
+    "mail.cvte.nl"
    ],
    "dekinderombudsman.nl": [
     "autodiscover.dekinderombudsman.nl",
@@ -5042,13 +5055,6 @@
     "rcgog.nl",
     "www.rcgog.nl"
    ],
-   "rekenkamer.nl": [
-    "autodiscover.rekenkamer.nl",
-    "blikopnederland.rekenkamer.nl",
-    "coronarekening.rekenkamer.nl",
-    "english.rekenkamer.nl",
-    "fileshare.rekenkamer.nl"
-   ],
    "ruimtevoorderivier.nl": [
     "autodiscover.ruimtevoorderivier.nl",
     "ruimtevoorderivier.nl",
@@ -5104,6 +5110,13 @@
     "dialin.lbio.nl",
     "ems.lbio.nl",
     "formulieren.lbio.nl"
+   ],
+   "centralecommissiedierproeven.nl": [
+    "avd-acc.centralecommissiedierproeven.nl",
+    "avd.centralecommissiedierproeven.nl",
+    "centralecommissiedierproeven.nl",
+    "english.centralecommissiedierproeven.nl",
+    "www.centralecommissiedierproeven.nl"
    ],
    "avghelpdeskzorg.nl": [
     "avghelpdeskzorg.nl",
@@ -5357,10 +5370,21 @@
     "ws.bureauwsnp.nl",
     "www.bureauwsnp.nl"
    ],
+   "regiobeeld.nl": [
+    "buurtatlas.regiobeeld.nl",
+    "regiobeeld.nl",
+    "www.regiobeeld.nl"
+   ],
    "vzinfo.nl": [
     "buurtatlas.vzinfo.nl",
     "vzinfo.nl",
     "www.vzinfo.nl"
+   ],
+   "nationaalinnovatieloketveehouderij.nl": [
+    "c.f071.nationaalinnovatieloketveehouderij.nl",
+    "f071.nationaalinnovatieloketveehouderij.nl",
+    "nationaalinnovatieloketveehouderij.nl",
+    "www.nationaalinnovatieloketveehouderij.nl"
    ],
    "c2000.nl": [
     "c2000.nl",
@@ -5431,11 +5455,6 @@
    "centraalexamenvwo.nl": [
     "centraalexamenvwo.nl",
     "www.centraalexamenvwo.nl"
-   ],
-   "centralecommissiedierproeven.nl": [
-    "centralecommissiedierproeven.nl",
-    "english.centralecommissiedierproeven.nl",
-    "www.centralecommissiedierproeven.nl"
    ],
    "cert.nl": [
     "cert.nl",
@@ -5820,6 +5839,7 @@
    ],
    "dopingwaaier.nl": [
     "dopingwaaier.nl",
+    "stage.dopingwaaier.nl",
     "www.dopingwaaier.nl"
    ],
    "draaiboekpsie.nl": [
@@ -6118,11 +6138,6 @@
     "kerncijfers.ifv.nl",
     "link.ifv.nl",
     "mail.ifv.nl"
-   ],
-   "nationaalinnovatieloketveehouderij.nl": [
-    "f071.nationaalinnovatieloketveehouderij.nl",
-    "nationaalinnovatieloketveehouderij.nl",
-    "www.nationaalinnovatieloketveehouderij.nl"
    ],
    "faculteitmilitairewetenschappen.nl": [
     "faculteitmilitairewetenschappen.nl",
@@ -6996,10 +7011,6 @@
     "regelhulp.nl",
     "www.regelhulp.nl"
    ],
-   "regiobeeld.nl": [
-    "regiobeeld.nl",
-    "www.regiobeeld.nl"
-   ],
    "regioburgemeesters.nl": [
     "regioburgemeesters.nl",
     "www.regioburgemeesters.nl"
@@ -7592,9 +7603,9 @@
    "500": [
     "3dviewer.tno.nl",
     "a-dynamics.tno.nl",
-    "a-testplesk01.tno.nl",
-    "a27a12ringutrecht.nl",
-    "acc2.leer-rijk.nl"
+    "a27houtenhooipolder.nl",
+    "acc2.leer-rijk.nl",
+    "api-ota.belastingdienst.nl"
    ],
    "200": [
     "3wbalie.sso3w.nl",
@@ -7612,10 +7623,10 @@
    ],
    "302": [
     "a-redactie.tno.nl",
-    "a-web-plesk81.hex.tno.nl",
     "aanbesteding-suite.rdw.nl",
     "aangifte.politie.nl",
-    "acc-api.rivm.nl"
+    "acc-api.rivm.nl",
+    "acc-bestellingen.rivm.nl"
    ],
    "418": [
     "aankoopcalculator.aerius.nl",
@@ -7639,18 +7650,18 @@
     "acc.api-sec.p-direkt.nl"
    ],
    "401": [
-    "acc-cms.projects.rvo.nl",
     "acc-europese-subsidies.rvo.nl",
     "acc-fcd-bemobile-aid-triggers.rws.nl",
     "acc-fcd-bemobile-trajectorien.rws.nl",
-    "acc.api.p-direkt.nl"
+    "acc.api.p-direkt.nl",
+    "acc.cbi.eu"
    ],
    "503": [
     "acc-maps.rijkswaterstaat.nl",
     "acc-maps.rws.nl",
     "acc-webform.rvo.nl",
-    "acc.di.huc.knaw.nl",
-    "acc.kamerindeklas.nl"
+    "acc.kamerindeklas.nl",
+    "acc.login.odc-noord.nl"
    ],
    "202": [
     "acc.api.knaw.nl",
@@ -7666,28 +7677,22 @@
    ],
    "504": [
     "acc.digitaltwin.rws.nl",
-    "algoritmeregister.ai.flevoland.nl"
-   ],
-   "429": [
-    "acceptatie.uzipas.lir.cibg.nl",
-    "behandel.bigregister.nl",
-    "bestandsportaal.cibg.nl",
-    "data.collectienederland.nl",
-    "docs.playground.cobra.cibg.nl"
+    "algoritmeregister.ai.flevoland.nl",
+    "ih-static.rvo.nl"
    ],
    "502": [
     "admin.vragenlijst.rivm.nl",
     "air-climatedata.tno.nl",
     "api-a.tno.nl",
-    "api.casedb.lsp-acc.rivm.nl",
-    "api.casedb.lsp-dev.rivm.nl"
+    "api.tno.nl",
+    "app-climate02.hex.tno.nl"
    ],
    "303": [
     "beagle-test.uwv.nl",
     "beagle.uwv.nl",
-    "cloud.nioo.knaw.nl",
     "intranet.schadedoormijnbouw.nl",
-    "oam.a-dc.ba.uwv.nl"
+    "oam.a-dc.ba.uwv.nl",
+    "oam.p-dc.ba.uwv.nl"
    ],
    "409": [
     "csoacct.vacaturebeheer.werkenbijdeoverheid.nl",
@@ -7695,6 +7700,11 @@
     "helpdesk.rijksacademie.nl",
     "tanap.nationaalarchief.nl",
     "videoplatform.cbs.nl"
+   ],
+   "429": [
+    "digikoppeling2.cibg.nl",
+    "mijn.donorregister.nl",
+    "test.digikoppeling.cibg.nl"
    ],
    "204": [
     "e-mail.uwv.nl",
@@ -7708,14 +7718,8 @@
     "events.werkenbijdji.nl",
     "registration.one-conference.nl"
    ],
-   "406": [
-    "kinderopvang.acc.toeslagen.nl"
-   ],
    "422": [
     "ldn-inbox.labs.dans.knaw.nl"
-   ],
-   "426": [
-    "spapps.waterschaplimburg.nl"
    ],
    "410": [
     "wadsup.beheerautoriteitwaddenzee.nl"
@@ -7728,9 +7732,9 @@
    "3xx": [
     "1.ivory.nctv.nl",
     "a-redactie.tno.nl",
-    "a-web-plesk81.hex.tno.nl",
     "a16rotterdam.nl",
-    "a2vonderenkerensheide.nl"
+    "a2vonderenkerensheide.nl",
+    "aaenmaas.nl"
    ],
    "4xx": [
     "2372083.informatieservice.nederlandwereldwijd.nl",
@@ -7742,9 +7746,9 @@
    "5xx": [
     "3dviewer.tno.nl",
     "a-dynamics.tno.nl",
-    "a-testplesk01.tno.nl",
-    "a27a12ringutrecht.nl",
-    "acc-maps.rijkswaterstaat.nl"
+    "a27houtenhooipolder.nl",
+    "acc-maps.rijkswaterstaat.nl",
+    "acc-maps.rws.nl"
    ],
    "2xx": [
     "3wbalie.sso3w.nl",
@@ -7972,9 +7976,9 @@
    "dus-i.nl": [
     "aanvraag.dus-i.nl",
     "beoordeling.dus-i.nl",
+    "broker.dus-i.nl",
     "dus-i.nl",
-    "gebruiker-beheer.dus-i.nl",
-    "mailing.dus-i.nl"
+    "gebruiker-beheer.dus-i.nl"
    ],
    "uziregister.nl": [
     "aanvragen.uziregister.nl",
@@ -8136,7 +8140,7 @@
     "forumstandaardisatie.nl",
     "magazine.forumstandaardisatie.nl",
     "test-dictu.forumstandaardisatie.nl",
-    "www.forumstandaardisatie.nl"
+    "videobellen.forumstandaardisatie.nl"
    ],
    "referentiegrootboekschema.nl": [
     "acc-dictu.referentiegrootboekschema.nl",
@@ -8329,10 +8333,10 @@
    ],
    "defensie.nl": [
     "acc.defensie.nl",
+    "api.baz.diensten.dev.defensie.nl",
+    "beheer.baz.diensten.dev.defensie.nl",
     "bericht.defensie.nl",
-    "defensie.nl",
-    "dev.defensie.nl",
-    "english.defensie.nl"
+    "cd1.acc.defensie.nl"
    ],
    "dictu.nl": [
     "acc.dictu.nl",
@@ -8432,8 +8436,8 @@
     "acc.kansspelautoriteit.nl",
     "autodiscover.kansspelautoriteit.nl",
     "file.kansspelautoriteit.nl",
-    "sandbox.kansspelautoriteit.nl",
-    "test.kansspelautoriteit.nl"
+    "kansspelautoriteit.nl",
+    "sandbox.kansspelautoriteit.nl"
    ],
    "leer-rijk.nl": [
     "acc.leer-rijk.nl",
@@ -8662,7 +8666,7 @@
     "aiot.coa.nl",
     "api-aiot.coa.nl",
     "autodiscover.coa.nl",
-    "bemsnotif.coa.nl"
+    "coa.nl"
    ],
    "vechtstromen.nl": [
     "acceptatie-zaaksysteem.vechtstromen.nl",
@@ -8785,6 +8789,13 @@
     "digikoppeling-oa.schadedoormijnbouw.nl",
     "digikoppeling.schadedoormijnbouw.nl"
    ],
+   "nipv.nl": [
+    "acceptatie.nipv.nl",
+    "acceptatie.wvsv.nipv.nl",
+    "archief.acceptatie.nipv.nl",
+    "archief.nipv.nl",
+    "autodiscover.nipv.nl"
+   ],
    "pacemweb.nl": [
     "acceptatie.pacemweb.nl",
     "pacemweb.nl",
@@ -8823,9 +8834,9 @@
    "vaarweginformatie.nl": [
     "acceptatie.vaarweginformatie.nl",
     "api.acceptatie.vaarweginformatie.nl",
+    "api.vaarweginformatie.nl",
     "vaarmelder.vaarweginformatie.nl",
-    "vaarweginformatie.nl",
-    "www.acceptatie.vaarweginformatie.nl"
+    "vaarweginformatie.nl"
    ],
    "volksgezondheidenzorg.info": [
     "acceptatie.volksgezondheidenzorg.info",
@@ -8844,8 +8855,8 @@
     "acceptatie.waarderingskamer.nl",
     "autodiscover.waarderingskamer.nl",
     "download.waarderingskamer.nl",
-    "gemeenteportaal.waarderingskamer.nl",
-    "mijn.waarderingskamer.nl"
+    "exchange.waarderingskamer.nl",
+    "gemeenteportaal.waarderingskamer.nl"
    ],
    "ilent.nl": [
     "acceptatie.wio.ilent.nl",
@@ -8853,13 +8864,6 @@
     "easyrules.ilent.nl",
     "english.ilent.nl",
     "ilent.nl"
-   ],
-   "nipv.nl": [
-    "acceptatie.wvsv.nipv.nl",
-    "archief.acceptatie.nipv.nl",
-    "archief.nipv.nl",
-    "autodiscover.nipv.nl",
-    "beheer-tgv-acceptatie.nipv.nl"
    ],
    "zorgcsp.nl": [
     "acceptatie.zorgcsp.nl",
@@ -9151,8 +9155,8 @@
     "amice.lma.nl",
     "autodiscover.lma.nl",
     "lma.nl",
-    "test.lma.nl",
-    "www.lma.nl"
+    "prod.amice.lma.nl",
+    "test.lma.nl"
    ],
    "ndw.nu": [
     "analytics.ndw.nu",
@@ -9284,7 +9288,7 @@
     "auth.hogeraad.nl",
     "autodiscover.hogeraad.nl",
     "desktop.hogeraad.nl",
-    "mail.hogeraad.nl"
+    "icg.hogeraad.nl"
    ],
    "slo.nl": [
     "apps.slo.nl",
@@ -9414,8 +9418,8 @@
     "autodiscover.awti.nl",
     "awti.nl",
     "kennisbank.awti.nl",
-    "pushmail.awti.nl",
-    "smtp.awti.nl"
+    "mail.awti.nl",
+    "pushmail.awti.nl"
    ],
    "biotechnologie.nl": [
     "autodiscover.biotechnologie.nl",
@@ -9902,10 +9906,21 @@
     "burgerberaadklimaat.nl",
     "www.burgerberaadklimaat.nl"
    ],
+   "regiobeeld.nl": [
+    "buurtatlas.regiobeeld.nl",
+    "regiobeeld.nl",
+    "www.regiobeeld.nl"
+   ],
    "vzinfo.nl": [
     "buurtatlas.vzinfo.nl",
     "vzinfo.nl",
     "www.vzinfo.nl"
+   ],
+   "nationaalinnovatieloketveehouderij.nl": [
+    "c.f071.nationaalinnovatieloketveehouderij.nl",
+    "f071.nationaalinnovatieloketveehouderij.nl",
+    "nationaalinnovatieloketveehouderij.nl",
+    "www.nationaalinnovatieloketveehouderij.nl"
    ],
    "c2000.nl": [
     "c2000.nl",
@@ -10259,6 +10274,7 @@
    "cvte.nl": [
     "cvte.nl",
     "examenplein.cvte.nl",
+    "onlyoffice.cvte.nl",
     "www.cvte.nl"
    ],
    "cybersecuritycouncil.nl": [
@@ -10459,6 +10475,7 @@
    ],
    "dopingwaaier.nl": [
     "dopingwaaier.nl",
+    "stage.dopingwaaier.nl",
     "www.dopingwaaier.nl"
    ],
    "draaiboekpsie.nl": [
@@ -10820,11 +10837,6 @@
     "expertisecentrummggz.nl",
     "www.expertisecentrummggz.nl"
    ],
-   "nationaalinnovatieloketveehouderij.nl": [
-    "f071.nationaalinnovatieloketveehouderij.nl",
-    "nationaalinnovatieloketveehouderij.nl",
-    "www.nationaalinnovatieloketveehouderij.nl"
-   ],
    "faculteitmilitairewetenschappen.nl": [
     "faculteitmilitairewetenschappen.nl",
     "www.faculteitmilitairewetenschappen.nl"
@@ -11020,11 +11032,6 @@
    "ienc-kennisportaal.nl": [
     "ienc-kennisportaal.nl",
     "www.ienc-kennisportaal.nl"
-   ],
-   "ifv.nl": [
-    "ifv.nl",
-    "link.ifv.nl",
-    "www.ifv.nl"
    ],
    "iinterimrijk.nl": [
     "iinterimrijk.nl",
@@ -11299,6 +11306,10 @@
    "life-ip-deltanatuur.nl": [
     "life-ip-deltanatuur.nl",
     "www.life-ip-deltanatuur.nl"
+   ],
+   "ifv.nl": [
+    "link.ifv.nl",
+    "www.ifv.nl"
    ],
    "platformnaarwerk.nl": [
     "link.platformnaarwerk.nl",
@@ -11784,10 +11795,6 @@
    "regelhulp.nl": [
     "regelhulp.nl",
     "www.regelhulp.nl"
-   ],
-   "regiobeeld.nl": [
-    "regiobeeld.nl",
-    "www.regiobeeld.nl"
    ],
    "regioburgemeesters.nl": [
     "regioburgemeesters.nl",
@@ -12583,9 +12590,9 @@
    "caddy": [
     "acc-wkp.rws.nl",
     "ai.nioo.knaw.nl",
+    "api.mig.cbs.nl",
     "auth1.nioo.knaw.nl",
-    "chat.nioo.knaw.nl",
-    "cloud.nioo.knaw.nl"
+    "confluence.knmi.nl"
    ],
    "akamaighost": [
     "acc.expenses.sso3w.nl",
@@ -12619,7 +12626,8 @@
     "accept.ibki.nl",
     "check.opwegnaarzes.nl",
     "kentekencheck.opwegnaarzes.nl",
-    "postergenerator.denkvooruit.nl"
+    "postergenerator.denkvooruit.nl",
+    "www.postergenerator.denkvooruit.nl"
    ],
    "apisix": [
     "acceptatie.bics.rws.nl",
@@ -12674,12 +12682,19 @@
     "backend.overstroomik.nl",
     "checker.kim.rijkscloud.nl"
    ],
+   "rdw": [
+    "aks.rdw.nl",
+    "authenticatie2.rdw.nl",
+    "huisstijlweb.rdw.nl",
+    "jaarverslag.rdw.nl",
+    "mijnvoertuig.rdw.nl"
+   ],
    "openresty": [
     "alfalablog.huygens.knaw.nl",
-    "alfalablog.knaw.nl",
     "bestanden-roe.meertens.knaw.nl",
     "bnm-i.huygens.knaw.nl",
-    "brievenhermans.huygens.knaw.nl"
+    "brievenhermans.huygens.knaw.nl",
+    "cmdi.dev.huc.knaw.nl"
    ],
    "warp": [
     "api.burgemeesterworden.politiekeambtsdragers.nl"
@@ -12697,13 +12712,6 @@
     "jupyter.datalab-2.ocw.rijkscloud.nl",
     "jupyter.datalab-3.ocw.rijkscloud.nl"
    ],
-   "rdw": [
-    "authenticatie2.rdw.nl",
-    "huisstijlweb.rdw.nl",
-    "jaarverslag.rdw.nl",
-    "mijnvoertuig.rdw.nl",
-    "oeps.rdw.nl"
-   ],
    "sfdcedge": [
     "autorisatieportaal.dev.kvk.nl",
     "autorisatieportaal.kvk.nl",
@@ -12719,8 +12727,8 @@
     "tst.mercurius.sso3w.nl"
    ],
    "unspecified": [
-    "bag.basisregistraties.overheid.nl",
     "bag.test.basisregistraties.overheid.nl",
+    "bgt.basisregistraties.overheid.nl",
     "brk.basisregistraties.overheid.nl",
     "brk.test.basisregistraties.overheid.nl",
     "brt.basisregistraties.overheid.nl"
@@ -12844,6 +12852,13 @@
     "www.svb.nl",
     "www.verhalenoverdeoorlog.nl"
    ],
+   "sw-cp-server": [
+    "herkomstgezocht.nl",
+    "kolonialecollecties.nl",
+    "socialeveiligheid.knaw.nl",
+    "www.bofeb.nl",
+    "www.dutchcultureusa.com"
+   ],
    "\"\"": [
     "highcharts.cbs.nl",
     "www.cbs.nl"
@@ -12864,7 +12879,7 @@
    "zgs": [
     "itsupport.nza.nl"
    ],
-   "bunnycdn-de1-1330": [
+   "bunnycdn-de1-1332": [
     "kandidaatstellen.kiesraad.nl"
    ],
    "outgrow": [
@@ -12889,6 +12904,9 @@
    "jetty(12.1.14)": [
     "mgmt.aerius.nl"
    ],
+   "mypage": [
+    "mijnoctrooi.mypage.rvo.nl"
+   ],
    "minio": [
     "minio.labs.dans.knaw.nl"
    ],
@@ -12906,7 +12924,8 @@
     "onderzoek.uwv.nl"
    ],
    "waitress": [
-    "panoramax.ndw.nu"
+    "panoramax.ndw.nu",
+    "rki.kim.rijkscloud.nl"
    ],
    "sspr": [
     "password-new.knmi.nl",
@@ -12982,10 +13001,10 @@
   "port": {
    "80": [
     "1.ivory.nctv.nl",
-    "a-web-plesk81.hex.tno.nl",
-    "a-web-plesk81.tno.nl",
-    "a28a1knooppunthoevelaken.nl",
-    "acc-api.rivm.nl"
+    "2372083.informatieservice.nederlandwereldwijd.nl",
+    "3dviewer.tno.nl",
+    "3wbalie.sso3w.nl",
+    "55plus.datawonen.nl"
    ],
    "443": [
     "2372083.informatieservice.nederlandwereldwijd.nl",
@@ -12993,6 +13012,20 @@
     "3wbalie.sso3w.nl",
     "55plus.datawonen.nl",
     "66wz.meldknop.nl"
+   ],
+   "8443": [
+    "a-testplesk01.tno.nl",
+    "a-web-plesk81.hex.tno.nl",
+    "a-web-plesk81.tno.nl",
+    "aaenmaas.nl",
+    "acc-content.verbeterjehuis.nl"
+   ],
+   "8080": [
+    "aaenmaas.nl",
+    "acc-cms.verbeterjehuis.nl",
+    "acc-content.verbeterjehuis.nl",
+    "acc-groenesubsidiewijzer.verbeterjehuis.nl",
+    "acc-www.verbeterjehuis.nl"
    ]
   },
   "tech": {
@@ -13054,10 +13087,10 @@
    ],
    "D3": [
     "55plus.datawonen.nl",
+    "azwstatline.cbs.nl",
     "begrippenlijst.datawonen.nl",
     "btiv.datawonen.nl",
-    "calculator.aerius.nl",
-    "data.politie.nl"
+    "calculator.aerius.nl"
    ],
    "Hammer.js": [
     "55plus.datawonen.nl",
@@ -13143,26 +13176,26 @@
     "a16rotterdam.nl",
     "abdtopconsult.nl"
    ],
+   "Prototype": [
+    "a-testplesk01.tno.nl",
+    "a-web-plesk81.hex.tno.nl",
+    "a-web-plesk81.tno.nl",
+    "bartholomeusengelsman.huygens.knaw.nl",
+    "bofeb.nl"
+   ],
+   "RequireJS": [
+    "a-testplesk01.tno.nl",
+    "a-web-plesk81.hex.tno.nl",
+    "a-web-plesk81.tno.nl",
+    "academy.cbs.nl",
+    "bofeb.nl"
+   ],
    "Windows Server": [
     "a-testplesk01.tno.nl",
     "a-web-plesk81.hex.tno.nl",
     "a-web-plesk81.tno.nl",
     "a16rotterdam.nl",
     "abdtopconsult.nl"
-   ],
-   "Prototype": [
-    "a-web-plesk81.tno.nl",
-    "bartholomeusengelsman.huygens.knaw.nl",
-    "c2000-ras02.politie.nl",
-    "grotius.huygens.knaw.nl",
-    "martianus.huygens.knaw.nl"
-   ],
-   "RequireJS": [
-    "a-web-plesk81.tno.nl",
-    "academy.cbs.nl",
-    "experience.werkenbijdji.nl",
-    "jupyter.cursus.rijkscloud.nl",
-    "jupyter.datalab-2.ocw.rijkscloud.nl"
    ],
    "Cloudflare Bot Management": [
     "aaenmaas.nl",
@@ -13203,8 +13236,8 @@
     "aantekeningen-abbesteech.huygens.knaw.nl",
     "adminer.wordpress.dans.knaw.nl",
     "arrestanten40-45.niod.knaw.nl",
-    "artursdoet.huygens.knaw.nl",
-    "beatrijshandschrift.huygens.knaw.nl"
+    "beatrijshandschrift.huygens.knaw.nl",
+    "beeldarchief.rijkswaterstaat.nl"
    ],
    "MySQL": [
     "aantekeningen-abbesteech.huygens.knaw.nl",
@@ -13305,10 +13338,10 @@
    ],
    "Matomo Analytics": [
     "acc-diamonds.tno.nl",
+    "analytics-radius.raadvanstate.nl",
     "dashview.rivm.nl",
     "diamonds.tno.nl",
-    "matomo.cip-overheid.nl",
-    "monitor.aerius.nl"
+    "matomo.cip-overheid.nl"
    ],
    "Drupal": [
     "acc-dictu.toegankelijkheidsverklaring.nl",
@@ -13329,7 +13362,7 @@
     "beeldbank.brabant.nl",
     "bezoekerscentrum.rijkswaterstaat.nl",
     "bezoekerscentrum.rws.nl",
-    "dataviewer.wateropdekaart.nioo.knaw.nl"
+    "bezoekersdata.flevoland.nl"
    ],
    "Backbone.js": [
     "acc-open-wave.odijmond.nl",
@@ -13340,17 +13373,17 @@
    ],
    "Chart.js": [
     "acc-open-wave.odijmond.nl",
+    "athena.huygens.knaw.nl",
+    "bezoekersdata.flevoland.nl",
     "database.functiemix.nl",
-    "geodiensten.flevoland.nl",
-    "loket.acceptatie.rijkswaterstaat.nl",
-    "loket.rijkswaterstaat.nl"
+    "geodiensten.flevoland.nl"
    ],
    "Lodash": [
     "acc-open-wave.odijmond.nl",
     "acc.iaas-portal.odc-noord.nl",
     "acc.paas-portal.odc-noord.nl",
-    "communicatieportaal.uwv.nl",
-    "communicatieportaal.vrachtwagenheffing.nl"
+    "azwstatline.cbs.nl",
+    "communicatieportaal.uwv.nl"
    ],
    "Underscore.js": [
     "acc-open-wave.odijmond.nl",
@@ -13401,9 +13434,9 @@
    "Caddy": [
     "acc-wkp.rws.nl",
     "ai.nioo.knaw.nl",
+    "api.mig.cbs.nl",
     "auth1.nioo.knaw.nl",
-    "chat.nioo.knaw.nl",
-    "cloud.nioo.knaw.nl"
+    "confluence.knmi.nl"
    ],
    "Clipboard.js": [
     "acc.bestandenpostbus.nl",
@@ -13432,9 +13465,9 @@
    "Red Hat": [
     "acc.broloket.nl",
     "acc.nlog.nl",
+    "acceptatie2.spin.rijkswaterstaat.nl",
     "act.easy.dans.knaw.nl",
-    "act.gharvester-oai.dans.knaw.nl",
-    "act.gharvester-wcp.dans.knaw.nl"
+    "act.gharvester-oai.dans.knaw.nl"
    ],
    "Next.js": [
     "acc.client.archis.cultureelerfgoed.nl",
@@ -13482,8 +13515,8 @@
     "acc.validatie.nl",
     "gegevensportaal.belastingdienst.nl",
     "igj.rijkscloud.nl",
-    "newsroom.minienw.nl",
-    "peilprognosetoolijg.slimwatermanagement.nl"
+    "infoportal.rdi.nl",
+    "newsroom.minienw.nl"
    ],
    "Python": [
     "acc.validatie.nl",
@@ -13523,9 +13556,8 @@
    "Cookiebot": [
     "accept.metspoedbeschikbaar.nl",
     "archief.nipv.nl",
-    "nipv.nl",
     "scenarioboeken.nipv.nl",
-    "werkenbij.nipv.nl"
+    "www.metspoedbeschikbaar.nl"
    ],
    "WP Rocket": [
     "accept.metspoedbeschikbaar.nl",
@@ -13557,9 +13589,9 @@
    "BootstrapCDN": [
     "acceptatie.feature1.metainfomaker.rws.nl",
     "acceptatie.metainfomaker.rws.nl",
+    "azwstatline.cbs.nl",
     "climexp.knmi.nl",
-    "data.politie.nl",
-    "disk.acceptatie.rws.nl"
+    "data.politie.nl"
    ],
    "Gijgo": [
     "acceptatie.feature1.metainfomaker.rws.nl",
@@ -13604,8 +13636,8 @@
     "acm.sitearchief.nl",
     "aivd.sitearchief.nl",
     "antwoord.cbs.nl",
-    "autoriteitnvs.sitearchief.nl",
-    "awti.sitearchief.nl"
+    "athena.huygens.knaw.nl",
+    "autoriteitnvs.sitearchief.nl"
    ],
    "OpenSSL": [
     "act.easy.dans.knaw.nl",
@@ -13634,11 +13666,13 @@
    ],
    "Email Encoder for Wordpress": [
     "adminer.wordpress.dans.knaw.nl",
-    "phpmyadmin.wordpress.dans.knaw.nl"
+    "phpmyadmin.wordpress.dans.knaw.nl",
+    "wordpress.dans.knaw.nl"
    ],
    "FitVids.JS": [
     "adminer.wordpress.dans.knaw.nl",
     "phpmyadmin.wordpress.dans.knaw.nl",
+    "wordpress.dans.knaw.nl",
     "www.globio.info",
     "www.huygens.knaw.nl"
    ],
@@ -13653,7 +13687,8 @@
     "adminer.wordpress.dans.knaw.nl",
     "bezoekers.tweedekamer.nl",
     "groepsbezoek.tweedekamer.nl",
-    "phpmyadmin.wordpress.dans.knaw.nl"
+    "phpmyadmin.wordpress.dans.knaw.nl",
+    "wordpress.dans.knaw.nl"
    ],
    "WPML": [
     "adminer.wordpress.dans.knaw.nl",
@@ -13665,13 +13700,14 @@
    "WordPress Block Editor": [
     "adminer.wordpress.dans.knaw.nl",
     "anbi.belastingdienst.nl",
+    "blogs.dans.knaw.nl",
     "centraalaanspreekpuntpensioenen.belastingdienst.nl",
-    "co.formulierdus-i.nl",
-    "expertisecentrumzwaarwerk.tno.nl"
+    "co.formulierdus-i.nl"
    ],
    "jQuery Mobile": [
     "adminer.wordpress.dans.knaw.nl",
-    "phpmyadmin.wordpress.dans.knaw.nl"
+    "phpmyadmin.wordpress.dans.knaw.nl",
+    "wordpress.dans.knaw.nl"
    ],
    "Themonic Iconic One": [
     "adminpure.knaw.nl",
@@ -13705,24 +13741,24 @@
    ],
    "OpenResty": [
     "alfalablog.huygens.knaw.nl",
-    "alfalablog.knaw.nl",
     "bestanden-roe.meertens.knaw.nl",
     "bnm-i.huygens.knaw.nl",
-    "brievenhermans.huygens.knaw.nl"
+    "brievenhermans.huygens.knaw.nl",
+    "cmdi.dev.huc.knaw.nl"
    ],
    "Adobe Fonts": [
     "ambassador.uwv.nl",
+    "context.slo.nl",
     "dienjaar.werkenbijdefensie.nl",
     "employbrand.uwv.nl",
-    "enquete.werkenbijdefensie.nl",
-    "nwt.werkenbijdefensie.nl"
+    "keuzekompas.werkenbijdefensie.nl"
    ],
    "Typekit": [
     "ambassador.uwv.nl",
+    "context.slo.nl",
     "dienjaar.werkenbijdefensie.nl",
     "employbrand.uwv.nl",
-    "enquete.werkenbijdefensie.nl",
-    "nwt.werkenbijdefensie.nl"
+    "keuzekompas.werkenbijdefensie.nl"
    ],
    "Koko Analytics": [
     "anbi.belastingdienst.nl",
@@ -13784,10 +13820,10 @@
    ],
    "Cloudflare Browser Insights": [
     "archief.ibki.nl",
-    "biotechnologie.nl",
     "cdn.crimediggers.nl",
     "crimediggers.nl",
-    "dev.crimediggers.nl"
+    "dev.crimediggers.nl",
+    "orangecorners.com"
    ],
    "Gravity Forms": [
     "archief.nipv.nl",
@@ -13799,9 +13835,9 @@
    "OWL Carousel": [
     "archief.nipv.nl",
     "datacatalogus.rivm.nl",
-    "nipv.nl",
     "pdvnl31.dans.knaw.nl",
-    "scenarioboeken.nipv.nl"
+    "scenarioboeken.nipv.nl",
+    "www.huygens.knaw.nl"
    ],
    "X-Clacks-Overhead": [
     "aris.brabant.nl"
@@ -13888,7 +13924,7 @@
     "autodiscover.coa.nl",
     "autodiscover.waarderingskamer.nl",
     "download.waarderingskamer.nl",
-    "mail.waterschaplimburg.nl"
+    "exchange.waarderingskamer.nl"
    ],
    "Cloudinary": [
     "autorisatieportaal.kvk.nl",
@@ -13899,6 +13935,20 @@
     "autorisatieportaal.kvk.nl",
     "autorisatieportaal.test.kvk.nl",
     "autorisatieportaal.uat.kvk.nl"
+   ],
+   "Bootbox.js": [
+    "azwstatline.cbs.nl",
+    "data.politie.nl",
+    "iv3statline.cbs.nl",
+    "jmopendata.cbs.nl",
+    "mkbstatline.cbs.nl"
+   ],
+   "NVD3": [
+    "azwstatline.cbs.nl",
+    "data.politie.nl",
+    "georegister-intern.flevoland.nl",
+    "georegister.flevoland.nl",
+    "iv3statline.cbs.nl"
    ],
    "Moment.js": [
     "b-acc.asbestvolgsysteem.nl",
@@ -13912,7 +13962,7 @@
     "bwb.meertens.knaw.nl",
     "cbrnsecurity.nctv.nl",
     "kaartenbank.meertens.knaw.nl",
-    "mpgebruikers.meertens.knaw.nl"
+    "kranten-editor-fr.meertens.knaw.nl"
    ],
    "DNN": [
     "bedrijfskleding.dji.nl",
@@ -13938,9 +13988,9 @@
    "Lightbox": [
     "beeldbankbelastingdienst.nl",
     "beleidswijzer.rvr.org",
-    "beschermheiligen.meertens.knaw.nl",
     "biosconnection.tno.nl",
-    "design.ndw.nu"
+    "design.ndw.nu",
+    "docs.ndw.nu"
    ],
    "TinyMCE": [
     "beeldbankbelastingdienst.nl",
@@ -13962,10 +14012,10 @@
    ],
    "Express": [
     "beheer.rechtvaardig.nl",
+    "change2twin.sensorlab.tno.nl",
     "corona.callisto.rivm.nl",
     "libreoffice.acc.atabase.gratisvog.nl",
-    "libreoffice.atabase.gratisvog.nl",
-    "nocodb.fpsl.logisticslabs.tno.nl"
+    "libreoffice.atabase.gratisvog.nl"
    ],
    "Stimulus": [
     "bereken.uwbeslagvrijevoet.nl",
@@ -13998,8 +14048,8 @@
     "bezoekerscentrum.rijkswaterstaat.nl",
     "bezoekerscentrum.rws.nl",
     "bics.nl",
-    "locov.nl",
-    "nationaalmilieuprogramma.nl"
+    "nationaalmilieuprogramma.nl",
+    "test.bezoekerscentrum.rijkswaterstaat.nl"
    ],
    "W3 Total Cache": [
     "bezoekerscentrum.rijkswaterstaat.nl",
@@ -14007,12 +14057,25 @@
     "test.bezoekerscentrum.rijkswaterstaat.nl",
     "test.bezoekerscentrum.rws.nl"
    ],
+   "Semantic UI": [
+    "bezoekersdata.flevoland.nl"
+   ],
+   "WP Featherlight": [
+    "bezoekersdata.flevoland.nl"
+   ],
    "Momice": [
     "bijeenkomst.events.werkplaatsvoorlandbouwennatuur.nl",
     "evenement.events.werkplaatsvoorlandbouwennatuur.nl",
     "evenementen.events.werkplaatsvoorlandbouwennatuur.nl",
     "events.werkplaatsvoorlandbouwennatuur.nl",
     "netwerk.events.werkplaatsvoorlandbouwennatuur.nl"
+   ],
+   "WordPress Site Editor": [
+    "blogs.dans.knaw.nl",
+    "imlc.huygens.knaw.nl",
+    "info.bedevaart.meertens.knaw.nl",
+    "operas.huc.knaw.nl",
+    "tjalie-robinson.huygens.knaw.nl"
    ],
    "Debian": [
     "bodemloket.nl",
@@ -14070,13 +14133,6 @@
    ],
    "Solr": [
     "claircitydata.cbs.nl"
-   ],
-   "Nextcloud": [
-    "cloud.nioo.knaw.nl",
-    "nc.rivm.rijkscloud.nl",
-    "nextcloud.acc.irealisatie.nl",
-    "nextcloud.irealisatie.nl",
-    "nextcloud.rijkspas.rijkscloud.nl"
    ],
    "Forgejo": [
     "code.digitaledienst.overheid.nl",
@@ -14139,20 +14195,6 @@
     "dashboards.rijksoverheid.nl",
     "maps.ndw.nu",
     "maps.staging.ndw.nu"
-   ],
-   "Bootbox.js": [
-    "data.politie.nl",
-    "iv3statline.cbs.nl",
-    "jmopendata.cbs.nl",
-    "mkbstatline.cbs.nl",
-    "mlzopendata.cbs.nl"
-   ],
-   "NVD3": [
-    "data.politie.nl",
-    "georegister-intern.flevoland.nl",
-    "georegister.flevoland.nl",
-    "iv3statline.cbs.nl",
-    "jmopendata.cbs.nl"
    ],
    "gunicorn": [
     "dataplatform.knmi.nl",
@@ -14253,6 +14295,10 @@
     "fan-ci.sensorlab.tno.nl",
     "mgmt.aerius.nl"
    ],
+   "Jetty": [
+    "fan-ci.sensorlab.tno.nl",
+    "mgmt.aerius.nl"
+   ],
    "XRegExp": [
     "filesender.ctgb.nl"
    ],
@@ -14274,8 +14320,7 @@
     "fysiekebelasting.tno.nl",
     "platformnaarwerk.nl",
     "rooswijk.huygens.knaw.nl",
-    "werkenbij.nipv.nl",
-    "www.burgerberaadklimaat.nl"
+    "www.platformnaarwerk.nl"
    ],
    "lighttpd": [
     "g4aw.spaceoffice.nl"
@@ -14292,6 +14337,22 @@
     "www.svb.nl",
     "www.verhalenoverdeoorlog.nl"
    ],
+   "Contact Form 7": [
+    "geo.di.huc.knaw.nl",
+    "old.huc.knaw.nl",
+    "supportschonesport.nl",
+    "wow.knmi.nl",
+    "www.venster.nl"
+   ],
+   "Cryout Creations Fluida": [
+    "geo.di.huc.knaw.nl"
+   ],
+   "imagesLoaded": [
+    "geo.di.huc.knaw.nl",
+    "old.huc.knaw.nl",
+    "www.bedrijfscommissieoverheid.nl",
+    "www.sterkmedezeggenschap.nl"
+   ],
    "Bootstrap Table": [
     "georegister-intern.flevoland.nl",
     "georegister.flevoland.nl"
@@ -14307,18 +14368,25 @@
     "gn2.meet.rijkscloud.nl",
     "gn3.meet.rijkscloud.nl",
     "video.beeldbellen.dji.nl",
+    "videobellen.forumstandaardisatie.nl",
     "videobellen.opensourcewerken.nl"
    ],
    "Essential JS 2": [
     "grondwaterportaal-a.hhdelfland.nl",
     "grondwaterportaal.hhdelfland.nl",
-    "watertoetsportaal-a.hhdelfland.nl",
-    "watertoetsportaal.hhdelfland.nl"
+    "watertoetsportaal-a.hhdelfland.nl"
    ],
    "RxJS": [
     "havik.ndw.nu",
     "tellerrapportuitgebreidaanvragen.rdw.nl",
     "webcast.brabant.nl"
+   ],
+   "Twitter": [
+    "hi1.huygens.knaw.nl",
+    "overlegorgaanfysiekeleefomgeving.nl",
+    "test.bioport.huygens.knaw.nl",
+    "www.globio.info",
+    "www.overlegorgaanfysiekeleefomgeving.nl"
    ],
    "TYPO3 CMS": [
     "huurprijscheck.huurcommissie.nl"
@@ -14335,13 +14403,6 @@
     "mijncyberrijbewijs.nl",
     "one-conference.nl",
     "werkenbijde.nza.nl"
-   ],
-   "WordPress Site Editor": [
-    "imlc.huygens.knaw.nl",
-    "info.bedevaart.meertens.knaw.nl",
-    "operas.huc.knaw.nl",
-    "tjalie-robinson.huygens.knaw.nl",
-    "website.dans.knaw.nl"
    ],
    "Twenty Twenty-One": [
     "impactandfiction.huygens.knaw.nl"
@@ -14369,8 +14430,8 @@
    ],
    "MediaWiki": [
     "kennis-redactie.waterschaplimburg.nl",
-    "kennis-staging.cultureelerfgoed.nl",
     "prisma.minbzk.nl",
+    "test.kennis-staging.cultureelerfgoed.nl",
     "testkennis-redactie.waterschaplimburg.nl",
     "testkennis.hdsr.nl"
    ],
@@ -14462,9 +14523,6 @@
     "researcher.postcovidonderzoek.nl",
     "zaaksysteem-acc.hetcak.nl"
    ],
-   "Jetty": [
-    "mgmt.aerius.nl"
-   ],
    "Onsen UI": [
     "microdata-events.cbs.nl",
     "mindef-vio.nl",
@@ -14476,11 +14534,11 @@
    ],
    "Showdown": [
     "mijn.waarderingskamer.nl",
-    "paste.huc.knaw.nl"
+    "paste.huc.knaw.nl",
+    "woz-it.waarderingskamer.nl"
    ],
    "Site Kit": [
-    "mijncyberrijbewijs.nl",
-    "suriano.huygens.knaw.nl"
+    "mijncyberrijbewijs.nl"
    ],
    "Backstretch": [
     "mindef-vio.nl",
@@ -14508,6 +14566,13 @@
     "nationaalarchief.nl",
     "www.nationaalarchief.nl"
    ],
+   "Nextcloud": [
+    "nc.rivm.rijkscloud.nl",
+    "nextcloud.acc.irealisatie.nl",
+    "nextcloud.irealisatie.nl",
+    "nextcloud.rijkspas.rijkscloud.nl",
+    "nextdrive.nationaalarchief.nl"
+   ],
    "jPlayer": [
     "ndb.meertens.knaw.nl",
     "taaldetector.meertens.knaw.nl"
@@ -14518,21 +14583,11 @@
    ],
    "WOW": [
     "nlot.org.tw",
+    "voxdoc.di.huc.knaw.nl",
     "www.nlot.org.tw"
    ],
    "Awesomplete": [
     "odc.functiegebouwrijksoverheid.nl"
-   ],
-   "Contact Form 7": [
-    "old.huc.knaw.nl",
-    "supportschonesport.nl",
-    "wow.knmi.nl",
-    "www.venster.nl"
-   ],
-   "imagesLoaded": [
-    "old.huc.knaw.nl",
-    "www.bedrijfscommissieoverheid.nl",
-    "www.sterkmedezeggenschap.nl"
    ],
    "wpBakery": [
     "old.huc.knaw.nl",
@@ -14552,12 +14607,8 @@
     "opendisdata.nza.nl"
    ],
    "Issuu": [
-    "overlegorgaanfysiekeleefomgeving.nl"
-   ],
-   "Twitter": [
     "overlegorgaanfysiekeleefomgeving.nl",
-    "test.bioport.huygens.knaw.nl",
-    "www.globio.info"
+    "www.overlegorgaanfysiekeleefomgeving.nl"
    ],
    "SiteOrigin Widgets Bundle": [
     "overzicht.sitearchief.nl",
@@ -14586,6 +14637,9 @@
     "redactie.rwskennisplatform.rws.nl",
     "rwskennisplatform.rws.nl"
    ],
+   "jQuery Sparklines": [
+    "remdoc.huygens.knaw.nl"
+   ],
    "Google Font API": [
     "repository.scp.nl"
    ],
@@ -14608,6 +14662,9 @@
    "SonarQubes": [
     "sonar.ndw.nu"
    ],
+   "Anubis": [
+    "ssp.huc.knaw.nl"
+   ],
    "October CMS": [
     "staging.waarzitwatin.nl",
     "waarzitwatin.nl"
@@ -14622,10 +14679,6 @@
    "Bokeh": [
     "topasdata.tno.nl",
     "www.topasdata.tno.nl"
-   ],
-   "The Events Calendar": [
-    "travellingtexts.huygens.knaw.nl",
-    "www.nunietzwanger.nl"
    ],
    "SignalR": [
     "travelpoint.sso3w.nl"
@@ -14648,6 +14701,10 @@
    ],
    "Packery": [
     "www.belastingdienst.nl"
+   ],
+   "HTTP/2": [
+    "www.biotechnologie.nl",
+    "www.ibki.nl"
    ],
    "AddToAny": [
     "www.cbi.eu",
@@ -14672,6 +14729,9 @@
    "Zipkin": [
     "www.mijnkombijdepolitie.nl",
     "www.werkenbijdji.nl"
+   ],
+   "The Events Calendar": [
+    "www.nunietzwanger.nl"
    ],
    "Concrete CMS": [
     "www.samenbouwenaanbereikbaarheid.nl"
@@ -14733,42 +14793,42 @@
    ],
    "Default cloud page": [
     "academy.forensischinstituut.nl",
+    "beheer.baz.diensten.dev.defensie.nl",
     "bos-api.rdw.nl",
     "edg-dashboard.waterschaplimburg.nl",
-    "energyportpeelland.verbeterjehuis.nl",
-    "ftp.dji.nl"
+    "energyportpeelland.verbeterjehuis.nl"
    ],
    "Non-prod environment answering 200": [
     "acc-ags.rijkswaterstaat.nl",
     "acc-auth.rivm.nl",
     "acc-bergerselect.rws.nl",
-    "acc-ddapi-wkp.rws.nl",
-    "acc-deformatieviewer.rws.nl"
+    "acc-cms.projects.rvo.nl",
+    "acc-ddapi-wkp.rws.nl"
+   ],
+   "Default server page": [
+    "acc-cms.projects.rvo.nl",
+    "acc.forensischezorg.nl",
+    "acceptatie.vcpapp.rivm.nl",
+    "ags.rijkswaterstaat.nl",
+    "aia.pki.rws.nl"
    ],
    "HTTP auth prompt": [
-    "acc-cms.projects.rvo.nl",
     "acc-europese-subsidies.rvo.nl",
     "acc-fcd-bemobile-aid-triggers.rws.nl",
     "acc-fcd-bemobile-trajectorien.rws.nl",
-    "acc.api.p-direkt.nl"
+    "acc.api.p-direkt.nl",
+    "acc.cbi.eu"
    ],
-   "Default server page": [
-    "ags.rijkswaterstaat.nl",
-    "app-maf01.hex.tno.nl",
-    "atlas.odmh.nl",
-    "beta.huygens.knaw.nl",
-    "cadacconnect.waterschaplimburg.nl"
+   "Directory listing": [
+    "app-solodb81.hex.tno.nl",
+    "downloads.rijkswaterstaatdata.nl",
+    "etl.rijkswaterstaat.nl",
+    "mail.opwegnaarseb.nl",
+    "shiny.hr-ienw.rijkscloud.nl"
    ],
    "Framework error page": [
     "autodiscover.milieuzones.nl",
     "secure.huygens.knaw.nl"
-   ],
-   "Directory listing": [
-    "downloads.rijkswaterstaatdata.nl",
-    "etl.rijkswaterstaat.nl",
-    "mail.opwegnaarseb.nl",
-    "shiny.hr-ienw.rijkscloud.nl",
-    "va31.dans.knaw.nl"
    ]
   },
   "product": {
@@ -14875,13 +14935,6 @@
     "archief25.sitearchief.nl",
     "archief26.sitearchief.nl"
    ],
-   "Textannoviz": [
-    "artistletters.huygens.knaw.nl",
-    "brederode.huygens.knaw.nl",
-    "edition.suriano.huygens.knaw.nl",
-    "mechteldvangelre.dev.huygens.knaw.nl",
-    "mechteldvangelre.huygens.knaw.nl"
-   ],
    "Streamlit": [
     "assistent.cbs.nl",
     "gecko.cbs.nl"
@@ -14910,7 +14963,7 @@
     "autodiscover.coa.nl",
     "autodiscover.waarderingskamer.nl",
     "download.waarderingskamer.nl",
-    "mail.waterschaplimburg.nl"
+    "exchange.waarderingskamer.nl"
    ],
    "TOPdesk": [
     "bd-acc.topdesk.odc-noord.nl",
@@ -14935,8 +14988,8 @@
     "bezoekerscentrum.rijkswaterstaat.nl",
     "bezoekerscentrum.rws.nl",
     "bics.nl",
-    "locov.nl",
-    "nationaalmilieuprogramma.nl"
+    "nationaalmilieuprogramma.nl",
+    "test.bezoekerscentrum.rijkswaterstaat.nl"
    ],
    "Momice": [
     "bijeenkomst.events.werkplaatsvoorlandbouwennatuur.nl",
@@ -14944,6 +14997,13 @@
     "evenementen.events.werkplaatsvoorlandbouwennatuur.nl",
     "events.werkplaatsvoorlandbouwennatuur.nl",
     "netwerk.events.werkplaatsvoorlandbouwennatuur.nl"
+   ],
+   "Textannoviz": [
+    "brederode.huygens.knaw.nl",
+    "edition.suriano.huygens.knaw.nl",
+    "mechteldvangelre.dev.huygens.knaw.nl",
+    "mechteldvangelre.huygens.knaw.nl",
+    "translatin.huygens.knaw.nl"
    ],
    "ExpressionEngine": [
     "cbrnsecurity.nctv.nl"
@@ -14953,19 +15013,11 @@
     "mpc-vdaf.tropomi.eu"
    ],
    "Mattermost": [
-    "chat-dev.rijkscloud.nl",
     "chat.ncsc.nl",
     "mattermost.aerius.nl"
    ],
    "CKAN": [
     "claircitydata.cbs.nl"
-   ],
-   "Nextcloud": [
-    "cloud.nioo.knaw.nl",
-    "nc.rivm.rijkscloud.nl",
-    "nextcloud.acc.irealisatie.nl",
-    "nextcloud.irealisatie.nl",
-    "nextcloud.rijkspas.rijkscloud.nl"
    ],
    "Forgejo": [
     "code.digitaledienst.overheid.nl",
@@ -15024,6 +15076,7 @@
     "gn2.meet.rijkscloud.nl",
     "gn3.meet.rijkscloud.nl",
     "video.beeldbellen.dji.nl",
+    "videobellen.forumstandaardisatie.nl",
     "videobellen.opensourcewerken.nl"
    ],
    "Parallels RAS": [
@@ -15050,8 +15103,8 @@
    ],
    "MediaWiki": [
     "kennis-redactie.waterschaplimburg.nl",
-    "kennis-staging.cultureelerfgoed.nl",
     "prisma.minbzk.nl",
+    "test.kennis-staging.cultureelerfgoed.nl",
     "testkennis-redactie.waterschaplimburg.nl",
     "testkennis.hdsr.nl"
    ],
@@ -15081,6 +15134,13 @@
    "MinIO": [
     "minio.clustertool.tno.nl",
     "minio.labs.dans.knaw.nl"
+   ],
+   "Nextcloud": [
+    "nc.rivm.rijkscloud.nl",
+    "nextcloud.acc.irealisatie.nl",
+    "nextcloud.irealisatie.nl",
+    "nextcloud.rijkspas.rijkscloud.nl",
+    "nextdrive.nationaalarchief.nl"
    ],
    "Dataverse": [
     "pdvnl31.dans.knaw.nl"
@@ -15131,8 +15191,8 @@
     "uag.duo.nl",
     "werken.cjib.nl",
     "werkplek.bij.hetcak.nl",
-    "werkplek.duo.nl",
-    "werkpleksso.cbs.nl"
+    "werkplek.cbs.nl",
+    "werkplek.duo.nl"
    ],
    "Concrete CMS": [
     "www.samenbouwenaanbereikbaarheid.nl"
@@ -15182,9 +15242,9 @@
    "File sharing": [
     "acc.bestandenpostbus.nl",
     "bestandenpostbus.nl",
-    "cloud.nioo.knaw.nl",
     "nc.rivm.rijkscloud.nl",
-    "nextcloud.acc.irealisatie.nl"
+    "nextcloud.acc.irealisatie.nl",
+    "nextcloud.irealisatie.nl"
    ],
    "Hosting panel": [
     "accept2.control.ictu.nl",
@@ -15202,10 +15262,10 @@
    ],
    "Research": [
     "adminpure.knaw.nl",
-    "artistletters.huygens.knaw.nl",
     "brederode.huygens.knaw.nl",
     "edition.suriano.huygens.knaw.nl",
-    "mechteldvangelre.dev.huygens.knaw.nl"
+    "mechteldvangelre.dev.huygens.knaw.nl",
+    "mechteldvangelre.huygens.knaw.nl"
    ],
    "Analytics": [
     "analytics-radius.raadvanstate.nl",
@@ -15247,7 +15307,7 @@
     "autodiscover.coa.nl",
     "autodiscover.waarderingskamer.nl",
     "download.waarderingskamer.nl",
-    "mail.waterschaplimburg.nl"
+    "exchange.waarderingskamer.nl"
    ],
    "Service desk": [
     "bd-acc.topdesk.odc-noord.nl",
@@ -15271,11 +15331,11 @@
     "netwerk.events.werkplaatsvoorlandbouwennatuur.nl"
    ],
    "Chat / video": [
-    "chat-dev.rijkscloud.nl",
     "chat.ncsc.nl",
     "gn2.meet.rijkscloud.nl",
     "gn3.meet.rijkscloud.nl",
-    "matrix.ix.rijkscloud.nl"
+    "matrix.ix.rijkscloud.nl",
+    "matrix.perfprd1.rijkscloud.nl"
    ],
    "Open data": [
     "claircitydata.cbs.nl"
@@ -15291,8 +15351,8 @@
     "confluenceimg-acc.rvo.nl",
     "confluenceimg.rvo.nl",
     "kennis-redactie.waterschaplimburg.nl",
-    "kennis-staging.cultureelerfgoed.nl",
-    "kennisbank.awti.nl"
+    "kennisbank.awti.nl",
+    "pgb-acc.confluence.odc-noord.nl"
    ],
    "GIS": [
     "data.geo.cultureelerfgoed.nl",
@@ -15379,13 +15439,6 @@
     "archief25.sitearchief.nl",
     "archief26.sitearchief.nl"
    ],
-   "Textannoviz": [
-    "artistletters.huygens.knaw.nl",
-    "brederode.huygens.knaw.nl",
-    "edition.suriano.huygens.knaw.nl",
-    "mechteldvangelre.dev.huygens.knaw.nl",
-    "mechteldvangelre.huygens.knaw.nl"
-   ],
    "Streamlit": [
     "assistent.cbs.nl",
     "gecko.cbs.nl"
@@ -15402,6 +15455,13 @@
     "kleding.nipv.nl",
     "uitgeverij.nipv.nl"
    ],
+   "Textannoviz": [
+    "brederode.huygens.knaw.nl",
+    "edition.suriano.huygens.knaw.nl",
+    "mechteldvangelre.dev.huygens.knaw.nl",
+    "mechteldvangelre.huygens.knaw.nl",
+    "translatin.huygens.knaw.nl"
+   ],
    "ExpressionEngine": [
     "cbrnsecurity.nctv.nl"
    ],
@@ -15410,19 +15470,11 @@
     "mpc-vdaf.tropomi.eu"
    ],
    "Mattermost": [
-    "chat-dev.rijkscloud.nl",
     "chat.ncsc.nl",
     "mattermost.aerius.nl"
    ],
    "CKAN": [
     "claircitydata.cbs.nl"
-   ],
-   "Nextcloud": [
-    "cloud.nioo.knaw.nl",
-    "nc.rivm.rijkscloud.nl",
-    "nextcloud.acc.irealisatie.nl",
-    "nextcloud.irealisatie.nl",
-    "nextcloud.rijkspas.rijkscloud.nl"
    ],
    "Forgejo": [
     "code.digitaledienst.overheid.nl",
@@ -15462,6 +15514,7 @@
     "gn2.meet.rijkscloud.nl",
     "gn3.meet.rijkscloud.nl",
     "video.beeldbellen.dji.nl",
+    "videobellen.forumstandaardisatie.nl",
     "videobellen.opensourcewerken.nl"
    ],
    "TYPO3": [
@@ -15476,8 +15529,8 @@
    ],
    "MediaWiki": [
     "kennis-redactie.waterschaplimburg.nl",
-    "kennis-staging.cultureelerfgoed.nl",
     "prisma.minbzk.nl",
+    "test.kennis-staging.cultureelerfgoed.nl",
     "testkennis-redactie.waterschaplimburg.nl",
     "testkennis.hdsr.nl"
    ],
@@ -15493,6 +15546,13 @@
    "MinIO": [
     "minio.clustertool.tno.nl",
     "minio.labs.dans.knaw.nl"
+   ],
+   "Nextcloud": [
+    "nc.rivm.rijkscloud.nl",
+    "nextcloud.acc.irealisatie.nl",
+    "nextcloud.irealisatie.nl",
+    "nextcloud.rijkspas.rijkscloud.nl",
+    "nextdrive.nationaalarchief.nl"
    ],
    "Dataverse": [
     "pdvnl31.dans.knaw.nl"
@@ -15527,10 +15587,10 @@
   "eol": {
    "jQuery 1.4.1 \u2014 <3.5: XSS CVE-2020-11022/11023": [
     "aantekeningen-abbesteech.huygens.knaw.nl",
-    "artursdoet.huygens.knaw.nl",
     "beatrijshandschrift.huygens.knaw.nl",
     "bgb.huygens.knaw.nl",
-    "boschdoc.huygens.knaw.nl"
+    "boschdoc.huygens.knaw.nl",
+    "brieven-correspondenten-1900.huygens.knaw.nl"
    ],
    "Bootstrap 4.3.1 \u2014 EOL Jan 2023": [
     "acc-port-enc.rws.nl",
@@ -15556,6 +15616,13 @@
     "metainfomaker.rws.nl",
     "www.dopingautoriteit.nl"
    ],
+   "Apache HTTP Server 2.4.37 \u2014 2.4.3x (2018-19)": [
+    "acceptatie2.spin.rijkswaterstaat.nl",
+    "c3surf.knmi.nl",
+    "corona.callisto.rivm.nl",
+    "filesender.ctgb.nl",
+    "geluidsrm.rivm.nl"
+   ],
    "Bootstrap 3.4.1 \u2014 EOL Jul 2019": [
     "aflatoxinb1m1-cow.apps.feedfoodtransfer.nl",
     "cadmium-pig.apps.feedfoodtransfer.nl",
@@ -15569,14 +15636,25 @@
     "nprproviderstub.rdw.nl",
     "www.regioburgemeesters.nl"
    ],
-   "PHP 8.1.34 \u2014 EOL Dec 2025": [
-    "beschermheiligen.meertens.knaw.nl",
-    "lennep.resources.huygens.knaw.nl",
-    "vtb.meertens.knaw.nl",
-    "zalen.huc.knaw.nl"
+   "jQuery 3.1.1 \u2014 <3.5: XSS CVE-2020-11022/11023": [
+    "athena.huygens.knaw.nl",
+    "dev.formulieren.lbio.nl",
+    "dwc.knaw.nl",
+    "formulieren.lbio.nl"
    ],
-   "jQuery 1.2.1 \u2014 <3.5: XSS CVE-2020-11022/11023": [
-    "beschermheiligen.meertens.knaw.nl"
+   "Bootstrap 3.0.0 \u2014 EOL Jul 2019": [
+    "azwstatline.cbs.nl",
+    "data.politie.nl",
+    "iv3statline.cbs.nl",
+    "jmopendata.cbs.nl",
+    "mkbstatline.cbs.nl"
+   ],
+   "PHP 7.4.33 \u2014 EOL Nov 2022": [
+    "bezoekersdata.flevoland.nl",
+    "boschdoc.huygens.knaw.nl",
+    "brieven-correspondenten-1900.huygens.knaw.nl",
+    "ckcc.huygens.knaw.nl",
+    "francodevrije.huygens.knaw.nl"
    ],
    "jQuery 1.9.1 \u2014 <3.5: XSS CVE-2020-11022/11023": [
     "bgb.resources.huygens.knaw.nl",
@@ -15592,22 +15670,14 @@
     "hetverhaalvan.flevoland.nl",
     "historische-luchtfoto.flevoland.nl"
    ],
-   "PHP 7.4.33 \u2014 EOL Nov 2022": [
-    "boschdoc.huygens.knaw.nl",
-    "brieven-correspondenten-1900.huygens.knaw.nl",
-    "francodevrije.huygens.knaw.nl",
-    "lipsius.huygens.knaw.nl",
-    "rijmspreuken.huygens.knaw.nl"
+   "PHP 8.1.34 \u2014 EOL Dec 2025": [
+    "boedelbank.meertens.knaw.nl",
+    "lennep.resources.huygens.knaw.nl",
+    "vtb.meertens.knaw.nl",
+    "zalen.huc.knaw.nl"
    ],
    "PHP 8.0.30 \u2014 EOL Nov 2023": [
     "briefwisseling-bosboom-toussaint.huygens.knaw.nl"
-   ],
-   "Apache HTTP Server 2.4.37 \u2014 2.4.3x (2018-19)": [
-    "c3surf.knmi.nl",
-    "corona.callisto.rivm.nl",
-    "filesender.ctgb.nl",
-    "geluidsrm.rivm.nl",
-    "mpf.rivm.nl"
    ],
    "OpenSSL 1.1.1k \u2014 EOL Sep 2023": [
     "c3surf.knmi.nl",
@@ -15616,14 +15686,15 @@
     "sec01.dans.knaw.nl",
     "sweb11.dans.knaw.nl"
    ],
+   "jQuery 1.4.2 \u2014 <3.5: XSS CVE-2020-11022/11023": [
+    "ckcc.huygens.knaw.nl",
+    "mgw.meertens.knaw.nl"
+   ],
    "jQuery 3.4.1 \u2014 <3.5: XSS CVE-2020-11022/11023": [
     "climexp.knmi.nl",
     "disk.acceptatie.rws.nl",
     "disk.rws.nl",
     "mars.rws.nl"
-   ],
-   "PHP 7.3.33 \u2014 EOL Nov 2022": [
-    "clusiuscorrespondence2.huygens.knaw.nl"
    ],
    "jQuery 1.8.3 \u2014 <3.5: XSS CVE-2020-11022/11023": [
     "cms.mensenrechten.nl"
@@ -15640,21 +15711,9 @@
     "data.cultureelerfgoed.nl",
     "travelpoint.sso3w.nl"
    ],
-   "Bootstrap 3.0.0 \u2014 EOL Jul 2019": [
-    "data.politie.nl",
-    "iv3statline.cbs.nl",
-    "jmopendata.cbs.nl",
-    "mkbstatline.cbs.nl",
-    "mlzopendata.cbs.nl"
-   ],
    "jQuery 1.11.1 \u2014 <3.5: XSS CVE-2020-11022/11023": [
     "dataviewer.wateropdekaart.nioo.knaw.nl",
     "ndb.meertens.knaw.nl"
-   ],
-   "jQuery 3.1.1 \u2014 <3.5: XSS CVE-2020-11022/11023": [
-    "dev.formulieren.lbio.nl",
-    "dwc.knaw.nl",
-    "formulieren.lbio.nl"
    ],
    "Bootstrap 3.3.7 \u2014 EOL Jul 2019": [
     "dwc.knaw.nl",
@@ -15677,6 +15736,9 @@
     "jobs.werkenvoornederland.nl",
     "vacatures.knaw.nl"
    ],
+   "jQuery 1.11.0 \u2014 <3.5: XSS CVE-2020-11022/11023": [
+    "kranten-editor-fr.meertens.knaw.nl"
+   ],
    "Bootstrap 3.3.6 \u2014 EOL Jul 2019": [
     "manager.klopt.cibg.nl",
     "mps.tropomi.eu",
@@ -15686,6 +15748,8 @@
    ],
    "jQuery 1.7.2 \u2014 <3.5: XSS CVE-2020-11022/11023": [
     "manager.klopt.cibg.nl",
+    "migmap.meertens.knaw.nl",
+    "remdoc.huygens.knaw.nl",
     "taaldetector.meertens.knaw.nl",
     "transfer.waterschaplimburg.nl"
    ],
@@ -15693,9 +15757,6 @@
     "marsroutes.hex.tno.nl",
     "medicijnresten.org",
     "www.medicijnresten.org"
-   ],
-   "jQuery 1.4.2 \u2014 <3.5: XSS CVE-2020-11022/11023": [
-    "mgw.meertens.knaw.nl"
    ],
    "OpenSSL 1.0.2k \u2014 EOL 2019": [
     "mijntokenactiveren.logius.nl"
@@ -15766,7 +15827,7 @@
     "acceptatie.feature1.metainfomaker.rws.nl",
     "acceptatie.metainfomaker.rws.nl",
     "aflatoxinb1m1-cow.apps.feedfoodtransfer.nl",
-    "cadmium-pig.apps.feedfoodtransfer.nl"
+    "azwstatline.cbs.nl"
    ],
    "Drupal": [
     "acc.lees-rijk.nl",
@@ -15775,19 +15836,19 @@
     "www.jouwveiligeschool.nl",
     "zalen.huc.knaw.nl"
    ],
-   "PHP": [
-    "beschermheiligen.meertens.knaw.nl",
-    "boschdoc.huygens.knaw.nl",
-    "briefwisseling-bosboom-toussaint.huygens.knaw.nl",
-    "brieven-correspondenten-1900.huygens.knaw.nl",
-    "clusiuscorrespondence2.huygens.knaw.nl"
-   ],
    "Apache HTTP Server": [
+    "acceptatie2.spin.rijkswaterstaat.nl",
     "bodemrapportage.flevoland.nl",
     "c3surf.knmi.nl",
     "corona.callisto.rivm.nl",
-    "ehs.flevoland.nl",
-    "eula.flevoland.nl"
+    "ehs.flevoland.nl"
+   ],
+   "PHP": [
+    "bezoekersdata.flevoland.nl",
+    "boedelbank.meertens.knaw.nl",
+    "boschdoc.huygens.knaw.nl",
+    "briefwisseling-bosboom-toussaint.huygens.knaw.nl",
+    "brieven-correspondenten-1900.huygens.knaw.nl"
    ],
    "OpenSSL": [
     "c3surf.knmi.nl",
@@ -15861,7 +15922,7 @@
     "autodiscover.coa.nl",
     "autodiscover.waarderingskamer.nl",
     "download.waarderingskamer.nl",
-    "mail.waterschaplimburg.nl"
+    "exchange.waarderingskamer.nl"
    ],
    "TOPdesk": [
     "bd-acc.topdesk.odc-noord.nl",
@@ -15881,8 +15942,8 @@
     "bezoekerscentrum.rijkswaterstaat.nl",
     "bezoekerscentrum.rws.nl",
     "bics.nl",
-    "locov.nl",
-    "nationaalmilieuprogramma.nl"
+    "nationaalmilieuprogramma.nl",
+    "test.bezoekerscentrum.rijkswaterstaat.nl"
    ],
    "Momice": [
     "bijeenkomst.events.werkplaatsvoorlandbouwennatuur.nl",
@@ -15945,8 +16006,8 @@
     "uag.duo.nl",
     "werken.cjib.nl",
     "werkplek.bij.hetcak.nl",
-    "werkplek.duo.nl",
-    "werkpleksso.cbs.nl"
+    "werkplek.cbs.nl",
+    "werkplek.duo.nl"
    ],
    "Kontent.ai": [
     "www.uwv.nl"
@@ -15992,8 +16053,8 @@
     "accept2.control.ictu.nl",
     "accept2.web.ictu.nl",
     "beta.nmgn.huygens.knaw.nl",
-    "test.control.ictu.nl",
-    "test.web.ictu.nl"
+    "jeugdmonitor-acc.cbs.nl",
+    "test.control.ictu.nl"
    ],
    "Apache APISIX": [
     "acceptatie.bics.rws.nl",
@@ -16020,9 +16081,6 @@
     "eudamed.webservices-dbb-acc.igj.nl",
     "procesweb-test.dictu.nl"
    ],
-   "Mattermost": [
-    "chat-dev.rijkscloud.nl"
-   ],
    "Atlassian Confluence": [
     "confluenceimg-acc.rvo.nl",
     "pgb-acc.confluence.odc-noord.nl"
@@ -16039,9 +16097,6 @@
    ],
    "Grafana": [
     "grafana-acc.vm-02.azure.grid.rws.nl"
-   ],
-   "MediaWiki": [
-    "kennis-staging.cultureelerfgoed.nl"
    ],
    "IBM DataPower": [
     "kois-test.belastingdienst.nl",
@@ -16073,6 +16128,9 @@
    ],
    "Matrix Synapse": [
     "test.ix.rijkscloud.nl"
+   ],
+   "MediaWiki": [
+    "test.kennis-staging.cultureelerfgoed.nl"
    ],
    "Atlassian Jira": [
     "vws-acc.jira.odc-noord.nl"
