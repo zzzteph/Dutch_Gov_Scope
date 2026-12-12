@@ -1,0 +1,45 @@
+class,match,asn,as_name,org,descr,he_prefixes
+central-government,Politie,AS16147,UNSPECIFIED,Politie Nederland,,217.75.32.0/20
+central-government,Ministerie,AS198730,SBP,Ministerie van Financien,,185.223.84.0/24 2a04:9a00:1114::/48
+central-government,Logius,AS201082,Logius-Diginetwerk,baten-lastendienst Logius,,
+central-government,Dienst Uitvoering Onderwijs,AS202553,ODCN-NL-AS,Dienst Uitvoering Onderwijs,,147.181.12.0/22 147.181.128.0/22 147.181.133.0/24 147.181.16.0/24 147.181.17.0/24 147.181.32.0/22 147.181.36.0/22 147.181.4.0/22 147.181.44.0/22 147.181.48.0/22 147.181.52.0/22 147.181.8.0/22 2a04:9a00:1001::/48 2a04:9a00:1002::/48 2a04:9a00:1003::/48 2a04:9a00:1005::/48 2a04:9a00:1007::/48 2a04:9a00:100e::/48 2a04:9a05:1000::/47 2a04:9a05:1050::/47 2a04:9a05:1052::/47
+central-government,LOGIUS,AS202612,LOGIUS-BT-WOLK,baten-lastendienst Logius,,
+central-government,MinEZ,AS203396,MinEZ-DICTU,Ministerie van Economische Zaken,,145.12.0.0/24 145.12.10.0/24 145.12.100.0/24 145.12.101.0/24 145.12.102.0/24 145.12.103.0/24 145.12.104.0/24 145.12.105.0/24 145.12.137.0/24 145.12.20.0/24 145.12.210.0/24 145.12.216.0/24 145.12.218.0/24 145.12.219.0/24 145.12.220.0/24 145.12.221.0/24 145.12.227.0/24 145.12.242.0/24 145.12.243.0/24 145.12.26.0/24 145.12.27.0/24 145.12.31.0/24 145.12.34.0/24 145.12.36.0/24 145.12.37.0/24 145.12.40.0/24 145.12.46.0/24 145.12.47.0/24 145.12.68.0/24 145.12.69.0/24 145.69.0.0/24 145.69.100.0/24 145.69.101.0/24 145.69.102.0/24 145.69.103.0/24 145.69.104.0/24 145.69.105.0/24 145.69.106.0/24 145.69.107.0/24 145.69.108.0/24 145.69.109.0/24 145.69.110.0/24 145.69.210.0/24 145.69.216.0/24 145.69.218.0/24 145.69.219.0/24 145.69.220.0/24 145.69.221.0/24 145.69.227.0/24 145.69.242.0/24 145.69.25.0/24 145.69.42.0/24 145.69.47.0/24 193.176.148.0/22 193.176.152.0/24 2a04:9a00:1021::/48 2a04:9a00:1022::/48
+central-government,Dienst Wegverkeer,AS204635,RDW,Dienst Wegverkeer,,185.244.196.0/22 185.244.196.0/24 185.244.197.0/24 185.244.198.0/24 185.244.199.0/24 2001:67c:26ac::/48 2a0d:3d80:150::/48 2a0d:3d80:232::/48 2a0d:3d80:236::/48 2a0d:3d80:245::/48 2a0d:3d80:246::/48 2a0d:3d80:248::/48 2a0d:3d80::/29 91.213.37.0/24
+central-government,Nationaal Cyber Security Centrum,AS208153,NCSC-NL,Nationaal Cyber Security Centrum (NCSC-NL),,147.181.62.0/23 147.181.62.0/24 147.181.63.0/24 2a04:9a00:1110::/46 2a04:9a00:1110::/48 2a04:9a00:1112::/48
+central-government,Logius,AS210207,Overheidspeering,baten-lastendienst Logius,,
+central-government,Dienst Uitvoering Onderwijs,AS211636,ODCN-NL-AS,Dienst Uitvoering Onderwijs,,
+central-government,LOGIUS,AS212156,LOGIUS-AZ-2,baten-lastendienst Logius,,
+central-government,LOGIUS,AS212157,LOGIUS-AZ-1,baten-lastendienst Logius,,144.43.240.0/21 144.43.240.0/22 144.43.240.0/23 144.43.242.0/23 144.43.244.0/22 144.43.244.0/23 144.43.246.0/23 144.43.252.0/22 144.43.252.0/23 144.43.252.0/24 144.43.253.0/24 144.43.254.0/23 144.43.254.0/24 144.43.255.0/24 147.181.0.0/22 147.181.0.0/23 147.181.0.0/24 147.181.1.0/24 147.181.2.0/23 147.181.2.0/24 147.181.24.0/23 147.181.24.0/24 147.181.25.0/24 147.181.26.0/23 147.181.26.0/24 147.181.27.0/24 147.181.3.0/24 185.52.4.0/22 185.52.4.0/23 185.52.4.0/24 185.52.5.0/24 185.52.6.0/23 185.52.6.0/24 185.52.7.0/24 2a04:9a00:1010::/44 2a04:9a00:1010::/45 2a04:9a00:1010::/46 2a04:9a00:1014::/46 2a04:9a00:1018::/45 2a04:9a00:1018::/46 2a04:9a00:101c::/46 2a04:9a00:1030::/44 2a04:9a00:1030::/45 2a04:9a00:1030::/46 2a04:9a00:1034::/46 2a04:9a00:1038::/45 2a04:9a00:1038::/46 2a04:9a00:103c::/46 2a04:9a00:1040::/44 2a04:9a00:1040::/45 2a04:9a00:1040::/47 2a04:9a00:1044::/47 2a04:9a00:1048::/45 2a04:9a00:1048::/47 2a04:9a00:104c::/47
+central-government,Belastingdienst,AS24595,ASBKN,Belastingdienst,,85.159.96.0/21
+central-government,Belastingdienst,AS34663,ASBELASTINGDIENST,Belastingdienst,,185.94.120.0/22 2a04:9a01:1000::/36
+central-government,Ministerie,AS35709,TRIX,Ministerie van Justitie en Veiligheid,,95.214.16.0/24 95.214.17.0/24 95.214.18.0/24 95.214.19.0/24
+central-government,SSC-ICT,AS48037,SSO-ICT,SSC-ICT Haaglanden,,144.43.0.0/17 144.43.128.0/18 144.43.192.0/19 144.43.224.0/20 144.43.248.0/22 144.43.248.0/24 144.43.249.0/24 144.43.250.0/24 145.10.0.0/16 147.181.100.0/24 147.181.101.0/24 147.181.102.0/24 147.181.103.0/24 147.181.104.0/24 147.181.105.0/24 147.181.106.0/24 147.181.107.0/24 147.181.108.0/24 147.181.110.0/24 147.181.111.0/24 147.181.112.0/24 147.181.113.0/24 147.181.114.0/24 147.181.115.0/24 147.181.116.0/24 147.181.117.0/24 147.181.118.0/24 147.181.119.0/24 147.181.120.0/24 147.181.121.0/24 147.181.122.0/24 147.181.123.0/24 147.181.124.0/24 147.181.125.0/24 147.181.126.0/24 147.181.127.0/24 147.181.40.0/22 147.181.64.0/18 147.181.96.0/24 147.181.97.0/24 147.181.98.0/24 147.181.99.0/24 193.176.222.0/24 193.176.223.0/24 193.176.224.0/24 193.176.225.0/24 2a04:9a00:1004::/48 2a04:9a00:111c::/48 2a04:9a00:1121::/48 2a04:9a03:1010::/44 2a04:9a03:1020::/44 2a04:9a05:1054::/48
+central-government,Logius,AS62003,Logius,baten-lastendienst Logius,,144.43.240.0/21 144.43.252.0/22
+other-public-sector,Provincie,AS197016,FRIESLAND-AS,Provincie Friesland,Provincie Fryslân,194.8.236.0/23 2a07:3501:1070::/48
+other-public-sector,PROVINCIE,AS198687,PROVINCIE-NH-AS,Provincie Noord-Holland,,2a07:3501:1090::/48 91.227.192.0/24
+other-public-sector,TNO,AS2004,TNO,TNO,Dutch organization for applied scientific research,192.55.105.0/24
+other-public-sector,UWV,AS202938,Suwinet,UWV,,
+other-public-sector,Gemeente,AS203242,DD-AS,Gemeente Geldrop-Mierlo,To/From Signet / To/From VodafoneZiggo,193.176.206.0/23
+other-public-sector,Gemeente,AS203474,DFM,Gemeente De Fryske Marren,,185.114.196.0/24
+other-public-sector,Gemeente,AS205637,vri,Gemeente Amsterdam,,185.211.184.0/22 185.211.184.0/23 185.211.186.0/23 185.211.187.0/24
+other-public-sector,Gemeente,AS207275,gooisemeren,Gemeente Gooise Meren,,91.226.33.0/24
+other-public-sector,Gemeente,AS207894,SWF,Gemeente Sudwest-Fryslan,,185.114.197.0/24 2a07:3500:1c30::/48 2a07:3500:1c31::/48 2a07:3500:1c48::/48 2a07:3500:1c49::/48
+other-public-sector,Gemeente,AS208240,GMT-ROTTERDAM,Gemeente Rotterdam,,193.176.221.0/24 2a07:3500:1060::/48 2a07:3500:1061::/48
+other-public-sector,Gemeente,AS208654,GOUDA,Gemeente Gouda,,2a0e:c680::/32 45.85.148.0/22
+other-public-sector,Gemeente,AS208973,haarlem,Gemeente Haarlem,,2a07:3500:10c0::/48 45.67.104.0/22
+other-public-sector,Gemeente,AS209721,gem-schiedam,Gemeente Schiedam,,194.26.120.0/21
+other-public-sector,Gemeente,AS212151,GEM-DEN-HELDER,Gemeente Den Helder,,2a07:3500:13b8::/48 91.213.53.0/24
+other-public-sector,Gemeente,AS212585,GEMVEENENDAAL,Gemeente Veenendaal,,
+other-public-sector,Gemeente,AS212778,ASGLWD1,Gemeente Leeuwarden,,145.87.0.0/22 145.87.1.0/24 145.87.2.0/24 145.87.3.0/24 2a07:3500:12c0::/48
+other-public-sector,UWV,AS213065,UWV,Uitvoeringsinstituut werknemersverzekeringen,,145.84.24.0/23 2a07:3502:1122::/47
+other-public-sector,Gemeente,AS213099,GM-Hil,Gemeente Hilversum,,94.124.113.0/24
+other-public-sector,Gemeente,AS213132,GEMEENTEVLISSINGEN,Gemeente Vlissingen,,0.0.0.0/0 193.33.97.0/24
+other-public-sector,Gemeente,AS213324,GEMLINGEWAARD,Gemeente Lingewaard,,
+other-public-sector,Sociale Verzekeringsbank,AS218935,SVB-ASN-1,Sociale Verzekeringsbank ZBO,,
+other-public-sector,Gemeente,AS219373,ENS053,Gemeente Enschede,,2a02:5ec0::/48 45.130.216.0/23
+other-public-sector,Gemeente,AS29263,HAAGNET-AS,Gemeente Den Haag,======================================================== / Public Peers / AMS-IX INTERXION router / 217.68.48.5 / 2a02:2400:481::2 / AMS-IX NIKHEF router / 217.68.48.6 / 2a02:2400:481::3 / ===========,217.68.48.0/20 217.68.48.0/22 217.68.52.0/22 217.68.56.0/22 217.68.60.0/22 2a02:2400:4000::/34 2a02:2400:8000::/34 2a02:2400::/32 2a02:2400::/34 2a02:2400:c000::/34
+other-public-sector,Gemeente,AS51647,Gemeente-Amsterdam,Gemeente Amsterdam,,194.104.80.0/22 194.104.84.0/24 194.13.133.0/24 2a04:9fc0::/29 2a07:3500:1020::/46 46.17.24.0/21
+other-public-sector,Gemeente,AS51687,ALKMAAR,Gemeente Alkmaar,,
+other-public-sector,Gemeente,AS57124,GM-AS,Gemeente Maastricht,,141.105.144.0/21 141.105.145.0/24 185.117.76.0/22 2a01:8980::/32
+other-public-sector,Gemeente,AS58083,GEMZAANSTAD-AS,Gemeente Zaanstad,,2a07:3500:10a0::/48 91.238.141.0/24
