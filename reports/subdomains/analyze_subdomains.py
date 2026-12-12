@@ -164,8 +164,11 @@ def root(h):
 
 
 def main():
-    subs = sorted({l.strip().lower() for l in open(ROOT / "storage/rijksoverheid/subdomains.txt")
-                   if l.strip()})
+    # Every host of the scope: root domains, discovered subdomains, and the www.
+    # host of a root when it answered (most roots only exist as www).
+    roots = {l.strip().lower() for l in open(ROOT / "scope/rijksoverheid.txt") if l.strip()}
+    subs = {l.strip().lower() for l in open(ROOT / "storage/rijksoverheid/subdomains.txt")
+            if l.strip()} | roots
     # A host can answer on several ports: keep the best endpoint as primary
     # (2xx over 3xx/4xx, 443 over others) and merge tech/titles of all of them.
     endpoints = collections.defaultdict(list)
@@ -174,6 +177,7 @@ def main():
         h = (r.get("h") or "").lower().split(":")[0]
         if h:
             endpoints[h].append(r)
+    subs = sorted(subs | {h for h in endpoints if h.startswith("www.") and h[4:] in roots})
     live = {}
     for h, eps in endpoints.items():
         eps.sort(key=lambda r: (str(r.get("sc") or 9)[0], str(r.get("port") or "443") != "443"))
