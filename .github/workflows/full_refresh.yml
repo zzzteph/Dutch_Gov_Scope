@@ -105,10 +105,11 @@ jobs:
             -timeout 30 \
             -max-time 10 \
             || echo "Subfinder finished or timed out"
-          touch subfinder_raw.jsonl
+          sudo chown "$(id -u):$(id -g)" subfinder_raw.jsonl 2>/dev/null || touch subfinder_raw.jsonl
           echo "Validated subdomains: $(wc -l < subfinder_raw.jsonl)"
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: subfinder-${{ matrix.shard }}
           path: subfinder_raw.jsonl
