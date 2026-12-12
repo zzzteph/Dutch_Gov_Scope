@@ -2005,6 +2005,10 @@
    "kong": 1,
    "super": 1
   },
+  "port": {
+   "443": 7634,
+   "80": 801
+  },
   "tech": {
    "HSTS": 5790,
    "Nginx": 2005,
@@ -12973,6 +12977,22 @@
    ],
    "super": [
     "www.grensinfo.nl"
+   ]
+  },
+  "port": {
+   "80": [
+    "1.ivory.nctv.nl",
+    "a-web-plesk81.hex.tno.nl",
+    "a-web-plesk81.tno.nl",
+    "a28a1knooppunthoevelaken.nl",
+    "acc-api.rivm.nl"
+   ],
+   "443": [
+    "2372083.informatieservice.nederlandwereldwijd.nl",
+    "3dviewer.tno.nl",
+    "3wbalie.sso3w.nl",
+    "55plus.datawonen.nl",
+    "66wz.meldknop.nl"
    ]
   },
   "tech": {

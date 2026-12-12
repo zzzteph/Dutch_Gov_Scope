@@ -12,6 +12,7 @@ import csv
 import json
 import re
 from pathlib import Path
+from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "reports" / "subdomains"
@@ -151,6 +152,13 @@ EOL = {
 }
 
 
+def port_of(r):
+    if r.get("port"):
+        return str(r["port"])
+    u = urlsplit(r.get("url") or "")
+    return str(u.port or (443 if u.scheme == "https" else 80))
+
+
 def root(h):
     return ".".join(h.split(".")[-2:])
 
@@ -158,10 +166,22 @@ def root(h):
 def main():
     subs = sorted({l.strip().lower() for l in open(ROOT / "storage/rijksoverheid/subdomains.txt")
                    if l.strip()})
-    live = {}
+    # A host can answer on several ports: keep the best endpoint as primary
+    # (2xx over 3xx/4xx, 443 over others) and merge tech/titles of all of them.
+    endpoints = collections.defaultdict(list)
     for l in open(ROOT / "reports/fingerprint/httpx_compact.jsonl"):
         r = json.loads(l)
-        live[(r.get("h") or "").lower()] = r
+        h = (r.get("h") or "").lower().split(":")[0]
+        if h:
+            endpoints[h].append(r)
+    live = {}
+    for h, eps in endpoints.items():
+        eps.sort(key=lambda r: (str(r.get("sc") or 9)[0], str(r.get("port") or "443") != "443"))
+        prim = dict(eps[0])
+        prim["tech"] = sorted({t for r in eps for t in r.get("tech") or []})
+        prim["titles"] = [(r.get("t") or "").strip() for r in eps]
+        prim["ports"] = sorted({port_of(r) for r in eps})
+        live[h] = prim
 
     st = collections.defaultdict(collections.Counter)
     ex = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -175,7 +195,7 @@ def main():
     for h in subs:
         r = live.get(h)
         env = "non-prod" if ENV.search(h.split(".", 1)[0]) or ENV.search(h) else "prod/unknown"
-        row = {"host": h, "root": root(h), "env": env, "live": bool(r), "status": "", "title": "",
+        row = {"host": h, "root": root(h), "env": env, "live": bool(r), "ports": "", "status": "", "title": "",
                "server": "", "products": "", "hosting": "", "flags": "", "tech": ""}
         add("env_all", env, h)
         add("by_root_all", root(h), h)
@@ -194,7 +214,8 @@ def main():
 
         prods = []
         for name, (lic, cat, names, trx, srx) in PRODUCTS.items():
-            if set(tech) & names or (trx and trx.search(title)) or (srx and srx.search(srv)):
+            if set(tech) & names or (trx and any(trx.search(t) for t in r.get("titles") or [title])) \
+                    or (srx and srx.search(srv)):
                 prods.append(name)
                 add("product", name, h)
                 add("category", cat, h)
@@ -237,7 +258,9 @@ def main():
 
         for t in tech:
             add("tech", t, h)
-        row.update(status=sc, title=title[:120], server=srv, products="; ".join(prods),
+        for p in r.get("ports") or []:
+            add("port", p, h)
+        row.update(ports=" ".join(r.get("ports") or []), status=sc, title=title[:120], server=srv, products="; ".join(prods),
                    hosting="; ".join(hosting), flags="; ".join(flags), tech="; ".join(tech))
         rows.append(row)
 
