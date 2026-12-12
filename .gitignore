@@ -2,5 +2,6 @@
 verification_results/
 __pycache__/
 *.pyc
-.claude/
+.claude/*
+!.claude/skills/
 CLAUDE.md
