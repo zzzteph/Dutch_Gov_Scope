@@ -1,0 +1,195 @@
+name: Full scope refresh
+
+# One-off end-to-end refresh, run on the branch it is pushed to (results are
+# committed back to that same branch, never to main):
+#   1. verify     collect new candidates from the domain register, re-verify every
+#                 domain in both scope files, reconcile the two lists
+#   2. subdomains Subfinder over the whole refreshed scope, sharded in parallel
+#   3. merge      merge all shards into storage/
+#   4. asn        resolve roots + subdomains, look prefixes up on bgp.he.net and add
+#                 explicitly Dutch-government ranges to ip.txt
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/full_refresh.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: full-refresh-${{ github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  SHARDS: 20
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Install dependencies
+        run: |
+          pip install -r engine/requirements.txt
+          playwright install chromium --with-deps
+
+      # Vision (Tier 2) is used only when ANTHROPIC_API_KEY is set as a secret.
+      - name: Collect + verify + reconcile
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          python engine/revalidate_scope.py --source all --collect all --asn none \
+            --concurrency 20 2>&1 | tee verify.log
+          cat verification_results/revalidation/changes.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Upload verification results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verification-results
+          path: |
+            verification_results/
+            verify.log
+
+      - name: Commit scope changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scope/
+          git commit -m "Full refresh: re-verify scope and add new register domains" \
+            || echo "No changes to commit"
+          git pull --rebase --autostash origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
+
+  subdomains:
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Select shard
+        run: |
+          awk -v n="$SHARDS" -v s="${{ matrix.shard }}" '(NR-1) % n == s' \
+            scope/rijksoverheid.txt > shard.txt
+          echo "Shard ${{ matrix.shard }}: $(wc -l < shard.txt) domains"
+
+      - name: Run Subfinder
+        run: |
+          timeout 5400 docker run --rm \
+            -v "$PWD:/data" \
+            projectdiscovery/subfinder \
+            -dL /data/shard.txt \
+            -all \
+            -active \
+            -oJ \
+            -silent \
+            -o /data/subfinder_raw.jsonl \
+            -t 10 \
+            -timeout 30 \
+            -max-time 10 \
+            || echo "Subfinder finished or timed out"
+          touch subfinder_raw.jsonl
+          echo "Validated subdomains: $(wc -l < subfinder_raw.jsonl)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: subfinder-${{ matrix.shard }}
+          path: subfinder_raw.jsonl
+
+  merge:
+    needs: subdomains
+    if: always() && needs.subdomains.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - run: pip install tldextract
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: subfinder-*
+          path: shards
+
+      - name: Merge into storage
+        run: |
+          cat shards/*/subfinder_raw.jsonl > subfinder_all.jsonl || true
+          echo "Raw results: $(wc -l < subfinder_all.jsonl)"
+          before=$(wc -l < storage/subdomains.txt)
+          python3 engine/process_subdomains.py subfinder_all.jsonl /dev/null storage/rijksoverheid
+          after=$(wc -l < storage/subdomains.txt)
+          echo "storage/subdomains.txt: $before -> $after" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit storage changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add storage/
+          git commit -m "Full refresh: subdomain scan over the whole scope" \
+            || echo "No changes to commit"
+          git pull --rebase --autostash origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
+
+  asn:
+    needs: merge
+    if: always() && needs.merge.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - run: pip install -r engine/requirements.txt
+
+      - name: Resolve + bgp.he.net lookup
+        run: |
+          before=$(wc -l < ip.txt)
+          python engine/resolve_asn.py --source all --apply 2>&1 | tee asn.log
+          echo "ip.txt: $before -> $(wc -l < ip.txt) lines" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload ASN results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: asn-results
+          path: |
+            verification_results/
+            asn.log
+
+      - name: Commit ip.txt
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ip.txt
+          git commit -m "Full refresh: Dutch government IP ranges from bgp.he.net" \
+            || echo "No changes to commit"
+          git pull --rebase --autostash origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
