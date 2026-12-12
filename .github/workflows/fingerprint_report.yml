@@ -1,0 +1,51 @@
+name: Fingerprint report
+
+# Collects the httpx artifacts of a finished "Fingerprint subdomains" run and
+# commits a compact copy (host, status, title, server, detected tech) to the
+# branch, so the results can be analysed from git without artifact access.
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/fingerprint_report.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+env:
+  SOURCE_RUN: "48957710556"
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: httpx-*
+          path: shards
+          run-id: ${{ env.SOURCE_RUN }}
+          github-token: ${{ github.token }}
+
+      - name: Build compact results
+        run: |
+          mkdir -p reports/fingerprint
+          cat shards/*/httpx.jsonl | jq -c '{h: .input, url: .url, sc: .status_code,
+              t: .title, srv: .webserver, fav: .favicon, tech: (.tech // [])}' \
+            | sort -u > reports/fingerprint/httpx_compact.jsonl
+          echo "hosts: $(wc -l < reports/fingerprint/httpx_compact.jsonl)" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add reports/fingerprint
+          git commit -m "Fingerprint results from run ${SOURCE_RUN}" || echo "No changes"
+          git pull --rebase --autostash origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
