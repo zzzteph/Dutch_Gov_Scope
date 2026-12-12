@@ -60,7 +60,6 @@ central-government,Nationaal Cyber Security Centrum,Nationaal Cyber Security Cen
 central-government,ODC-Noord,ODC-Noord,NL-ODCN-NET1,ODC-Noord infrastructuur,147.181.8.0 - 147.181.11.255,147.181.8.0/22,1024,NL,LEGACY,323
 central-government,Ministerie,,TTV,Ministerie van Defensie,159.100.102.0 - 159.100.102.7,159.100.102.0/29,8,NL,LEGACY,0
 central-government,Eerste Kamer,,CT9,Eerste Kamer Der Staten Gener.,159.100.109.32 - 159.100.109.35,159.100.109.32/30,4,NL,LEGACY,0
-central-government,Ministry of,,UTB,Ministry of Beauty B.V.,159.100.115.124 - 159.100.115.127,159.100.115.124/30,4,NL,LEGACY,0
 central-government,Belastingdienst,,VPU,Belastingdienst Rotterdam VDI,159.100.121.60 - 159.100.121.63,159.100.121.60/30,4,NL,LEGACY,0
 central-government,Politie,,MVU,Politie Vormingscentrum B.v.,159.100.92.140 - 159.100.92.143,159.100.92.140/30,4,NL,LEGACY,0
 central-government,DICTU,,V79,DICTU VDI,159.100.95.228 - 159.100.95.231,159.100.95.228/30,4,NL,LEGACY,0
@@ -200,7 +199,6 @@ central-government,Nationaal Archief,,ARCHIEF-NET,Nationaal Archief,195.169.53.0
 central-government,Rijksdienst,,RIJKSDIENSTCE-NET,Rijksdienst voor het Cultureel Erfgoed,195.169.6.0 - 195.169.6.255,195.169.6.0/24,256,NL,ASSIGNED PA,0
 central-government,Kadaster,,NL-DIENSTKADASTER-NET3,Network of Dienst van het Kadaster,195.183.95.80 - 195.183.95.87,195.183.95.80/29,8,NL,ASSIGNED PA,0
 central-government,Ministerie,,EZNL,Ministerie van Economische Zaken,195.193.35.128 - 195.193.35.255,195.193.35.128/25,128,NL,ASSIGNED PA,0
-central-government,Ministry of,Ministry of Automattic Limited,UK-MINISTRYOFAUTOMATTIC-20180607,,195.234.108.0 - 195.234.111.255,195.234.108.0/22,1024,NL,ALLOCATED PA,0
 central-government,SSC-ICT,,OTS233942,TBI Bouw SSC-ICT diensten bv / BOTLEK RT,195.7.144.208 - 195.7.144.215,195.7.144.208/29,8,NL,ASSIGNED PA,0
 central-government,SSC-ICT,,OTS232284,TBI Bouw SSC-ICT diensten bv / ALMERE,195.7.151.208 - 195.7.151.215,195.7.151.208/29,8,NL,ASSIGNED PA,0
 central-government,Belastingdienst,,OTS840828,Belastingdienst/Centrum voor Ict / APELDOORN,195.73.1.80 - 195.73.1.83,195.73.1.80/30,4,NL,ASSIGNED PA,0
@@ -263,7 +261,7 @@ central-government,POLITIE,,POLITIE,Politie / Alphen Aan Den Rijn / This space i
 central-government,Dienst Justitiele Inrichtingen,,DIENST_JUSTITIELE_INRICHTINGEN,Dienst Justitiele Inrichtingen / Breda / This space is statically assigned.,217.100.223.8 - 217.100.223.15,217.100.223.8/29,8,NL,ASSIGNED PA,0
 central-government,Ministerie,,MINISTERIE_VAN_DEFENSIE,Ministerie Van Defensie / Zwolle / This space is statically assigned.,217.100.27.200 - 217.100.27.207,217.100.27.200/29,8,NL,ASSIGNED PA,0
 central-government,Dienst Justitiële Inrichtingen,,DIENST_JUSTITIELE_INRICHTINGEN,Dienst Justitiële Inrichtingen / Alphen Aan Den Rijn / This space is statically assigned.,217.100.41.72 - 217.100.41.79,217.100.41.72/29,8,NL,ASSIGNED PA,0
-central-government,Ministry Of,,NET-NL-Ministry-Of-Foreign-Affair-and-Trade,Ministry Of Foreign Affairs and Trade,217.111.211.120 - 217.111.211.127,217.111.211.120/29,8,NL,ASSIGNED PA,0
+central-government,Ministry Of Foreign Affairs,,NET-NL-Ministry-Of-Foreign-Affair-and-Trade,Ministry Of Foreign Affairs and Trade,217.111.211.120 - 217.111.211.127,217.111.211.120/29,8,NL,ASSIGNED PA,0
 central-government,Belastingdienst,,GEMBELGV,Gemeentelijke Belastingdienst den Haag / Den Haag,217.166.117.224 - 217.166.117.231,217.166.117.224/29,8,NL,ASSIGNED PA,0
 central-government,Raad van State,,RAADVST,Raad van State / Den Haag,217.166.120.208 - 217.166.120.215,217.166.120.208/29,8,NL,ASSIGNED PA,0
 central-government,Raad van State,,RAADVST,Raad van State / Den Haag,217.166.120.216 - 217.166.120.223,217.166.120.216/29,8,NL,ASSIGNED PA,0
@@ -289,8 +287,8 @@ central-government,Ministerie,,min-vnw-zw,Ministerie van Verkeer en Waterstaat /
 central-government,Ministerie,,min-vnw-zv,Ministerie van Verkeer en Waterstaat / ZEVENAAR,217.166.27.56 - 217.166.27.63,217.166.27.56/29,8,NL,ASSIGNED PA,0
 central-government,Ministerie,,min-vws-z,Ministerie van Verkeer en Waterstaat / ZWOLLE,217.166.27.96 - 217.166.27.103,217.166.27.96/29,8,NL,ASSIGNED PA,0
 central-government,Ministerie,,OTS29948,Ministerie van Binnenlandse Zaken / zoetermeer,217.166.30.168 - 217.166.30.175,217.166.30.168/29,8,NL,ASSIGNED PA,0
-central-government,Ministry of,,Defence,"Ivent, Ministry of Defence",217.169.224.0 - 217.169.231.255,217.169.224.0/21,2048,NL,ASSIGNED PA,3
-central-government,Ministry of,,Defence,"Ivent, Ministry of Defence",217.169.232.0 - 217.169.239.255,217.169.232.0/21,2048,NL,ASSIGNED PA,0
+central-government,Ministry of Defence,,Defence,"Ivent, Ministry of Defence",217.169.224.0 - 217.169.231.255,217.169.224.0/21,2048,NL,ASSIGNED PA,3
+central-government,Ministry of Defence,,Defence,"Ivent, Ministry of Defence",217.169.232.0 - 217.169.239.255,217.169.232.0/21,2048,NL,ASSIGNED PA,0
 central-government,Politie,Politie Nederland,NL-ITO-20001222,,217.75.32.0 - 217.75.47.255,217.75.32.0/20,4096,NL,ALLOCATED PA,0
 central-government,Dienst Justitiele Inrichtingen,,SNI3292432920_000275,Dienst Justitiele Inrichtingen (Dji) / ASSEN,31.149.12.160 - 31.149.12.163,31.149.12.160/30,4,NL,ASSIGNED PA,0
 central-government,Ministerie,,SNI3182651844_000275,Ministerie van Veiligheid en Justitie / ALMELO,31.149.130.64 - 31.149.130.67,31.149.130.64/30,4,NL,ASSIGNED PA,0
