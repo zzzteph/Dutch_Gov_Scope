@@ -44,10 +44,11 @@ jobs:
             -threads 50 -rl 100 -timeout 10 -retries 1 \
             -silent -json -o /data/httpx.jsonl \
             || echo "httpx finished or timed out"
-          touch httpx.jsonl
+          sudo chown "$(id -u):$(id -g)" httpx.jsonl 2>/dev/null || touch httpx.jsonl
           echo "Live: $(wc -l < httpx.jsonl)"
 
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: httpx-${{ matrix.shard }}
           path: httpx.jsonl
