@@ -312,6 +312,7 @@ fryske-akademy.knaw.nl
 fryske-srv01.fa.knaw.nl
 fryske1.fa.knaw.nl
 fryske2.fa.knaw.nl
+ftp.nioo.knaw.nl
 fuseki.zandbak.dans.knaw.nl
 ga-wp3.sd.di.huc.knaw.nl
 ga.sd.di.huc.knaw.nl
@@ -1026,6 +1027,7 @@ respons.meertens.knaw.nl
 rest.elaborate.huygens.knaw.nl
 retro.meertens.knaw.nl
 review.sciencefunds.knaw.nl
+revproxy.bioinf.nioo.knaw.nl
 revproxy.herseninstituut.knaw.nl
 revproxy.nin.knaw.nl
 revproxy.nioo.knaw.nl
@@ -1251,6 +1253,7 @@ web8.fa.knaw.nl
 webaccess.knaw.nl
 webaccesstest.knaw.nl
 webmail.test.knaw.nl
+webproxy.nioo.knaw.nl
 website.dans.knaw.nl
 webstats.meertens.knaw.nl
 wespennest.meertens.knaw.nl

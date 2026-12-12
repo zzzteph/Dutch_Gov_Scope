@@ -23,6 +23,7 @@ afspraken.cbs.nl
 amunet.cbs.nl
 antwoord.cbs.nl
 api.fsc.cbs.nl
+api.mig.cbs.nl
 apisimplex.cbs.nl
 argon2.cbs.nl
 assistent.cbs.nl
@@ -45,6 +46,7 @@ beta.opendata.cbs.nl
 betalinkeddata.cbs.nl
 betaopendata.cbs.nl
 blaise.cbs.nl
+blaise2.cbs.nl
 blaiseish2.cbs.nl
 blaisesupport.cbs.nl
 brandportal.cbs.nl
@@ -81,6 +83,8 @@ devtestlogin.cbs.nl
 dialin.cbs.nl
 dnsa3.cbs.nl
 dnsa4.cbs.nl
+dnsa5.cbs.nl
+dnsa6.cbs.nl
 doemee.cbs.nl
 dossierportal.cbs.nl
 download.cbs.nl
@@ -114,6 +118,7 @@ iv3-controle.beta.cbs.nl
 iv3-controle.cbs.nl
 iv3-pilot.cbs.nl
 iv3statline.cbs.nl
+iv3statline2.cbs.nl
 jeugdmonitor-acc.cbs.nl
 jeugdmonitor-prod.cbs.nl
 jeugdmonitor.cbs.nl
@@ -151,6 +156,7 @@ mijn-api.cbs.nl
 mijn.acceptatie.cbs.nl
 mijn.cbs.nl
 mkbstatline.cbs.nl
+mkbstatline2.cbs.nl
 mlzopendata.cbs.nl
 mlzstatline.cbs.nl
 mvstat.cbs.nl
@@ -242,6 +248,7 @@ werkplekom.cbs.nl
 werkpleksso.cbs.nl
 werkplektest.cbs.nl
 www-acc.cbs.nl
+www-test.beta.cbs.nl
 www-test.cbs.nl
 www.cbs.nl
 www.databestanden.cbs.nl

@@ -38,6 +38,7 @@ blackbox.demo.rijkscloud.nl
 blog.rijkscloud.nl
 bob-art.cvr.rvb.rijkscloud.nl
 bob-art.devops.rvb.rijkscloud.nl
+bob-arta.cvr.rvb.rijkscloud.nl
 bob-arto.devops.rvb.rijkscloud.nl
 bob-demo.cvr.rvb.rijkscloud.nl
 bob-demo.devops.rvb.rijkscloud.nl
@@ -136,11 +137,13 @@ dvrvb-a.rvb.rijkscloud.nl
 dvrvb-api-a.rvb.rijkscloud.nl
 dvrvb-api-acc.rvb.rijkscloud.nl
 dvrvb-api-o.devops.rvb.rijkscloud.nl
+dvrvb-api-oq.devops.rvb.rijkscloud.nl
 dvrvb-api.rvb.rijkscloud.nl
 dvrvb-app-dev.devops.rvb.rijkscloud.nl
 dvrvb-app-devu.devops.rvb.rijkscloud.nl
 dvrvb-gui-acc.rvb.rijkscloud.nl
 dvrvb-gui-dev.devops.rvb.rijkscloud.nl
+dvrvb-gui-devc.devops.rvb.rijkscloud.nl
 dvrvb-o.devops.rvb.rijkscloud.nl
 dvrvb-ow.devops.rvb.rijkscloud.nl
 dvrvb.rvb.rijkscloud.nl
@@ -152,15 +155,18 @@ elk.dgdoobi.rijkscloud.nl
 elkdmz1.ec.rijkscloud.nl
 elkdmz1.gn1.rijkscloud.nl
 elkdmz1.gn2.rijkscloud.nl
+emlinspectietool.rvb.rijkscloud.nl
 esb-demo.cvr.rvb.rijkscloud.nl
 esb-democ.cvr.rvb.rijkscloud.nl
 explorer.kim.rijkscloud.nl
 factuur.dbe-t.rvb.rijkscloud.nl
 fbs-art.cvr.rvb.rijkscloud.nl
 fbs-art.devops.rvb.rijkscloud.nl
+fbs-artm.devops.rvb.rijkscloud.nl
 fbs-artq.cvr.rvb.rijkscloud.nl
 fbs-demo.cvr.rvb.rijkscloud.nl
 fbs-demo.devops.rvb.rijkscloud.nl
+fbs-demos.devops.rvb.rijkscloud.nl
 fbs-release.cvr.rvb.rijkscloud.nl
 fbs-release.devops.rvb.rijkscloud.nl
 fbs-release9.devops.rvb.rijkscloud.nl
@@ -233,6 +239,7 @@ gitlab.sander.develop.rijkscloud.nl
 gitlab.secondary.rijkscloud.nl
 gitlab.sodm.rijkscloud.nl
 gitlab.test.ix.rijkscloud.nl
+gitlab.test.kas.rijkscloud.nl
 gitlab.test.rijkscloud.nl
 gitlab.testing.rijkscloud.nl
 gitlab.wibo.ienw.rijkscloud.nl
@@ -346,6 +353,7 @@ jupyter02.sodm.rijkscloud.nl
 jupyter03.sodm.rijkscloud.nl
 jupyterhub01.mintst2.rijkscloud.nl
 jupyterhub02.mintst2.rijkscloud.nl
+kanboard.ix.rijkscloud.nl
 kevin.devops.rvb.rijkscloud.nl
 keycloak-acc.rvb.rijkscloud.nl
 keycloak-devops.devops.rvb.rijkscloud.nl
@@ -373,6 +381,7 @@ kibana.jenv.rijkscloud.nl
 kibana.oai.rijkscloud.nl
 kibana.ocw.rijkscloud.nl
 kibana.rapportage.rijkscloud.nl
+kibana.rdi.rijkscloud.nl
 kibana.rvb.rijkscloud.nl
 kibana.sodm.rijkscloud.nl
 kibana.test.ix.rijkscloud.nl
@@ -643,6 +652,7 @@ resolv2.rw1.rijkscloud.nl
 resources.dev.dgdoobi.rijkscloud.nl
 revolution.rijkscloud.nl
 rijkscloud.nl
+rki.kim.rijkscloud.nl
 rmq.front.ix.rijkscloud.nl
 rmq.ix.rijkscloud.nl
 rmq1.oai.rijkscloud.nl
@@ -793,6 +803,7 @@ superset.analyse.ilt.rijkscloud.nl
 superset.demo.ix.rijkscloud.nl
 superset.dev.fib.ienw.rijkscloud.nl
 superset.dgdoobi.rijkscloud.nl
+synapse.matrix.ix.rijkscloud.nl
 synapse.rijkscloud.nl
 tenantapp.ec.rijkscloud.nl
 test.ix.rijkscloud.nl
@@ -859,6 +870,7 @@ wildcard.objects.rw1.rijkscloud.nl
 www.dvrvb-app-dev.devops.rvb.rijkscloud.nl
 www.dvrvb-gui-dev.devops.rvb.rijkscloud.nl
 www.gisbim-app-dev.devops.rvb.rijkscloud.nl
+www.jenkins.devops.rvb.rijkscloud.nl
 www.keycloak-devops.devops.rvb.rijkscloud.nl
 www.objects.gn3.rijkscloud.nl
 www.rapportage.rijkscloud.nl
