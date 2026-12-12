@@ -1,0 +1,53 @@
+name: Fingerprint subdomains
+
+# One request per host (plus same-host redirects): httpx fetches the landing
+# page of every Rijksoverheid subdomain and runs Wappalyzer fingerprints on it.
+# Results are uploaded as artifacts only; nothing is committed.
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/fingerprint.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: fingerprint-${{ github.ref_name }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  httpx:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Select shard
+        run: |
+          sort -u storage/rijksoverheid/subdomains.txt \
+            | awk -v s="${{ matrix.shard }}" '(NR-1) % 10 == s' > hosts.txt
+          echo "Shard ${{ matrix.shard }}: $(wc -l < hosts.txt) hosts"
+
+      - name: Run httpx tech detection
+        run: |
+          timeout 4800 docker run --rm -v "$PWD:/data" projectdiscovery/httpx \
+            -l /data/hosts.txt \
+            -td -title -server -sc -favicon -fhr \
+            -threads 50 -rl 100 -timeout 10 -retries 1 \
+            -silent -json -o /data/httpx.jsonl \
+            || echo "httpx finished or timed out"
+          touch httpx.jsonl
+          echo "Live: $(wc -l < httpx.jsonl)"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: httpx-${{ matrix.shard }}
+          path: httpx.jsonl
