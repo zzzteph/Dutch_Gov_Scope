@@ -41,15 +41,22 @@ def main():
     tech_db, cats = load_wappalyzer(Path(args.wa_dir))
 
     hosts = collections.defaultdict(set)        # host -> {tech}
-    versions = collections.defaultdict(collections.Counter)
+    answered = set()
+    host_versions = collections.defaultdict(set)   # (tech) -> {(host, version)}
     for l in open(ROOT / "reports/fingerprint/httpx_compact.jsonl"):
         r = json.loads(l)
         h = (r.get("h") or "").lower()
+        answered.add(h)
         for t in r.get("tech") or []:
             name, _, ver = t.partition(":")
             hosts[h].add(name)
             if ver and ver != "-":
-                versions[name][ver] += 1
+                host_versions[name].add((h, ver))
+    # count each host once per version, even if it answered on several ports
+    versions = collections.defaultdict(collections.Counter)
+    for name, pairs in host_versions.items():
+        for _, ver in pairs:
+            versions[name][ver] += 1
 
     owner_class = {}
     ip_csv = ROOT / "reports/ip/hosts_ips.csv"
@@ -89,9 +96,9 @@ def main():
 
     hc = collections.Counter(owner_class.get(h, "unresolved") for h in hosts)
     L = ["# Technology on Rijksoverheid hosts", "",
-         f"{len(hosts)} hosts answered on 80/443/8080/8443 and {len(per_tech)} distinct "
-         "technologies were detected (Wappalyzer fingerprints of the landing page). Full "
-         "table: `technology.csv`.", "",
+         f"{len(answered)} hosts answered on 80/443/8080/8443; {len(hosts)} of them had at "
+         f"least one of {len(per_tech)} distinct technologies detected (Wappalyzer "
+         "fingerprints of the landing page). Full table: `technology.csv`.", "",
          "## Hosts by owner of the IP space", "",
          "| IP owner (reports/ip) | Answering hosts |", "|---|--:|"]
     for c in ("central-government", "other-public-sector", "cloud/cdn", "provider", "unresolved"):
@@ -111,7 +118,7 @@ def main():
                  (f", +{len(by_cat[c]) - 12} more" if len(by_cat[c]) > 12 else ""))
         L.append("")
     (OUT / "technology.md").write_text("\n".join(L))
-    print(f"{len(hosts)} hosts, {len(per_tech)} technologies -> {OUT / 'technology.md'}")
+    print(f"{len(answered)} answered, {len(hosts)} with tech, {len(per_tech)} technologies -> {OUT / 'technology.md'}")
 
 
 if __name__ == "__main__":

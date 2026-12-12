@@ -1,0 +1,358 @@
+technology,hosts,categories,open_source,top_versions,central_gov_ip,other_public_ip,cloud_ip,provider_ip,website
+HSTS,7569,Security,,,2379,468,1812,2038,https://www.rfc-editor.org/rfc/rfc6797#section-6.1
+Nginx,2264,Web servers; Reverse proxies,,"1.24.0 (31), 1.31.10 (18), 1.26.3 (11), 1.30.8 (8)",846,468,380,463,https://nginx.org/en
+Apache HTTP Server,1288,Web servers,True,"2 (200), 2.4.62 (24), 2.4.29 (17), 2.4.71 (12)",233,141,94,593,https://httpd.apache.org/
+HTTP/3,1019,Miscellaneous,,,1,28,612,203,https://httpwg.org/
+jQuery,865,JavaScript libraries,,"3.7.1 (62), 3.5.1 (33), 3.6.0 (31), 1.4.1 (25)",271,82,134,331,https://jquery.com
+IIS,837,Web servers,,10.0 (832),429,37,41,54,https://www.iis.net
+Windows Server,834,Operating systems,,,430,36,41,51,https://microsoft.com/windowsserver
+Microsoft ASP.NET,788,Web frameworks,,4.0.30319 (56),99,29,132,442,https://www.asp.net
+PHP,548,Programming languages,,"8.2.36 (77), 8.3.37 (26), 8.5.13 (13), 8.4.28 (11)",154,94,110,153,https://php.net
+Envoy,519,Reverse proxies,,,11,1,431,51,https://www.envoyproxy.io/
+Bootstrap,350,UI frameworks,,"3.4.1 (20), 5.3.3 (14), 3.3.6 (11), 3.0.0 (10)",146,28,65,96,https://getbootstrap.com
+Cloudflare,284,CDN,,,8,6,211,38,https://www.cloudflare.com
+jQuery UI,231,JavaScript libraries,,"1.13.2 (12), 1.11.4 (10), 1.12.1 (7), 1.14.1 (3)",48,12,20,147,https://jqueryui.com
+Amazon Web Services,224,PaaS,,,13,0,163,43,https://aws.amazon.com/
+WordPress,207,CMS; Blogs,True,"7.2 (44), 7.1.5 (11), 7.1.3 (6), 6.9.12 (2)",40,65,46,46,https://wordpress.org
+MySQL,205,Databases,,,40,65,45,46,https://mysql.com
+Basic,201,Security,,,71,15,43,72,https://tools.ietf.org/html/rfc7617
+Azure,196,PaaS,,,2,0,177,0,https://azure.microsoft.com
+Drupal,187,CMS,True,"11 (51), 10 (10), 7 (3), 8 (2)",100,3,16,49,https://www.drupal.org/
+Microsoft HTTPAPI,179,Web servers,False,2.0 (179),29,13,77,58,https://learn.microsoft.com/en-us/windows/win32/http/http-api-start-page
+F5 BigIP,176,Reverse proxies,,,143,2,0,27,https://www.f5.com/products/big-ip-services
+jQuery Migrate,170,JavaScript libraries,,"3.4.1 (66), 3.6.0 (31), 3.5.2 (5), 1.4.1 (2)",72,16,30,48,https://github.com/jquery/jquery-migrate
+Java,134,Programming languages,,,66,11,16,25,https://java.com
+Modernizr,128,JavaScript libraries,,,3,3,1,112,https://modernizr.com
+Azure Front Door,126,Load balancers,,,0,0,112,0,https://docs.microsoft.com/en-us/azure/frontdoor/
+Select2,103,JavaScript libraries,,,6,1,3,93,https://select2.org/
+Plesk,103,Hosting panels,,,0,27,46,18,https://www.plesk.com
+Amazon CloudFront,102,CDN,,,0,0,84,17,https://aws.amazon.com/cloudfront/
+Google Tag Manager,94,Tag managers,,,7,11,30,33,https://www.google.com/tagmanager
+Node.js,92,Programming languages,,,27,7,28,25,https://nodejs.org
+Yoast SEO,90,SEO; WordPress plugins,True,"28.9 (45), 29.0 (25), 28.6 (6), 27.7 (4)",31,7,29,18,https://yoast.com/wordpress/plugins/seo/
+Amazon S3,88,CDN,,,11,0,39,37,https://aws.amazon.com/s3/
+Google Analytics,78,Analytics,,,3,2,39,22,https://google.com/analytics
+cdnjs,75,CDN,True,,8,6,20,38,https://cdnjs.com
+Python,72,Programming languages,,3.11.16 (1),24,26,17,4,https://python.org
+Ruby,67,Programming languages,,,11,3,49,4,https://ruby-lang.org
+Ubuntu,66,Operating systems,,,0,12,9,39,https://www.ubuntu.com/server
+Ruby on Rails,66,Web frameworks,,,11,3,49,3,https://rubyonrails.org
+Vue.js,65,JavaScript frameworks,,,16,7,18,24,https://vuejs.org
+Slick,64,JavaScript libraries,,,33,6,4,19,https://kenwheeler.github.io/slick
+RequireJS,61,JavaScript frameworks,,,14,3,7,30,https://requirejs.org
+Amazon ELB,61,Load balancers,,,0,0,61,0,https://aws.amazon.com/elasticloadbalancing/
+Google Cloud CDN,61,CDN,,,0,0,57,0,https://cloud.google.com/cdn
+Google Cloud,61,IaaS,,,0,0,57,0,https://cloud.google.com
+Prototype,57,JavaScript frameworks,,,0,8,1,33,https://www.prototypejs.org
+OpenResty,56,Web servers,,,0,54,0,2,https://openresty.org
+jsDelivr,54,CDN,,,6,7,16,19,https://www.jsdelivr.com/
+WordPress Block Editor,53,Page builders,,,26,13,8,5,https://wordpress.org/gutenberg/
+reCAPTCHA,52,Security,,,8,4,18,21,https://www.google.com/recaptcha/
+Google Hosted Libraries,51,CDN,,,1,40,2,5,https://developers.google.com/speed/libraries
+React,49,JavaScript frameworks,,,22,1,13,7,https://reactjs.org
+Hammer.js,46,JavaScript libraries,,,28,3,1,14,https://hammerjs.github.io
+Cloudflare Bot Management,46,Security,,,0,0,42,0,https://www.cloudflare.com/en-gb/products/bot-management/
+Citrix,46,Remote access,,,30,3,1,12,https://www.citrix.com
+Elliptic,44,JavaScript libraries,True,,28,3,1,12,https://github.com/indutny/elliptic
+Varnish,44,Caching,,"7.1 (6), 6.2 (4), 6.0 (2)",4,0,13,20,https://www.varnish-cache.org
+Stimulus,44,JavaScript frameworks,,,2,0,38,4,https://stimulusjs.org/
+Red Hat,41,Operating systems,,,12,24,0,5,https://www.redhat.com
+Nuxt.js,38,JavaScript frameworks; Web frameworks; Static site generator,,,5,5,11,17,https://nuxt.com
+Underscore.js,36,JavaScript libraries,,1.13.8 (12),8,2,8,17,https://underscorejs.org
+Caddy,36,Web servers,True,,3,8,16,6,https://caddyserver.com
+Font Awesome,36,Font scripts,,,1,7,1,23,https://fontawesome.com/
+Microsoft Power BI,36,Analytics,,,2,3,12,7,https://www.microsoft.com/en-us/power-platform/products/power-bi
+Webpack,35,Miscellaneous,True,,15,0,9,6,https://webpack.js.org/
+Uvicorn,35,Web servers,True,,10,18,7,0,https://www.uvicorn.org
+Next.js,34,JavaScript frameworks; Web frameworks; Web servers; Static site generator,,,15,0,9,5,https://nextjs.org
+Laravel,33,Web frameworks,True,,0,0,13,19,https://laravel.com
+Clipboard.js,33,JavaScript libraries,,,11,2,9,11,https://clipboardjs.com/
+OpenSSL,33,Web server extensions,,"3.5.9 (20), 1.1.1k (8), 3.5.8 (4), 1.0.2k (1)",6,24,1,2,https://openssl.org
+Yoast SEO Premium,33,SEO,True,"28.9 (31), 28.8 (2)",31,0,0,2,https://yoast.com/wordpress/plugins/seo/
+Koko Analytics,32,Uncategorised,,2.5.3 (32),32,0,0,0,
+Lodash,30,JavaScript libraries,,,6,0,9,14,https://www.lodash.com
+jQuery CDN,28,CDN,,,6,3,9,10,https://code.jquery.com/
+D3,25,JavaScript graphics,,,1,0,5,19,https://d3js.org
+Kestrel,23,Web servers,,,5,0,18,0,https://docs.microsoft.com/en-us/aspnet/core/fundamentals/servers/kestrel
+Popper,23,Miscellaneous,True,"1.12.9 (4), 1.14.3 (3), 1.14.7 (2)",11,1,3,7,https://popper.js.org
+ReadSpeaker,23,Widgets,,,1,0,3,6,https://www.readspeaker.com
+BootstrapCDN,21,CDN,True,"3.0.0 (10), 3.3.7 (3), 4.1.3 (3), 3.4.1 (2)",5,2,0,14,https://www.bootstrapcdn.com/
+MyFonts,20,Font scripts,,,0,0,1,19,https://www.myfonts.com
+Matomo Analytics,20,Analytics,True,,11,0,6,3,https://matomo.org
+Django,20,Web frameworks,True,,11,1,4,3,https://djangoproject.com
+DataTables,20,JavaScript libraries,True,,4,4,4,8,https://datatables.net
+LiteSpeed,20,Web servers,,,0,0,4,12,https://litespeedtech.com
+WP Rocket,19,Caching; WordPress plugins,,,0,0,12,5,https://wp-rocket.me
+Moment.js,19,JavaScript libraries,,,2,1,5,11,https://momentjs.com
+Lightbox,17,JavaScript libraries,True,,1,2,8,5,https://lokeshdhakar.com/projects/lightbox2/
+Unpkg,16,CDN,True,,3,3,6,3,https://unpkg.com
+WPML,16,WordPress plugins; Translation,True,"5.4.2 (14), 5.1.0 (2)",0,3,11,2,https://wpml.org/
+Adobe Fonts,16,Font scripts,,,0,0,11,2,https://fonts.adobe.com
+Typekit,16,Font scripts,,,0,0,11,2,https://typekit.com
+AngularJS,15,JavaScript frameworks,,,7,3,3,2,https://angularjs.org
+Cloudflare Browser Insights,15,Analytics; RUM,,,0,0,12,0,https://www.cloudflare.com
+Amazon ALB,15,Load balancers,,,0,0,12,0,https://aws.amazon.com/elasticloadbalancing/
+Oracle WebLogic Server,14,Uncategorised,,,7,0,0,7,
+Oracle Dynamic Monitoring Service,14,Miscellaneous,,,7,0,0,7,https://oracle.com
+Apache Tomcat,14,Web servers,True,,0,0,0,5,https://tomcat.apache.org
+Green Valley CMS,14,CMS,,,0,0,0,5,https://www.greenvalley.nl/Public/Producten/Content_Management/CMS
+OpenLayers,13,Maps,True,,2,0,2,9,https://openlayers.org
+Google Maps,13,Maps,,,0,1,0,11,https://maps.google.com
+Express,13,Web frameworks; Web servers,,,1,2,8,2,https://expressjs.com
+Fastly,13,CDN,,,0,0,12,0,https://www.fastly.com
+GitHub Pages,13,PaaS,,,0,0,12,0,https://pages.github.com/
+Microsoft Ajax Content Delivery Network,12,CDN,,,5,0,7,0,https://docs.microsoft.com/en-us/aspnet/ajax/cdn/overview
+Highcharts,12,JavaScript graphics,,,3,0,7,1,https://www.highcharts.com
+Alpine.js,12,JavaScript frameworks,True,,0,1,6,5,https://alpinejs.dev
+Outlook Web App,12,Webmail,,"15.2.2562 (10), 15.2.2562.57 (2)",7,1,0,3,https://help.outlook.com
+NVD3,12,JavaScript graphics,,,0,0,2,10,https://nvd3.org
+Polylang,12,WordPress plugins; Translation,True,,0,4,3,3,https://wordpress.org/plugins/polylang
+C3.js,11,JavaScript libraries,,,5,0,1,5,https://c3js.org/
+Vercel,11,PaaS,,,0,0,8,0,https://vercel.com
+Gravity Forms,11,WordPress plugins; Form builders,,"3.2.3.1 (5), 3.2.2 (2)",2,0,1,6,https://gravityforms.com
+OWL Carousel,11,JavaScript libraries,,,1,2,0,6,https://owlcarousel2.github.io/OwlCarousel2/
+TornadoServer,11,Web servers,,"6.3.3 (4), 6.0.3 (4), 6.6.1 (2), 6.1 (1)",9,0,2,0,https://tornadoweb.org
+Dynatrace,11,Analytics,,,5,6,0,0,https://www.dynatrace.com
+Dynatrace RUM,11,RUM,,,5,6,0,0,https://www.dynatrace.com/platform/real-user-monitoring
+SDL Tridion,11,CMS,,,1,1,5,4,https://www.sdl.com/products/tridion
+Momice,11,Appointment scheduling,,,0,0,11,0,https://www.momice.com/nl/welkom
+Debian,11,Operating systems,,,3,0,5,2,https://debian.org
+Chart.js,10,JavaScript graphics,,,2,2,0,6,https://www.chartjs.org
+Bootbox.js,10,JavaScript libraries,True,,0,0,0,10,https://bootboxjs.com/
+YouTube,10,Video players,,,0,1,5,2,https://www.youtube.com
+GitLab,10,Issue trackers; Development,,,6,2,2,0,https://about.gitlab.com
+Snowplow Analytics,10,Analytics; IaaS,True,,2,0,8,0,https://snowplowanalytics.com
+Handlebars,9,JavaScript frameworks,True,,4,0,0,5,https://handlebarsjs.com
+Azure Edge Network,9,Miscellaneous,,,0,1,7,0,https://learn.microsoft.com/en-us/azure/cdn/cdn-overview
+IBM DataPower,9,Reverse proxies,,,9,0,0,0,https://www.ibm.com/products/datapower-gateway
+Elementor,9,Page builders; WordPress plugins,,"4.4.3 (7), 4.3.4 (1), 4.4.2 (1)",1,1,2,4,https://elementor.com
+Statamic,9,CMS,True,,0,0,0,8,https://statamic.com
+Socket.io,8,JavaScript frameworks,,,6,0,0,2,https://socket.io
+MkDocs,8,Documentation,,1.6.1 (8),0,4,4,0,https://www.mkdocs.org/
+Backbone.js,7,JavaScript frameworks,True,,3,2,0,2,https://backbonejs.org
+Cookiebot,7,Cookie compliance,,,0,0,3,2,https://www.cookiebot.com
+WordPress Site Editor,7,Page builders,,,0,7,0,0,https://wordpress.org/documentation/article/site-editor/
+imagesLoaded,7,JavaScript libraries,True,"5.0.0 (6), 4.1.4 (1)",0,2,0,4,https://imagesloaded.desandro.com/
+Blazor,7,Web frameworks,,,3,0,4,0,https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor
+Nextcloud,7,Digital asset management; Miscellaneous,True,,5,0,0,2,https://nextcloud.com
+Microsoft Visual Studio,6,Development,,,5,0,0,0,https://visualstudio.microsoft.com
+CodeIgniter,6,Web frameworks,,,0,5,0,1,https://codeigniter.com
+Chosen,6,JavaScript frameworks; Web frameworks,,2.5.21 (3),2,0,2,2,https://harvesthq.github.io/chosen/
+Siteimprove,6,Analytics,,,1,0,0,3,https://www.siteimprove.com
+Hugo,6,Static site generator,True,"0.166.0 (2), 0.162.1 (1), 0.160.1 (1), 0.124.1 (1)",2,0,1,2,https://gohugo.io
+Contact Form 7,6,WordPress plugins; Form builders,,"6.1.7 (2), 6.2.6 (1), 6.1.6 (1), 5.9.8 (1)",0,2,2,2,https://contactform7.com
+MediaWiki,6,Wikis,,1.43.11 (6),0,0,0,6,https://www.mediawiki.org
+Litespeed Cache,6,Caching; WordPress plugins,,,0,0,3,2,https://wordpress.org/plugins/litespeed-cache/
+LiteSpeed Cache,6,Caching; WordPress plugins,,,0,0,3,2,https://www.litespeedtech.com/products/cache-plugins/wordpress-acceleration
+Complianz,6,A/B Testing; Cookie compliance; WordPress plugins,,,0,3,1,2,https://complianz.io
+MathJax,5,JavaScript graphics,,2.7.9 (3),0,0,4,1,https://www.mathjax.org
+Swagger UI,5,Documentation,True,,4,0,1,0,https://swagger.io/tools/swagger-ui
+FitVids.JS,5,Widgets; Video players,True,"4.27.8 (3), 4.27.9 (1)",0,4,0,1,https://fitvidsjs.com/
+Magnific Popup,5,JavaScript libraries,True,4.27.8 (3),0,3,0,2,https://dimsemenov.com/plugins/magnific-popup/
+Livewire,5,Web frameworks; Miscellaneous,True,,0,0,2,3,https://laravel-livewire.com
+TinyMCE,5,Rich text editors,,,1,0,1,2,https://www.tiny.cloud/tinymce/
+ZURB Foundation,5,UI frameworks,,,0,3,1,1,https://foundation.zurb.com
+CookieYes,5,Cookie compliance,,"3.5.9 (1), 3.5.6 (1), 3.6.0 (1)",1,0,0,4,https://www.cookieyes.com/
+gunicorn,5,Web servers,,,2,1,2,0,https://gunicorn.org
+Application Request Routing,5,Load balancers,,3.0 (5),0,1,0,4,https://www.iis.net/downloads/microsoft/application-request-routing
+Jitsi,5,Live chat,True,,2,0,1,1,https://jitsi.org
+Twitter,5,Widgets,,,0,2,0,3,https://twitter.com
+Netlify,5,PaaS; CDN,,,1,0,3,0,https://www.netlify.com/
+Moodle,4,LMS,,,1,0,2,1,https://moodle.org
+Apache APISIX,4,Web servers,True,,3,0,1,0,https://apisix.apache.org
+Themonic Iconic One,4,WordPress themes,,,0,4,0,0,https://themonic.com/iconic-one
+Leadfeeder,4,Analytics,,,0,0,0,2,https://www.leadfeeder.com
+Astro,4,Static site generator; JavaScript frameworks,True,"7.4.14 (3), 7.4.8 (1)",1,0,0,3,https://astro.build
+Sanity,4,CMS,,,0,0,2,1,https://www.sanity.io
+Sanity.io,4,CMS,,,0,0,2,1,https://www.sanity.io
+DNN,4,CMS,True,,0,0,0,3,https://www.dnnsoftware.com/
+Twitter typeahead.js,4,JavaScript libraries,,,0,0,1,3,https://twitter.github.io/typeahead.js
+W3 Total Cache,4,Caching; WordPress plugins,,,0,0,4,0,https://www.w3-edge.com/wordpress-plugins/w3-total-cache
+AddThis,4,Widgets,,,0,0,4,0,https://www.addthis.com
+Adobe GoLive,4,Editors,,4 (4),0,4,0,0,https://www.adobe.com/products/golive
+Atlassian Confluence,4,Wikis,,,4,0,0,0,https://www.atlassian.com/software/confluence/overview/team-collaboration-software
+Material Design Lite,4,UI frameworks,,,1,0,1,2,https://getmdl.io
+Piwik PRO Core,4,Analytics,,,1,3,0,0,https://piwik.pro
+UIKit,4,UI frameworks,,,0,3,1,0,https://getuikit.com
+JSZip,4,JavaScript libraries,True,,1,0,1,2,https://stuk.github.io/jszip/
+Onsen UI,4,Mobile frameworks,True,,0,0,0,4,https://onsen.io
+Redis,4,Databases,,,0,0,0,2,https://redis.io
+Redis Object Cache,4,Caching,,,0,0,0,2,https://wprediscache.com
+Linkedin Ads,4,Advertising,,,0,0,0,4,https://business.linkedin.com/marketing-solutions/ads
+ownCloud,3,Miscellaneous,,,3,0,0,0,https://owncloud.org
+bowser,3,JavaScript libraries,True,,3,0,0,0,https://opencollective.com/bowser
+Gijgo,3,JavaScript libraries,True,1.9.11 (3),3,0,0,0,https://gijgo.com
+jQuery Mobile,3,Mobile frameworks,,4.27.8 (3),0,3,0,0,https://jquerymobile.com
+Email Encoder for Wordpress,3,Widgets; WordPress plugins,True,,0,3,0,0,https://wordpress.org/plugins/email-encoder-bundle
+Cloudinary,3,CDN; Digital asset management,,,0,0,3,0,https://cloudinary.com
+PayPal,3,Payment processors,,,0,0,3,0,https://paypal.com
+decimal.js,3,JavaScript libraries,,,0,0,0,3,https://mikemcl.github.io/decimal.js/
+hCaptcha,3,Security,,1 (3),0,0,1,2,https://www.hcaptcha.com
+Azure Monitor,3,Analytics; Performance,,,0,0,3,0,https://azure.microsoft.com/en-us/services/monitor
+cPanel,3,Hosting panels,,,0,0,0,3,https://www.cpanel.net
+UNIX,3,Operating systems,,,1,0,2,0,https://unix.org
+Appcues,3,User onboarding,,,0,0,3,0,https://www.appcues.com/
+Marked,3,JavaScript libraries,,,0,0,3,0,https://marked.js.org
+MailChimp,3,Marketing automation; Email,,,0,0,0,2,https://mailchimp.com
+Essential JS 2,3,JavaScript frameworks; JavaScript libraries,True,,0,0,3,0,https://www.syncfusion.com/javascript-ui-controls
+RxJS,3,JavaScript frameworks,True,,0,0,3,0,https://reactivex.io
+Campaign Monitor,3,Marketing automation; Email,,,0,0,2,1,https://www.campaignmonitor.com
+Showdown,3,JavaScript libraries,True,2.1.0 (1),0,1,0,2,https://showdownjs.com/
+Osano,3,Cookie compliance,,"3.1.1 (1), 3 (1), 3.1.0 (1)",0,0,0,3,https://www.osano.com
+WOW,3,JavaScript frameworks; Web frameworks; JavaScript graphics,True,7.2 (1),0,1,0,2,https://www.delac.io/WOW
+SockJS,3,JavaScript libraries,True,,0,0,1,0,https://github.com/sockjs/sockjs-client
+FancyBox,3,JavaScript libraries,,,0,0,0,1,https://fancyapps.com/fancybox
+html2canvas,2,JavaScript libraries,True,,0,0,0,2,https://html2canvas.hertzen.com/
+Google Cloud Storage,2,Miscellaneous,,,0,0,2,0,https://cloud.google.com/storage
+Microsoft Word,2,Editors,,"81.2 (1), 14 (1)",0,1,0,1,https://office.microsoft.com/word
+Phusion Passenger,2,Web servers,,"6.1.2 (1), 6.1.0 (1)",0,0,2,0,https://phusionpassenger.com
+waitForImages,2,JavaScript libraries,True,,0,0,0,2,https://github.com/alexanderdickson/waitForImages
+Cleave.js,2,JavaScript libraries,True,,0,0,0,2,https://nosir.github.io/cleave.js/
+ReDoc,2,Documentation,,,2,0,0,0,https://github.com/Rebilly/ReDoc
+SPNEGO,2,Security,,,0,2,0,0,https://tools.ietf.org/html/rfc4559
+Joomla,2,CMS,True,,0,0,0,2,https://www.joomla.org/
+metisMenu,2,JavaScript libraries,True,1.4.0 (2),0,0,0,2,https://github.com/onokumus/metismenu
+Swiper,2,JavaScript libraries,True,,0,0,0,2,https://swiperjs.com
+Dynamic Conditions,2,Widgets; WordPress plugins,True,1.7.5 (2),0,0,1,1,https://wordpress.org/plugins/dynamicconditions
+RSS,2,Miscellaneous,,,0,0,0,2,https://www.rssboard.org/rss-specification
+PWA,2,Miscellaneous,,,0,0,0,2,https://web.dev/progressive-web-apps/
+Forgejo,2,Development,True,,0,0,0,2,https://forgejo.org
+Go,2,Programming languages,True,,0,0,0,2,https://go.dev
+Procurios,2,CMS,,,0,0,0,2,https://www.procurios.com
+Mapbox GL JS,2,Maps,True,,0,1,0,1,https://github.com/mapbox/mapbox-gl-js
+MailChimp for WordPress,2,WordPress plugins; Marketing automation,,4.15.0 (1),0,0,0,2,https://www.mc4wp.com
+Three.js,2,JavaScript graphics,True,,2,0,0,0,https://threejs.org
+A-Frame,2,JavaScript graphics; Augmented reality,True,,2,0,0,0,https://aframe.io
+Jetty,2,Web servers,True,12.1.14 (2),0,1,1,0,https://www.eclipse.org/jetty
+Jenkins,2,CI,,2.580.2 (2),0,1,1,0,https://jenkins.io/
+Betty Blocks,2,Development; PaaS,,,0,0,2,0,https://www.bettyblocks.com
+Bootstrap Table,2,JavaScript libraries,,,0,0,2,0,https://bootstrap-table.wenzhixin.net.cn/
+ECharts,2,JavaScript graphics,True,,1,0,0,1,https://echarts.apache.org/
+Bunny,2,CDN,,,0,0,0,2,https://bunny.net
+BookStack,2,Documentation,True,,0,0,2,0,https://www.bookstackapp.com
+Filestack,2,CDN,,,0,0,2,0,https://www.filestack.com
+pdfmake,2,JavaScript libraries,True,,0,0,0,2,https://bpampuch.github.io/pdfmake
+TypeScript,2,Programming languages,True,,0,0,0,2,https://www.typescriptlang.org
+FullCalendar,2,Widgets,True,,0,0,0,2,https://fullcalendar.io
+Angular Gridster,2,JavaScript graphics; JavaScript libraries,True,,0,0,0,2,https://tiberiuzuld.github.io/angular-gridster2/
+Mopinion,2,Issue trackers,,,0,1,0,1,https://mopinion.com
+Site Kit,2,Analytics; WordPress plugins,,1.193.0 (2),0,0,0,2,https://sitekit.withgoogle.com/
+Backstretch,2,JavaScript graphics; JavaScript libraries,True,,0,0,1,1,https://www.jquery-backstretch.com/
+GSAP,2,JavaScript frameworks,,,0,0,2,0,https://greensock.com/gsap
+sidr,2,JavaScript libraries,True,11.4.14 (2),2,0,0,0,https://www.albertovarela.net/sidr/
+jPlayer,2,Video players; JavaScript libraries,True,,0,2,0,0,https://jplayer.org
+Algolia,2,Search engines,,,0,0,2,0,https://www.algolia.com
+wpBakery,2,Page builders; WordPress plugins,,,0,1,1,0,https://wpbakery.com
+AB Tasty,2,A/B Testing,,,0,1,1,0,https://www.abtasty.com
+Issuu,2,Miscellaneous; Widgets,,,0,0,0,2,https://issuu.com
+ThemeGrill Spacious,2,WordPress themes,,,0,0,0,2,https://themegrill.com/themes/spacious
+SiteOrigin Widgets Bundle,2,WordPress plugins,,,0,0,0,2,https://siteorigin.com/widgets-bundle
+Hiawatha,2,Web servers,True,12.2 (2),0,0,0,1,https://gitlab.com/hsleisink/hiawatha
+Akismet,2,WordPress plugins,,,0,0,1,1,https://akismet.com
+SimpleSAMLphp,2,Authentication,True,,0,0,0,2,https://simplesamlphp.org
+Google Font API,2,Font scripts,,,0,0,1,0,https://fonts.google.com/
+Poptin,2,Marketing automation,,,0,0,0,1,https://www.poptin.com
+Tockify,2,Widgets,,,0,0,0,1,https://tockify.com
+amCharts,2,JavaScript graphics,,,0,0,0,1,https://amcharts.com
+prettyPhoto,2,JavaScript libraries,,,0,0,0,1,https://github.com/scaron/prettyphoto
+Google Cloud Trace,2,Performance,,,0,0,2,0,https://cloud.google.com/trace
+Google Cloud Load Balancing,2,Load balancers,,,0,0,2,0,https://cloud.google.com/load-balancing
+Webix,2,JavaScript frameworks,True,,1,0,0,0,https://webix.com
+October CMS,2,CMS,True,,0,0,2,0,https://octobercms.com
+Twenty Twelve,2,WordPress themes,,,0,0,2,0,https://wordpress.org/themes/twentytwelve
+Kinsta,2,PaaS; Hosting,,,0,0,1,0,https://kinsta.com
+Bokeh,2,JavaScript graphics,,,0,2,0,0,https://bokeh.org
+SiteGround,2,PaaS; Hosting,,,0,0,1,0,https://www.siteground.com
+Tailwind CSS,2,UI frameworks,,,0,0,2,0,https://tailwindcss.com/
+HTTP/2,2,Miscellaneous,,,0,0,2,0,https://http2.github.io
+AddToAny,2,Widgets,,,2,0,0,0,https://www.addtoany.com
+GX WebManager,2,CMS,,,0,0,0,0,https://www.gxsoftware.com/en/products/web-content-management.htm
+Cookie Script,2,Cookie compliance,,,0,0,0,0,https://cookie-script.com
+Concrete CMS,2,CMS,True,,0,0,1,0,https://www.concretecms.com/
+Zipkin,2,Analytics,,,0,0,2,0,https://zipkin.io/
+BugHerd,2,Issue trackers,,,0,0,2,0,https://bugherd.com
+Weglot,2,Translation,,,0,0,1,0,https://www.weglot.com
+Gcore,2,CDN,,,0,0,0,2,https://gcore.com
+OpenUI5,1,JavaScript frameworks; UI frameworks,True,,1,0,0,0,https://openui5.org
+Elasticsearch,1,Search engines,,,0,0,0,1,https://www.elastic.co
+ElasticPress,1,WordPress plugins,,,0,0,0,1,https://www.elasticpress.io/
+Haskell,1,Programming languages,,,0,0,1,0,https://wiki.haskell.org/Haskell
+Warp,1,Web servers,,3.3.23 (1),0,0,1,0,https://www.stackage.org/package/warp
+X-Clacks-Overhead,1,Miscellaneous,,,0,0,1,0,https://xclacksoverhead.org/home/about
+Lunr.js,1,JavaScript libraries,True,,0,1,0,0,https://lunrjs.com/
+WP Featherlight,1,WordPress plugins,,,0,0,0,1,https://wordpress.org/plugins/wp-featherlight
+Semantic UI,1,UI frameworks,,,0,0,0,1,https://semantic-ui.com/
+DreamWeaver,1,Editors,,,0,0,1,0,https://www.adobe.com/products/dreamweaver.html
+Dynamics.js,1,JavaScript libraries,True,,0,0,0,1,https://dynamicsjs.com
+ExpressionEngine,1,CMS,True,,0,0,0,1,https://expressionengine.com/
+Juicer,1,Content curation,,,0,0,1,0,https://www.juicer.io
+PostgreSQL,1,Databases,True,,0,0,0,1,https://www.postgresql.org/
+Ckan,1,CMS,True,2.6.0 (1),0,0,0,1,https://ckan.org/
+Solr,1,Databases,True,,0,0,0,1,https://lucene.apache.org/solr/
+WordPress Super Cache,1,Caching; WordPress plugins,,,0,0,0,1,https://z9.io/wp-super-cache/
+Quarto,1,Static site generator,True,1.5.57 (1),0,0,0,1,https://quarto.org
+Inertia.js,1,JavaScript frameworks,True,,0,0,1,0,https://inertiajs.com
+Fathom,1,Analytics,,,0,0,1,0,https://usefathom.com
+Docusaurus,1,Documentation; Static site generator,,3.10.2 (1),0,0,0,1,https://docusaurus.io/
+Sentry,1,Issue trackers,,9.1.0 (1),0,0,1,0,https://sentry.io/
+Zensical,1,Documentation,True,0.1.2 (1),0,1,0,0,https://zensical.org
+WP-Statistics,1,Analytics; WordPress plugins,True,13.2.3 (1),0,1,0,0,https://wp-statistics.com
+Custom Twitter Feeds,1,Widgets; WordPress plugins,,1.8.4 (1),0,1,0,0,https://wordpress.org/plugins/custom-twitter-feeds
+FlyingPress,1,WordPress plugins; Performance,,,0,0,0,1,https://flying-press.com
+MooTools,1,JavaScript frameworks,True,,0,0,0,1,https://mootools.net
+XRegExp,1,JavaScript libraries,,,0,0,0,1,https://xregexp.com
+Starlight,1,Documentation,,0.42.10 (1),1,0,0,0,https://starlight.astro.build
+lighttpd,1,Web servers,True,1.4.82 (1),0,0,0,1,https://www.lighttpd.net
+Cryout Creations Fluida,1,WordPress themes,,1.8.8.1 (1),0,1,0,0,https://www.cryoutcreations.eu/wordpress-themes/fluida
+TYPO3 CMS,1,CMS,True,,0,0,1,0,https://typo3.org/
+Twenty Twenty-One,1,WordPress themes,,,0,1,0,0,https://wordpress.org/themes/twentytwentyone
+Akamai,1,CDN,,,0,0,1,0,https://akamai.com
+Akamai Bot Manager,1,Security,,,0,0,1,0,https://www.akamai.com/us/en/products/security/bot-manager.jsp
+WP Engine,1,PaaS; Hosting,,,0,0,1,0,https://wpengine.com
+Twenty Seventeen,1,WordPress themes,,,0,1,0,0,https://wordpress.org/themes/twentyseventeen
+WP-Optimize,1,WordPress plugins; Performance,,,0,1,0,0,https://getwpo.com
+JavaServer Pages,1,Web frameworks,,2.3 (1),1,0,0,0,https://www.oracle.com/technetwork/java/javaee/jsp/index.html
+Bubble,1,Page builders; Web frameworks,,,0,0,1,0,https://bubble.io
+Tippy.js,1,JavaScript libraries,True,,0,0,0,1,https://atomiks.github.io/tippyjs
+Bricks,1,Page builders; WordPress themes,,,0,0,1,0,https://bricksbuilder.io
+ArcGIS API for JavaScript,1,Maps,,,0,0,1,0,https://developers.arcgis.com/javascript/
+Jekyll,1,Static site generator,,4.1.0 (1),0,0,0,1,https://jekyllrb.com
+The SEO Framework,1,SEO; WordPress plugins,,,0,0,1,0,https://theseoframework.com
+Cornerstone,1,CMS,True,7.8.11 (1),0,0,1,0,https://cornerstoneplatform.com
+Awesomplete,1,Search engines,,,1,0,0,0,https://leaverou.github.io/awesomplete/
+wpCache,1,Caching; WordPress plugins,,,0,1,0,0,https://wpcache.co
+Genesis theme,1,WordPress themes,,,0,0,0,1,https://www.studiopress.com/themes/genesis
+Sails.js,1,Web frameworks,,,0,0,0,1,https://sailsjs.org
+Flask,1,Web frameworks; Web servers,True,3.1.8 (1),1,0,0,0,https://github.com/pallets/flask/
+Raphael,1,JavaScript graphics,,2.1.4 (1),0,1,0,0,https://dmitrybaranovskiy.github.io/raphael/
+jQuery Sparklines,1,JavaScript graphics,,,0,1,0,0,https://omnipotent.net/jquery.sparkline/
+SonarQube,1,Development,,,0,0,1,0,https://www.sonarqube.org/
+SonarQubes,1,Development,,,0,0,1,0,https://www.sonarqube.org/
+Anubis,1,Security,True,,0,1,0,0,https://anubis.techaro.lol
+Choices,1,JavaScript libraries,True,,0,0,1,0,https://github.com/Choices-js/Choices
+SignalR,1,JavaScript libraries,,,0,0,1,0,https://dotnet.microsoft.com/es-es/apps/aspnet/signalr
+Highlight.js,1,JavaScript libraries,,,1,0,0,0,https://highlightjs.org/
+Ivory Search,1,WordPress plugins,,5.5.20 (1),0,0,1,0,https://ivorysearch.com
+Atlassian Jira,1,Issue trackers,,,1,0,0,0,https://www.atlassian.com/software/jira
+Pingdom RUM,1,RUM,,,0,0,1,0,https://www.pingdom.com/real-user-monitoring/
+Packery,1,JavaScript libraries,True,,1,0,0,0,https://packery.metafizzy.co
+Webflow,1,Page builders,,,0,0,0,0,https://webflow.com
+Divi,1,Page builders; WordPress themes; WordPress plugins,,4.27.9 (1),0,0,0,1,https://www.elegantthemes.com/gallery/divi
+Easy Pie Chart,1,JavaScript libraries,True,,0,0,0,1,https://rendro.github.io/easy-pie-chart/
+bxSlider,1,Photo galleries; JavaScript libraries,True,,0,0,0,0,https://bxslider.com/
+Typeform,1,Surveys,,,0,0,0,0,https://www.typeform.com
+TalentBrew,1,Recruitment & staffing,,,0,0,1,0,https://talentbrewrecruitment.co.uk
+The Events Calendar,1,WordPress plugins,,,0,0,0,1,https://theeventscalendar.com
+Glyphicons,1,Font scripts,,,0,0,1,0,https://glyphicons.com
+Kontent.ai,1,CMS,,,0,1,0,0,https://kontent.ai
+Silktide,1,Accessibility,,,0,0,0,0,https://silktide.com
+Yii,1,Web frameworks,True,,0,0,0,1,https://www.yiiframework.com
+Craft CMS,1,CMS,True,,0,0,0,1,https://craftcms.com/
+SEOmatic,1,SEO,,,0,0,0,1,https://plugins.craftcms.com/seomatic
+Allyant,1,Accessibility,,1.0.1 (1),0,0,1,0,https://accessible360.com
+Contentsquare,1,Analytics; A/B Testing,,,0,0,1,0,https://contentsquare.com
+Accessible360,1,Accessibility,,1.0.1 (1),0,0,1,0,https://accessible360.com
+JsViews,1,JavaScript libraries,True,,0,0,0,1,https://www.jsviews.com/#jsviews
+JsRender,1,JavaScript libraries,True,,0,0,0,1,https://www.jsviews.com/#jsrender
+p5.js,1,JavaScript libraries,True,,0,0,0,1,https://p5js.org
+Flowbite,1,UI frameworks,True,1.4.2 (1),0,0,1,0,https://github.com/themesberg/flowbite
