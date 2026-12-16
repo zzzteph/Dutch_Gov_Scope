@@ -18,6 +18,7 @@ aic-inspiratie.rdw.nl
 aicoeapp.rdw.nl
 aitgkcert.rdw.nl
 aiwkr.rdw.nl
+aks.rdw.nl
 amsbeheer.rdw.nl
 api-admin.rdw.nl
 api-authenticatie.rdw.nl
@@ -133,11 +134,13 @@ dienstenportaal.rdw.nl
 digitaalaanvrageninschrijving-ctrl.rdw.nl
 digitaalaanvrageninschrijving.rdw.nl
 digitaalmachtigen.rdw.nl
+digitalekluis.rdw.nl
 directaccess.rdw.nl
 dkw.rdw.nl
 do-it-a.rdw.nl
 do-it.rdw.nl
 documentnummercontroleren.rdw.nl
+documentopnieuwaanvragen.rdw.nl
 dr-prd-apk-handboek-aw8ldacdcqe.rdw.nl
 dr-prd-cms-bqopbqsgcay.rdw.nl
 dr-prd-handboek-aw8ldacdcqe.rdw.nl
@@ -168,6 +171,7 @@ edsorderhubv2-ne.rdw.nl
 edsorderhubv2-we.rdw.nl
 eendagskentekenbewijsaanvragen.rdw.nl
 eenmaligmachtigen.rdw.nl
+eent.rdw.nl
 ehrv.rdw.nl
 enterpriseregistration.rdw.nl
 erkendbedrijfaanmelden.rdw.nl
@@ -252,6 +256,7 @@ lotus-a.rdw.nl
 lotus.rdw.nl
 lpg-handboek-oe5wphnfuua.rdw.nl
 lpg-handboek.rdw.nl
+lpgcontrole.rdw.nl
 lyncdiscover.rdw.nl
 machtigingondertekenen.rdw.nl
 mail.rdw.nl
@@ -416,6 +421,7 @@ senioren.rdw.nl
 service.rdw.nl
 servicemanager-ota.ka.rdw.nl
 shared.rdw.nl
+shpv.rdw.nl
 shpvdwh03.rdw.nl
 sign-cert-osb.rdw.nl
 sip.rdw.nl
@@ -548,6 +554,7 @@ webportaal.rdw.nl
 webrdd.rdw.nl
 webrddaz.rdw.nl
 webrem.rdw.nl
+webret.rdw.nl
 webrta.rdw.nl
 webscan.rdw.nl
 webservices.rdw.nl
