@@ -14859,6 +14859,7 @@ acc.purl.stelselcatalogus.nl
 acc.stelselcatalogus.nl
 begrippen.stelselcatalogus.nl
 catalogus.stelselcatalogus.nl
+data.stelselcatalogus.nl
 digitaleoverheid.stelselcatalogus.nl
 editor.stelselcatalogus.nl
 keycloak.stelselcatalogus.nl
@@ -15003,6 +15004,8 @@ internetdienstensiam.svb.nl
 internetdienstensiamacc.svb.nl
 intranet.svb.nl
 jaarverslag2025.svb.nl
+kcauth.entreepgb.svb.nl
+kcauthaccp.entreepgb.svb.nl
 kennisbank.svb.nl
 leerplein.svb.nl
 leveranciersvdi.svb.nl
@@ -15041,6 +15044,8 @@ ns2.svb.nl
 onderzoek.svb.nl
 outlook.svb.nl
 pages.svb.nl
+pgbrapportages.entreepgb.svb.nl
+pgbrapportagesaccp.entreepgb.svb.nl
 pgbverwerkingservice.entreepgb.svb.nl
 pgbverwerkingserviceaccp.entreepgb.svb.nl
 pgbverwerkingserviceaccp2.entreepgb.svb.nl
@@ -15160,6 +15165,7 @@ a-app-gitlab01-stor.tsn.tno.nl
 a-app-gitlab01.tsn.tno.nl
 a-app-gitlab81-stor.hex.tno.nl
 a-app-gitlab81.hex.tno.nl
+a-app-lcl01.hex.tno.nl
 a-app-lic02.tsn.tno.nl
 a-app-lims03.tsn.tno.nl
 a-app-osp-fe11.tsn.tno.nl
@@ -15537,6 +15543,7 @@ app-kub01.tsn.tno.nl
 app-kub02.tsn.tno.nl
 app-labx01.tsn.tno.nl
 app-lasdoos01.tsn.tno.nl
+app-lcl01.hex.tno.nl
 app-lic02.tsn.tno.nl
 app-lic03.tsn.tno.nl
 app-lic07.tsn.tno.nl
@@ -15902,6 +15909,7 @@ c047527645.tsn.tno.nl
 c048580044.tsn.tno.nl
 camera01.tsn.tno.nl
 camera02.tsn.tno.nl
+cams.ci.tno.nl
 carpool.tno.nl
 casta.tno.nl
 cbw-ccn-006.tsn.tno.nl
@@ -16206,6 +16214,7 @@ diamonds-mgt.tno.nl
 diamonds.tno.nl
 digi-agro.sensorlab.tno.nl
 digitalpages.tno.nl
+digitalstack.tno.nl
 digitaltwinsminjv.tno.nl
 digitoegankelijkheid.tno.nl
 disk-1.labs.tno.nl
@@ -16286,6 +16295,10 @@ fasttrack.tno.nl
 fighter-alpha-1.labs.tno.nl
 fighter-alpha-2.labs.tno.nl
 fighter-alpha-3.labs.tno.nl
+flexdb-acc.tno.nl
+flexdb-api.tno.nl
+flexdb-gui.tno.nl
+flexdb.tno.nl
 flexiblemanufacturing.tno.nl
 fmis.tno.nl
 focus.tno.nl
@@ -16835,6 +16848,7 @@ repository.tno.nl
 resolver.tno.nl
 reviewhumanresearch.tno.nl
 ris-data.tno.nl
+ris.tno.nl
 rsmth.guest.tno.nl
 rt-software.tno.nl
 s10-van-kristian.guest.tno.nl
@@ -16888,6 +16902,7 @@ sql-app-ao04-stor.tno.nl
 sql-app-ao05-stor.tno.nl
 sql-app-ao06-stor.tno.nl
 sql-app82.hex.tno.nl
+sql-pgwind81.hex.tno.nl
 sql-scsm01-stor.tno.nl
 sql-scsm02-stor.tno.nl
 sql-solar01.hex.tno.nl
@@ -17041,6 +17056,7 @@ werkenbij.tno.nl
 wiki.logisticslabs.tno.nl
 wildcard.pages.ci.tno.nl
 willem-pc.labs.tno.nl
+wind-api.tno.nl
 windmolens.tno.nl
 windows-53u1g1v.guest.tno.nl
 windows-9fmf37b.guest.tno.nl
