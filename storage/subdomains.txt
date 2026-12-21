@@ -15271,6 +15271,7 @@ a-wan3-01.tno.nl
 a-wdw-032-temp.tno.nl
 a-web-cpa01.tsn.tno.nl
 a-web-cpa02.tsn.tno.nl
+a-web-df03.tsn.tno.nl
 a-web-df22.tsn.tno.nl
 a-web-itonics01.hex.tno.nl
 a-web-itonics02.hex.tno.nl
@@ -17425,6 +17426,7 @@ woningcorporaties.tweedekamer.nl
 www.beta.tweedekamer.nl
 www.bezoekers.tweedekamer.nl
 www.eunieuws.tweedekamer.nl
+www.huizenprijzen.tweedekamer.nl
 www.onderzoek.tweedekamer.nl
 www.tweedekamer.nl
 zaalreserveringen.tweedekamer.nl
@@ -17472,6 +17474,7 @@ api-eafspraak.ba.uwv.nl
 app-dmz-acc.uwv.nl
 app-dmz.uwv.nl
 autodiscover.uwv.nl
+aviom-a.uwv.nl
 az-int-msd-dev.uwv.nl
 azuredevops-accept.ba.uwv.nl
 azuredevops.ba.uwv.nl
@@ -17652,6 +17655,7 @@ apps.vechtstromen.nl
 autodiscover.vechtstromen.nl
 basisregistratie.vechtstromen.nl
 blaeudamo-a.vechtstromen.nl
+capplan.vechtstromen.nl
 dialin2.vechtstromen.nl
 digip.vechtstromen.nl
 digit.vechtstromen.nl
