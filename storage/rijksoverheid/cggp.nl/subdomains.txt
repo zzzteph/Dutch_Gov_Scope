@@ -1,6 +1,7 @@
 _dmarc.mail.cggp.nl
 _mta-sts.mail.cggp.nl
 cggp.nl
+dmarc.mail.cggp.nl
 mail.cggp.nl
 mta-sts.mail.cggp.nl
 www.cggp.nl

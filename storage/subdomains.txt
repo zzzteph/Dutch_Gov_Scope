@@ -1797,6 +1797,7 @@ afspraken.cbs.nl
 amunet.cbs.nl
 antwoord.cbs.nl
 api.fsc.cbs.nl
+api.mig.cbs.nl
 apisimplex.cbs.nl
 argon2.cbs.nl
 assistent.cbs.nl
@@ -1888,6 +1889,7 @@ iv3-controle.beta.cbs.nl
 iv3-controle.cbs.nl
 iv3-pilot.cbs.nl
 iv3statline.cbs.nl
+iv3statline2.cbs.nl
 jeugdmonitor-acc.cbs.nl
 jeugdmonitor-prod.cbs.nl
 jeugdmonitor.cbs.nl
@@ -1925,7 +1927,9 @@ mijn-api.cbs.nl
 mijn.acceptatie.cbs.nl
 mijn.cbs.nl
 mkbstatline.cbs.nl
+mkbstatline2.cbs.nl
 mlzopendata.cbs.nl
+mlzopendata2.cbs.nl
 mlzstatline.cbs.nl
 mvstat.cbs.nl
 nationaalcohortonderzoek.cbs.nl
@@ -2016,6 +2020,7 @@ werkplekom.cbs.nl
 werkpleksso.cbs.nl
 werkplektest.cbs.nl
 www-acc.cbs.nl
+www-test.beta.cbs.nl
 www-test.cbs.nl
 www.cbs.nl
 www.databestanden.cbs.nl
@@ -2045,6 +2050,7 @@ centraalexamenvo.nl
 www.centraalexamenvo.nl
 centraalexamenvwo.nl
 www.centraalexamenvwo.nl
+avd-acc.centralecommissiedierproeven.nl
 centralecommissiedierproeven.nl
 english.centralecommissiedierproeven.nl
 www.centralecommissiedierproeven.nl
@@ -2058,6 +2064,7 @@ www.cert.nl
 _dmarc.mail.cggp.nl
 _mta-sts.mail.cggp.nl
 cggp.nl
+dmarc.mail.cggp.nl
 mail.cggp.nl
 mta-sts.mail.cggp.nl
 www.cggp.nl
