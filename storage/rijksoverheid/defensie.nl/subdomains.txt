@@ -1,5 +1,9 @@
 acc.defensie.nl
 acc.magazines.defensie.nl
+api.baz.diensten.acc.defensie.nl
+api.baz.diensten.dev.defensie.nl
+beheer.baz.diensten.acc.defensie.nl
+beheer.baz.diensten.dev.defensie.nl
 bericht.defensie.nl
 defensie.nl
 dev.defensie.nl

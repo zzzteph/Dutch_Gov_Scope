@@ -2549,6 +2549,7 @@ collabra.cvte.nl
 cvte.nl
 examenplein.cvte.nl
 mx2.cvte.nl
+onlyoffice.cvte.nl
 share.cvte.nl
 testcloud.cvte.nl
 www.cvte.nl
@@ -2600,6 +2601,10 @@ dcypher.nl
 www.dcypher.nl
 acc.defensie.nl
 acc.magazines.defensie.nl
+api.baz.diensten.acc.defensie.nl
+api.baz.diensten.dev.defensie.nl
+beheer.baz.diensten.acc.defensie.nl
+beheer.baz.diensten.dev.defensie.nl
 bericht.defensie.nl
 defensie.nl
 dev.defensie.nl
