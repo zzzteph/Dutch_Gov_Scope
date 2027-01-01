@@ -398,6 +398,7 @@ www.basisregistratieondergrond.nl
 acc.bcld-config.nl
 bcld-config.nl
 dev.bcld-config.nl
+dev9.bcld-config.nl
 feature-cic-673.dev.bcld-config.nl
 feature-cicd-deployment.dev.bcld-config.nl
 feature-demo-child.dev.bcld-config.nl
@@ -405,7 +406,9 @@ feature-demo-root.dev.bcld-config.nl
 feature-ease-installer.dev.bcld-config.nl
 www.bcld-config.nl
 www.feature-cic-673.dev.bcld-config.nl
+www.feature-demo-root.dev.bcld-config.nl
 www.feature-ease-installer.dev.bcld-config.nl
+wwwv.bcld-config.nl
 autoconfig.bedrijfscommissieoverheid.nl
 autodiscover.bedrijfscommissieoverheid.nl
 bedrijfscommissieoverheid.nl
@@ -508,6 +511,7 @@ b2bftptest-osb.belastingdienst.nl
 b2bftptest-rijks.belastingdienst.nl
 b2bftptest.belastingdienst.nl
 b2bsftp.belastingdienst.nl
+b2bsftptest.belastingdienst.nl
 b2btest-gemnet.belastingdienst.nl
 b2btest-osb.belastingdienst.nl
 b2btest-rijks.belastingdienst.nl
@@ -542,6 +546,7 @@ boportaalkd.belastingdienst.nl
 boportaalkdo.belastingdienst.nl
 boportaalkdt.belastingdienst.nl
 bp-bb-ut.tst.belastingdienst.nl
+bri-acc.belastingdienst.nl
 bri-olo.belastingdienst.nl
 bri.belastingdienst.nl
 brm-test.belastingdienst.nl
@@ -557,6 +562,7 @@ cap-uht.acc.belastingdienst.nl
 cap-uht.belastingdienst.nl
 cap.om.belastingdienst.nl
 captiveportal.belastingdienst.nl
+carriere.belastingdienst.nl
 cciwebstats.belastingdienst.nl
 ccn2.belastingdienst.nl
 centraalaanspreekpuntpensioenen.acc.belastingdienst.nl

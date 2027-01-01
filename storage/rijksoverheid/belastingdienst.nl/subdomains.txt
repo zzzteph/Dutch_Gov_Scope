@@ -70,6 +70,7 @@ b2bftptest-osb.belastingdienst.nl
 b2bftptest-rijks.belastingdienst.nl
 b2bftptest.belastingdienst.nl
 b2bsftp.belastingdienst.nl
+b2bsftptest.belastingdienst.nl
 b2btest-gemnet.belastingdienst.nl
 b2btest-osb.belastingdienst.nl
 b2btest-rijks.belastingdienst.nl
@@ -104,6 +105,7 @@ boportaalkd.belastingdienst.nl
 boportaalkdo.belastingdienst.nl
 boportaalkdt.belastingdienst.nl
 bp-bb-ut.tst.belastingdienst.nl
+bri-acc.belastingdienst.nl
 bri-olo.belastingdienst.nl
 bri.belastingdienst.nl
 brm-test.belastingdienst.nl
@@ -119,6 +121,7 @@ cap-uht.acc.belastingdienst.nl
 cap-uht.belastingdienst.nl
 cap.om.belastingdienst.nl
 captiveportal.belastingdienst.nl
+carriere.belastingdienst.nl
 cciwebstats.belastingdienst.nl
 ccn2.belastingdienst.nl
 centraalaanspreekpuntpensioenen.acc.belastingdienst.nl
